@@ -1,0 +1,9 @@
+{
+  "TO_DISCARD": "Оберіть {Amount:plural:одну картку|[blue]{}[/blue] картки|[blue]{}[/blue] карток}, щоб [gold]Скинути[/gold].",
+  "TO_ENCHANT": "Оберіть {Amount:plural:одну картку|[blue]{}[/blue] картки|[blue]{}[/blue] карток}, щоб накласти [purple]Чарування[/purple].",
+  "TO_EXHAUST": "Оберіть {Amount:plural:одну картку|[blue]{}[/blue] картки|[blue]{}[/blue] карток}, щоб [gold]Виснажити[/gold].",
+  "TO_REMOVE": "Оберіть {Amount:plural:одну картку|[blue]{}[/blue] картки|[blue]{}[/blue] карток}, щоб [gold]Видалити[/gold].",
+  "TO_TRANSFORM": "Оберіть {Amount:plural:одну картку|[blue]{}[/blue] картки|[blue]{}[/blue] карток}, щоб [gold]Трансформувати[/gold].",
+  "TO_UPGRADE": "Оберіть {Amount:plural:одну картку|[blue]{}[/blue] картки|[blue]{}[/blue] карток}, щоб [gold]Покращити[/gold].",
+  "VIEW_UPGRADES": "Перегляд покращень"
+}

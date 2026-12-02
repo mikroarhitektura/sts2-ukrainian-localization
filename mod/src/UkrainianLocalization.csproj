@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>UkrainianLocalization</AssemblyName>
+    <RootNamespace>UkrainianLocalization</RootNamespace>
+    <Nullable>enable</Nullable>
+    <Version>1.1.0</Version>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GameData>D:\SteamLibrary\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64</GameData>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="sts2"><HintPath>$(GameData)\sts2.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SmartFormat"><HintPath>$(GameData)\SmartFormat.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

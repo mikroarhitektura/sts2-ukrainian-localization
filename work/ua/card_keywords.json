@@ -1,0 +1,17 @@
+{
+  "ETERNAL.description": "Не може бути видалена чи трансформована з Вашої [gold]Колоди[/gold].",
+  "ETERNAL.title": "Вічна",
+  "ETHEREAL.description": "Якщо ця картка залишається у Вашій [gold]Руці[/gold] в кінці ходу, вона [gold]Виснажується[/gold].",
+  "ETHEREAL.title": "Ефемерна",
+  "EXHAUST.description": "Вилучається до кінця бою.",
+  "EXHAUST.title": "Виснаження",
+  "INNATE.description": "На початку кожного бою ця картка вже у Вашій [gold]Руці[/gold].",
+  "INNATE.title": "Вроджена",
+  "PERIOD": ".",
+  "RETAIN.description": "Утримані картки не скидаються в кінці ходу.",
+  "RETAIN.title": "Утримання",
+  "SLY.description": "Якщо цю картку скинуто з [gold]Руки[/gold] до кінця Вашого ходу, зіграйте її безкоштовно.",
+  "SLY.title": "Хитра",
+  "UNPLAYABLE.description": "Неігрові картки неможливо зіграти.",
+  "UNPLAYABLE.title": "Неігрова"
+}

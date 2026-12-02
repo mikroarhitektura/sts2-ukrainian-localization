@@ -1,0 +1,23 @@
+{
+  "ACKNOWLEDGE_BUTTON": "Продовжити",
+  "EPOCH_INSPECT.chapterFormat": "Розділ {ChapterIndex} - {ChapterName}",
+  "EPOCH_INSPECT.closeButton": "Закрити",
+  "EPOCH_INSPECT.continueButton": "Продовжити",
+  "EPOCH_INSPECT.unlockButton": "Відкрити",
+  "PLACEHOLDER_PORTRAIT": "Заповнювач",
+  "REMINDER_TEXT": "{RevealableEpochCount} {RevealableEpochCount:plural:Епоха чекає|Епохи чекають|Епох чекають} на розкриття...",
+  "REVEAL_TIP_HEADER": "Вимога",
+  "TUTORIAL_TEXT": "У [blue]Часовій Шкалі[/blue] розкривайте [gold]Епохи[/gold], щоб відкривати картки, реліквії та багато іншого...",
+  "UNLOCK_ANCIENT": "Відкрито Прадавнього: Дарв, Накопичувач, тепер з'являтиметься у Ваших майбутніх забігах...",
+  "UNLOCK_CARDS": "Наступні картки з'являтимуться в майбутніх забігах.",
+  "UNLOCK_CARDS_BANNER": "Картки Відкрито!",
+  "UNLOCK_CONFIRM": "Підтвердити",
+  "UNLOCK_EPOCHS": "Часова Шкала розширюється...",
+  "UNLOCK_POTIONS": "Наступні зілля з'являтимуться в майбутніх забігах.",
+  "UNLOCK_POTIONS_BANNER": "Зілля Відкрито!",
+  "UNLOCK_RELICS": "Наступні реліквії з'являтимуться в майбутніх забігах.",
+  "UNLOCK_RELICS_BANNER": "Реліквії Відкрито!",
+  "UNLOCK_TEXT.cards": "Відкриті картки: {Card1}, {Card2} і {Card3}.",
+  "UNLOCK_TEXT.potions": "Відкриті зілля: {Potion1}, {Potion2} і {Potion3}.",
+  "UNLOCK_TEXT.relics": "Відкриті реліквії: {Relic1}, {Relic2} і {Relic3}."
+}

@@ -1,0 +1,23 @@
+{
+  "OPTION_CLONE.description": "Здублюйте усі картки, зачаровані [gold]{EnchantmentName}[/gold].",
+  "OPTION_CLONE.name": "Клонувати",
+  "OPTION_COOK.description": "[gold]Видаліть[/gold] [blue]{Cards}[/blue] {Cards:plural:картку|картки|карток} з Вашої [gold]Колоди[/gold] і отримайте [green]{MaxHp}[/green] Максимального ОЗ.",
+  "OPTION_COOK.descriptionDisabled": "[red]Вам потрібно щонайменше 2 картки, які можна видалити, у Вашій Колоді.[/red]",
+  "OPTION_COOK.name": "Готувати",
+  "OPTION_DIG.description": "Покопайтеся в пошуках [gold]Реліквії[/gold].",
+  "OPTION_DIG.name": "Копати",
+  "OPTION_HATCH.description": "Висидіть Ваше [green]Яйце Бірдоніса[/green].",
+  "OPTION_HATCH.name": "Висиджувати",
+  "OPTION_HEAL.description": "Відновіть 30% Вашого Максимального ОЗ ({Heal}).{ExtraText}",
+  "OPTION_HEAL.name": "Відпочити",
+  "OPTION_KINDLE.description": "Додайте {RekindleAmount} {RekindleAmount:plural:заряд|заряди|зарядів} до [gold]{RelicName}[/gold].",
+  "OPTION_KINDLE.name": "Розпалити",
+  "OPTION_LIFT.description": "Починайте бої з +1 Сили. (Залишилось {LiftsLeft})",
+  "OPTION_LIFT.name": "Тренуватися",
+  "OPTION_MEND.description": "Відновіть 30% Максимального ОЗ {HasTarget:гравцю {Name}|комусь іншому}{HasTarget: ({Heal})|}.",
+  "OPTION_MEND.name": "Підлікувати",
+  "OPTION_SMITH.description": "[gold]Покращіть[/gold] {Count:plural:картку|{} картки|{} карток} у Вашій [gold]Колоді[/gold].",
+  "OPTION_SMITH.descriptionDisabled": "[red]У Вас немає доступних карток для Покращення.[/red]",
+  "OPTION_SMITH.name": "Кувати",
+  "PROMPT": "Що мені робити?"
+}

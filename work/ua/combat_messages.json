@@ -1,0 +1,11 @@
+{
+  "BLOCKED_BY_HOOK": "Заблоковано\n[red]{BlockingHook}[/red].",
+  "HAND_FULL": "Забагато карток на руках...",
+  "NOT_ENOUGH_ENERGY": "Недостатньо\n[red]Енергії[/red].",
+  "NOT_ENOUGH_STARS": "Недостатньо\n[red]Зірок[/red].",
+  "NO_DRAW": "Недостатньо карток,\nщоб витягнути.",
+  "NO_LIVING_ALLIES": "Немає\nсоюзників.",
+  "OPEN_EMPTY_DISCARD": "Мій Відбій [red]порожній[/red].",
+  "OPEN_EMPTY_DRAW": "Мій Добір [red]порожній[/red].",
+  "UNPLAYABLE": "Цю картку\nнеможливо зіграти."
+}

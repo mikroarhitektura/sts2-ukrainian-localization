@@ -1,0 +1,6558 @@
+{
+ "acts": {
+  "DEPRECATED_ACT.title": [
+   "Deprecated Act",
+   "Застарілий акт"
+  ],
+  "GLORY.title": [
+   "Glory",
+   "Слава"
+  ],
+  "HIVE.title": [
+   "Hive",
+   "Вулик"
+  ],
+  "OVERGROWTH.title": [
+   "Overgrowth",
+   "Зарості"
+  ],
+  "UNDERDOCKS.title": [
+   "Underdocks",
+   "Нижні Доки"
+  ]
+ },
+ "afflictions": {
+  "BOUND.title": [
+   "Bound",
+   "Зв'язана"
+  ],
+  "ENTANGLED.title": [
+   "Entangled",
+   "Заплутана"
+  ],
+  "GALVANIZED.title": [
+   "Galvanized",
+   "Гальванізована"
+  ],
+  "HEXED.title": [
+   "Hexed",
+   "Зачаклована"
+  ],
+  "MOCK_NO_UNPLAYABLE_AFFLICTION.title": [
+   "Mock No Unplayable Affliction",
+   "Тест: без статусу «неможливо зіграти»"
+  ],
+  "MOCK_SELF_DAMAGE_AFFLICTION.title": [
+   "Mock Self Damage Affliction",
+   "Тест: самошкода"
+  ],
+  "MOCK_USELESS_AFFLICTION.title": [
+   "Mock Useless Affliction",
+   "Тест: марна властивість"
+  ],
+  "RINGING.title": [
+   "Ringing",
+   "Дзвін"
+  ],
+  "SMOG.title": [
+   "Smog",
+   "Смог"
+  ],
+  "TAINTED.title": [
+   "Tainted",
+   "Скверна"
+  ]
+ },
+ "card_keywords": {
+  "ETERNAL.title": [
+   "Eternal",
+   "Вічна"
+  ],
+  "ETHEREAL.title": [
+   "Ethereal",
+   "Ефемерна"
+  ],
+  "EXHAUST.title": [
+   "Exhaust",
+   "Виснаження"
+  ],
+  "INNATE.title": [
+   "Innate",
+   "Вроджена"
+  ],
+  "RETAIN.title": [
+   "Retain",
+   "Утримання"
+  ],
+  "SLY.title": [
+   "Sly",
+   "Хитра"
+  ],
+  "UNPLAYABLE.title": [
+   "Unplayable",
+   "Неграбельна"
+  ]
+ },
+ "cards": {
+  "ABRASIVE.title": [
+   "Abrasive",
+   "Абразив"
+  ],
+  "ABUNDANCE.title": [
+   "Abundance",
+   ""
+  ],
+  "ACCELERANT.title": [
+   "Accelerant",
+   "Прискорювач"
+  ],
+  "ACCURACY.title": [
+   "Accuracy",
+   "Точність"
+  ],
+  "ACROBATICS.title": [
+   "Acrobatics",
+   "Акробатика"
+  ],
+  "ADAPTIVE_STRIKE.title": [
+   "Adaptive Strike",
+   "Адаптивний Удар"
+  ],
+  "ADRENALINE.title": [
+   "Adrenaline",
+   "Адреналін"
+  ],
+  "AFTERIMAGE.title": [
+   "Afterimage",
+   "Післяобраз"
+  ],
+  "AFTERLIFE.title": [
+   "Afterlife",
+   "Загробне Життя"
+  ],
+  "AGGRESSION.title": [
+   "Aggression",
+   "Агресія"
+  ],
+  "ALCHEMIZE.title": [
+   "Alchemize",
+   "Алхімія"
+  ],
+  "ALIGNMENT.title": [
+   "Alignment",
+   "Вирівнювання"
+  ],
+  "ALL_FOR_ONE.title": [
+   "All for One",
+   "Усі за Одного"
+  ],
+  "ANGER.title": [
+   "Anger",
+   "Гнів"
+  ],
+  "ANOINTED.title": [
+   "Anointed",
+   "Помазана"
+  ],
+  "ANTICIPATE.title": [
+   "Anticipate",
+   "Передчуття"
+  ],
+  "APOTHEOSIS.title": [
+   "Apotheosis",
+   "Апофеоз"
+  ],
+  "APPARITION.title": [
+   "Apparition",
+   "Привид"
+  ],
+  "ARMAMENTS.title": [
+   "Armaments",
+   "Озброєння"
+  ],
+  "ARSENAL.title": [
+   "Arsenal",
+   "Арсенал"
+  ],
+  "ASCENDERS_BANE.title": [
+   "Ascender's Bane",
+   "Прокляття Альпініста"
+  ],
+  "ASHEN_STRIKE.title": [
+   "Ashen Strike",
+   "Удар Праху"
+  ],
+  "ASSASSINATE.title": [
+   "Assassinate",
+   "Вбивство"
+  ],
+  "ASTRAL_PULSE.title": [
+   "Astral Pulse",
+   "Астральний Пульс"
+  ],
+  "AUTOMATION.title": [
+   "Automation",
+   "Автоматизація"
+  ],
+  "BACKFLIP.title": [
+   "Backflip",
+   "Перекид"
+  ],
+  "BACKSTAB.title": [
+   "Backstab",
+   "Ніж у Спину"
+  ],
+  "BAD_LUCK.title": [
+   "Bad Luck",
+   "Невдача"
+  ],
+  "BALL_LIGHTNING.title": [
+   "Ball Lightning",
+   "Куляста Блискавка"
+  ],
+  "BANSHEES_CRY.title": [
+   "Banshee's Cry",
+   "Крик Банші"
+  ],
+  "BARRAGE.title": [
+   "Barrage",
+   "Шквал"
+  ],
+  "BARRICADE.title": [
+   "Barricade",
+   "Барикада"
+  ],
+  "BASH.title": [
+   "Bash",
+   "Прийом"
+  ],
+  "BATTLE_TRANCE.title": [
+   "Battle Trance",
+   "Бойовий Транс"
+  ],
+  "BEACON_OF_HOPE.title": [
+   "Beacon of Hope",
+   "Маяк Надії"
+  ],
+  "BEAM_CELL.title": [
+   "Beam Cell",
+   "Промінева Клітина"
+  ],
+  "BEAT_DOWN.title": [
+   "Beat Down",
+   "Розгром"
+  ],
+  "BEAT_INTO_SHAPE.title": [
+   "Beat into Shape",
+   "Бити, Щоб Кувати"
+  ],
+  "BECKON.title": [
+   "Beckon",
+   "Поклик"
+  ],
+  "BEGONE.title": [
+   "BEGONE!",
+   "ГЕТЬ!"
+  ],
+  "BELIEVE_IN_YOU.title": [
+   "Believe in You",
+   "Вірю в Тебе"
+  ],
+  "BIASED_COGNITION.title": [
+   "Biased Cognition",
+   "Викривлене Пізнання"
+  ],
+  "BIG_BANG.title": [
+   "Big Bang",
+   "Великий Вибух"
+  ],
+  "BLACK_HOLE.title": [
+   "Black Hole",
+   "Чорна Діра"
+  ],
+  "BLADE_DANCE.title": [
+   "Blade Dance",
+   "Танець Клинків"
+  ],
+  "BLADE_OF_INK.title": [
+   "Blade of Ink",
+   "Клинок Чорнила"
+  ],
+  "BLADE_SYMPHONY.title": [
+   "Blade Symphony",
+   ""
+  ],
+  "BLAZE.title": [
+   "Blaze",
+   ""
+  ],
+  "BLIGHT_STRIKE.title": [
+   "Blight Strike",
+   "Згубний Удар"
+  ],
+  "BLOODLETTING.title": [
+   "Bloodletting",
+   "Кровопускання"
+  ],
+  "BLOOD_WALL.title": [
+   "Blood Wall",
+   "Стіна Крові"
+  ],
+  "BLUDGEON.title": [
+   "Bludgeon",
+   "Дрючок"
+  ],
+  "BLUR.title": [
+   "Blur",
+   "Розмиття"
+  ],
+  "BODYGUARD.title": [
+   "Bodyguard",
+   "Охоронець"
+  ],
+  "BODY_SLAM.title": [
+   "Body Slam",
+   "Кидок Тілом"
+  ],
+  "BOLAS.title": [
+   "Bolas",
+   "Бола"
+  ],
+  "BOMBARDMENT.title": [
+   "Bombardment",
+   "Бомбардування"
+  ],
+  "BONE_SHARDS.title": [
+   "Bone Shards",
+   "Уламки Кісток"
+  ],
+  "BOOST_AWAY.title": [
+   "Boost Away",
+   "Прискорення"
+  ],
+  "BOOT_SEQUENCE.title": [
+   "Boot Sequence",
+   "Послідовність Завантаження"
+  ],
+  "BORROWED_TIME.title": [
+   "Borrowed Time",
+   "Позичений Час"
+  ],
+  "BOUNCING_FLASK.title": [
+   "Bouncing Flask",
+   "Колба, що Стрибає"
+  ],
+  "BRAND.title": [
+   "Brand",
+   "Тавро"
+  ],
+  "BREAK.title": [
+   "Break",
+   "Злам"
+  ],
+  "BREAKTHROUGH.title": [
+   "Breakthrough",
+   "Прорив"
+  ],
+  "BRIGHTEST_FLAME.title": [
+   "Brightest Flame",
+   "Найяскравіше Пломʼя"
+  ],
+  "BUBBLE_BUBBLE.title": [
+   "Bubble Bubble",
+   "Бульбашки"
+  ],
+  "BUFFER.title": [
+   "Buffer",
+   "Буфер"
+  ],
+  "BULK_UP.title": [
+   "Bulk Up",
+   "Накачка"
+  ],
+  "BULLET_TIME.title": [
+   "Bullet Time",
+   "Куля Часу"
+  ],
+  "BULLY.title": [
+   "Bully",
+   "Кривдник"
+  ],
+  "BULWARK.title": [
+   "Bulwark",
+   "Бастіон"
+  ],
+  "BUNDLE_OF_JOY.title": [
+   "Bundle of Joy",
+   "Згорток Радості"
+  ],
+  "BURN.title": [
+   "Burn",
+   "Опік"
+  ],
+  "BURNING_PACT.title": [
+   "Burning Pact",
+   "Вогняна Угода"
+  ],
+  "BURST.title": [
+   "Burst",
+   "Спалах"
+  ],
+  "BURY.title": [
+   "Bury",
+   "Поховання"
+  ],
+  "BYRDONIS_EGG.title": [
+   "Byrdonis Egg",
+   "Яйце Бірдоніса"
+  ],
+  "BYRD_SWOOP.title": [
+   "Byrd Swoop",
+   "Налет Птаха"
+  ],
+  "CACOPHONY.title": [
+   "Cacophony",
+   ""
+  ],
+  "CALAMITY.title": [
+   "Calamity",
+   "Лихо"
+  ],
+  "CALCIFY.title": [
+   "Calcify",
+   "Закам'яніння"
+  ],
+  "CALCULATED_GAMBLE.title": [
+   "Calculated Gamble",
+   "Розрахований Ризик"
+  ],
+  "CALL_OF_THE_VOID.title": [
+   "Call of the Void",
+   "Поклик Порожнечі"
+  ],
+  "CALTROPS.title": [
+   "Caltrops",
+   "Колючки"
+  ],
+  "CAPACITOR.title": [
+   "Capacitor",
+   "Конденсатор"
+  ],
+  "CAPTURE_SPIRIT.title": [
+   "Capture Spirit",
+   "Захоплення Духу"
+  ],
+  "CASCADE.title": [
+   "Cascade",
+   "Каскад"
+  ],
+  "CATASTROPHE.title": [
+   "Catastrophe",
+   "Катастрофа"
+  ],
+  "CELESTIAL_MIGHT.title": [
+   "Celestial Might",
+   "Небесна Могутність"
+  ],
+  "CHAOS.title": [
+   "Chaos",
+   "Хаос"
+  ],
+  "CHARGE.title": [
+   "CHARGE!!",
+   "В АТАКУ!!"
+  ],
+  "CHARGE_BATTERY.title": [
+   "Charge Battery",
+   "Заряджання Батареї"
+  ],
+  "CHILD_OF_THE_STARS.title": [
+   "Child of the Stars",
+   "Дитя Зірок"
+  ],
+  "CHILL.title": [
+   "Chill",
+   "Холод"
+  ],
+  "CHRYSALIS.title": [
+   "Chrysalis",
+   "Хризаліда"
+  ],
+  "CINDER.title": [
+   "Cinder",
+   "Жарина"
+  ],
+  "CLASH.title": [
+   "Clash",
+   "Зіткнення"
+  ],
+  "CLAW.title": [
+   "Claw",
+   "Кіготь"
+  ],
+  "CLEANSE.title": [
+   "Cleanse",
+   "Очищення"
+  ],
+  "CLOAK_AND_DAGGER.title": [
+   "Cloak and Dagger",
+   "Плащ і Кинджал"
+  ],
+  "CLOAK_OF_STARS.title": [
+   "Cloak of Stars",
+   "Плащ Зірок"
+  ],
+  "CLUMSY.title": [
+   "Clumsy",
+   "Незграбність"
+  ],
+  "COLD_SNAP.title": [
+   "Cold Snap",
+   "Раптовий Холод"
+  ],
+  "COLLISION_COURSE.title": [
+   "Collision Course",
+   "Курс на Зіткнення"
+  ],
+  "COLOSSUS.title": [
+   "Colossus",
+   "Колос"
+  ],
+  "COMET.title": [
+   "Comet",
+   "Комета"
+  ],
+  "COMPACT.title": [
+   "Compact",
+   "Компактність"
+  ],
+  "COMPILE_DRIVER.title": [
+   "Compile Driver",
+   "Компілятор"
+  ],
+  "CONCOCT.title": [
+   "Concoct",
+   ""
+  ],
+  "CONFLAGRATION.title": [
+   "Conflagration",
+   "Загорання"
+  ],
+  "CONQUEROR.title": [
+   "Conqueror",
+   "Завойовник"
+  ],
+  "CONSTELLATION.title": [
+   "Constellation",
+   ""
+  ],
+  "CONSUMING_SHADOW.title": [
+   "Consuming Shadow",
+   "Поглинаюча Тінь"
+  ],
+  "CONVERGENCE.title": [
+   "Convergence",
+   "Конвергенція"
+  ],
+  "COOLANT.title": [
+   "Coolant",
+   "Охолоджувач"
+  ],
+  "COOLHEADED.title": [
+   "Coolheaded",
+   "Холоднокровність"
+  ],
+  "COORDINATE.title": [
+   "Coordinate",
+   "Координація"
+  ],
+  "CORROSIVE_WAVE.title": [
+   "Corrosive Wave",
+   "Корозійна Хвиля"
+  ],
+  "CORRUPTION.title": [
+   "Corruption",
+   "Корупція"
+  ],
+  "COSMIC_INDIFFERENCE.title": [
+   "Cosmic Indifference",
+   "Космічна Байдужість"
+  ],
+  "COUNTDOWN.title": [
+   "Countdown",
+   "Зворотний Відлік"
+  ],
+  "CRASH_LANDING.title": [
+   "Crash Landing",
+   "Жорстка Посадка"
+  ],
+  "CREATIVE_AI.title": [
+   "Creative AI",
+   "Креативний ШІ"
+  ],
+  "CRESCENT_SPEAR.title": [
+   "Crescent Spear",
+   "Серпоподібний Спис"
+  ],
+  "CRIMSON_MANTLE.title": [
+   "Crimson Mantle",
+   "Багряний Плащ"
+  ],
+  "CRUELTY.title": [
+   "Cruelty",
+   "Жорстокість"
+  ],
+  "CRUSH_UNDER.title": [
+   "Crush Under",
+   "Розчавити"
+  ],
+  "CURSE_OF_THE_BELL.title": [
+   "Curse of the Bell",
+   "Прокляття Дзвону"
+  ],
+  "DAGGER_SPRAY.title": [
+   "Dagger Spray",
+   "Розпилення Кинджалів"
+  ],
+  "DAGGER_THROW.title": [
+   "Dagger Throw",
+   "Кидок Кинджала"
+  ],
+  "DANSE_MACABRE.title": [
+   "Danse Macabre",
+   "Танок Смерті"
+  ],
+  "DARKNESS.title": [
+   "Darkness",
+   "Темрява"
+  ],
+  "DARK_EMBRACE.title": [
+   "Dark Embrace",
+   "Темні Обійми"
+  ],
+  "DARK_SHACKLES.title": [
+   "Dark Shackles",
+   "Темні Кайдани"
+  ],
+  "DASH.title": [
+   "Dash",
+   "Ривок"
+  ],
+  "DAZED.title": [
+   "Dazed",
+   "Запаморочення"
+  ],
+  "DEADLY_POISON.title": [
+   "Deadly Poison",
+   "Смертельна Отрута"
+  ],
+  "DEATHBRINGER.title": [
+   "Deathbringer",
+   "Вісник Смерті"
+  ],
+  "DEATHS_DOOR.title": [
+   "Death's Door",
+   "Двері Смерті"
+  ],
+  "DEATH_MARCH.title": [
+   "Death March",
+   "Марш Смерті"
+  ],
+  "DEBILITATE.title": [
+   "Debilitate",
+   "Ослаблення"
+  ],
+  "DEBRIS.title": [
+   "Debris",
+   "Уламки"
+  ],
+  "DEBT.title": [
+   "Debt",
+   "Боргова Яма"
+  ],
+  "DECAY.title": [
+   "Decay",
+   "Розпад"
+  ],
+  "DECISIONS_DECISIONS.title": [
+   "Decisions, Decisions",
+   "Вирішення, Вирішення"
+  ],
+  "DEFEND_DEFECT.title": [
+   "Defend",
+   "Захист"
+  ],
+  "DEFEND_IRONCLAD.title": [
+   "Defend",
+   "Захист"
+  ],
+  "DEFEND_NECROBINDER.title": [
+   "Defend",
+   "Захист"
+  ],
+  "DEFEND_REGENT.title": [
+   "Defend",
+   "Захист"
+  ],
+  "DEFEND_SILENT.title": [
+   "Defend",
+   "Захист"
+  ],
+  "DEFILE.title": [
+   "Defile",
+   "Безчестя"
+  ],
+  "DEFLECT.title": [
+   "Deflect",
+   "Відбиття"
+  ],
+  "DEFRAGMENT.title": [
+   "Defragment",
+   "Дефрагментація"
+  ],
+  "DEFY.title": [
+   "Defy",
+   "Непокора"
+  ],
+  "DELAY.title": [
+   "Delay",
+   "Затримка"
+  ],
+  "DEMESNE.title": [
+   "Demesne",
+   "Володіння"
+  ],
+  "DEMONIC_SHIELD.title": [
+   "Demonic Shield",
+   "Демонічний Щит"
+  ],
+  "DEMON_FORM.title": [
+   "Demon Form",
+   "Форма Демона"
+  ],
+  "DEPRECATED_CARD.title": [
+   "Deprecated Card",
+   "Застаріла Картка"
+  ],
+  "DESPAIR.title": [
+   "Despair",
+   "Відчай"
+  ],
+  "DEVASTATE.title": [
+   "Devastate",
+   "Спустошення"
+  ],
+  "DEVOUR_LIFE.title": [
+   "Devour Life",
+   "Поглинання Життя"
+  ],
+  "DIRGE.title": [
+   "Dirge",
+   "Жалобна Пісня"
+  ],
+  "DISCOVERY.title": [
+   "Discovery",
+   "Відкриття"
+  ],
+  "DISINTEGRATION.title": [
+   "Disintegration",
+   "Розпад на Атоми"
+  ],
+  "DISMANTLE.title": [
+   "Dismantle",
+   "Демонтаж"
+  ],
+  "DISTRACTION.title": [
+   "Distraction",
+   "Відволікання"
+  ],
+  "DODGE_AND_ROLL.title": [
+   "Dodge and Roll",
+   "Ухилення й Перекид"
+  ],
+  "DOMINATE.title": [
+   "Dominate",
+   "Домінування"
+  ],
+  "DOUBLE_ENERGY.title": [
+   "Double Energy",
+   "Подвійна Енергія"
+  ],
+  "DOUBT.title": [
+   "Doubt",
+   "Сумнів"
+  ],
+  "DOWSING.title": [
+   "Dowsing",
+   ""
+  ],
+  "DRAIN_POWER.title": [
+   "Drain Power",
+   "Висмоктування Сили"
+  ],
+  "DRAMATIC_ENTRANCE.title": [
+   "Dramatic Entrance",
+   "Драматичний Вихід"
+  ],
+  "DREDGE.title": [
+   "Dredge",
+   "Драга"
+  ],
+  "DRUM_OF_BATTLE.title": [
+   "Drum of Battle",
+   "Бойовий Барабан"
+  ],
+  "DUALCAST.title": [
+   "Dualcast",
+   "Дуальне Заклинання"
+  ],
+  "DUAL_WIELD.title": [
+   "Dual Wield",
+   "Бій Двома Клинками"
+  ],
+  "DYING_STAR.title": [
+   "Dying Star",
+   "Згасаюча Зірка"
+  ],
+  "ECHOING_SLASH.title": [
+   "Echoing Slash",
+   "Відлунне Розсічення"
+  ],
+  "ECHO_FORM.title": [
+   "Echo Form",
+   "Форма Відлуння"
+  ],
+  "EIDOLON.title": [
+   "Eidolon",
+   "Ейдолон"
+  ],
+  "END_OF_DAYS.title": [
+   "End of Days",
+   "Кінець Днів"
+  ],
+  "ENERGY_SURGE.title": [
+   "Energy Surge",
+   "Сплеск Енергії"
+  ],
+  "ENFEEBLING_TOUCH.title": [
+   "Enfeebling Touch",
+   "Виснажливий Дотик"
+  ],
+  "ENLIGHTENMENT.title": [
+   "Enlightenment",
+   "Просвітлення"
+  ],
+  "ENTHRALLED.title": [
+   "Enthralled",
+   "Зачарований"
+  ],
+  "ENTRENCH.title": [
+   "Entrench",
+   "Закріплення"
+  ],
+  "ENTROPY.title": [
+   "Entropy",
+   "Ентропія"
+  ],
+  "ENVENOM.title": [
+   "Envenom",
+   "Отруєння"
+  ],
+  "EQUILIBRIUM.title": [
+   "Equilibrium",
+   "Рівновага"
+  ],
+  "ERADICATE.title": [
+   "Eradicate",
+   "Знищення"
+  ],
+  "ESCAPE_PLAN.title": [
+   "Escape Plan",
+   "План Втечі"
+  ],
+  "ETERNAL_ARMOR.title": [
+   "Eternal Armor",
+   "Вічна Броня"
+  ],
+  "EVIL_EYE.title": [
+   "Evil Eye",
+   "Лихе Око"
+  ],
+  "EXPECT_A_FIGHT.title": [
+   "Expect a Fight",
+   "Готовність до Бою"
+  ],
+  "EXPERTISE.title": [
+   "Expertise",
+   "Майстерність"
+  ],
+  "EXPOSE.title": [
+   "Expose",
+   "Викриття"
+  ],
+  "EXTERMINATE.title": [
+   "Exterminate",
+   "Винищення"
+  ],
+  "FADE.title": [
+   "Fade",
+   ""
+  ],
+  "FALLING_STAR.title": [
+   "Falling Star",
+   "Падаюча Зірка"
+  ],
+  "FAN_OF_KNIVES.title": [
+   "Fan of Knives",
+   "Віяло Ножів"
+  ],
+  "FASTEN.title": [
+   "Fasten",
+   "Закріплення Ременя"
+  ],
+  "FEAR.title": [
+   "Fear",
+   "Страх"
+  ],
+  "FEED.title": [
+   "Feed",
+   "Поглинання"
+  ],
+  "FEEDING_FRENZY.title": [
+   "Feeding Frenzy",
+   "Шал Годівлі"
+  ],
+  "FEEL_NO_PAIN.title": [
+   "Feel No Pain",
+   "Не Відчуваю Болю"
+  ],
+  "FERAL.title": [
+   "Feral",
+   "Дикість"
+  ],
+  "FETCH.title": [
+   "Fetch",
+   "Принести"
+  ],
+  "FIEND_FIRE.title": [
+   "Fiend Fire",
+   "Вогонь Демона"
+  ],
+  "FIGHT_ME.title": [
+   "Fight Me!",
+   "Битися зі Мною!"
+  ],
+  "FIGHT_THROUGH.title": [
+   "Fight Through",
+   "Прорватися"
+  ],
+  "FINESSE.title": [
+   "Finesse",
+   "Витонченість"
+  ],
+  "FINISHER.title": [
+   "Finisher",
+   "Фінішер"
+  ],
+  "FISTICUFFS.title": [
+   "Fisticuffs",
+   "Кулачний Бій"
+  ],
+  "FLAK_CANNON.title": [
+   "Flak Cannon",
+   "Зенітна Гармата"
+  ],
+  "FLAME_BARRIER.title": [
+   "Flame Barrier",
+   "Вогняний Бар'єр"
+  ],
+  "FLAME_IN_THE_DARK.title": [
+   "Flame in the Dark",
+   "Вогонь у Темряві"
+  ],
+  "FLANKING.title": [
+   "Flanking",
+   "Флангування"
+  ],
+  "FLASH_OF_STEEL.title": [
+   "Flash of Steel",
+   "Спалах Сталі"
+  ],
+  "FLATTEN.title": [
+   "Flatten",
+   "Розчавлення"
+  ],
+  "FLECHETTES.title": [
+   "Flechettes",
+   "Стріли-Дротики"
+  ],
+  "FLICK_FLACK.title": [
+   "Flick-Flack",
+   "Флік-Флак"
+  ],
+  "FOCUSED_STRIKE.title": [
+   "Focused Strike",
+   "Зосереджений Удар"
+  ],
+  "FOLLY.title": [
+   "Folly",
+   "Безрозсудність"
+  ],
+  "FOOTWORK.title": [
+   "Footwork",
+   "Робота Ніг"
+  ],
+  "FORBIDDEN_GRIMOIRE.title": [
+   "Forbidden Grimoire",
+   "Заборонений Гримуар"
+  ],
+  "FOREGONE_CONCLUSION.title": [
+   "Foregone Conclusion",
+   "Наперед Визначений Висновок"
+  ],
+  "FORGOTTEN_RITUAL.title": [
+   "Forgotten Ritual",
+   "Забутий Ритуал"
+  ],
+  "FRANTIC_ESCAPE.title": [
+   "Frantic Escape",
+   "Панічна Втеча"
+  ],
+  "FRIENDSHIP.title": [
+   "Friendship",
+   "Дружба"
+  ],
+  "FTL.title": [
+   "FTL",
+   "Надсвітлова Швидкість"
+  ],
+  "FUEL.title": [
+   "Fuel",
+   "Паливо"
+  ],
+  "FURNACE.title": [
+   "Furnace",
+   "Горно"
+  ],
+  "FUSION.title": [
+   "Fusion",
+   "Синтез"
+  ],
+  "GAMMA_BLAST.title": [
+   "Gamma Blast",
+   "Гамма-Спалах"
+  ],
+  "GANG_UP.title": [
+   "Gang Up",
+   "Напад Юрбою"
+  ],
+  "GATHER_LIGHT.title": [
+   "Gather Light",
+   "Зібране Світло"
+  ],
+  "GENESIS.title": [
+   "Genesis",
+   "Генезис"
+  ],
+  "GENETIC_ALGORITHM.title": [
+   "Genetic Algorithm",
+   "Генетичний Алгоритм"
+  ],
+  "GHOST_EATER.title": [
+   "Ghost Eater",
+   "Пожирач Духів"
+  ],
+  "GIANT_ROCK.title": [
+   "Giant Rock",
+   "Гігантський Камінь"
+  ],
+  "GLACIER.title": [
+   "Glacier",
+   "Льодовик"
+  ],
+  "GLASSWORK.title": [
+   "Glasswork",
+   "Склодувство"
+  ],
+  "GLIMMER.title": [
+   "Glimmer",
+   "Відблиск"
+  ],
+  "GLIMPSE_BEYOND.title": [
+   "Glimpse Beyond",
+   "Погляд за Межу"
+  ],
+  "GLITTERSTREAM.title": [
+   "Glitterstream",
+   "Блискучий Потік"
+  ],
+  "GLOW.title": [
+   "Glow",
+   "Сяйво"
+  ],
+  "GOLD_AXE.title": [
+   "Gold Axe",
+   "Золота Секира"
+  ],
+  "GOOD_INSTINCTS.title": [
+   "Good Instincts",
+   "Добрі Інстинкти"
+  ],
+  "GO_FOR_THE_EYES.title": [
+   "Go for the Eyes",
+   "У Вічі"
+  ],
+  "GRAND_FINALE.title": [
+   "Grand Finale",
+   "Грандіозний Фінал"
+  ],
+  "GRAVEBLAST.title": [
+   "Graveblast",
+   "Вибух Могили"
+  ],
+  "GRAVE_WARDEN.title": [
+   "Grave Warden",
+   "Хранитель Могил"
+  ],
+  "GREED.title": [
+   "Greed",
+   "Жадібність"
+  ],
+  "GUARDS.title": [
+   "GUARDS!!!",
+   "СТОРОЖА!!!"
+  ],
+  "GUIDING_STAR.title": [
+   "Guiding Star",
+   "Провідна Зірка"
+  ],
+  "GUILTY.title": [
+   "Guilty",
+   "Винний"
+  ],
+  "GUNK_UP.title": [
+   "Gunk Up",
+   "Забруднення"
+  ],
+  "HAILSTORM.title": [
+   "Hailstorm",
+   "Град"
+  ],
+  "HAMMER_TIME.title": [
+   "Hammer Time",
+   "Час Молота"
+  ],
+  "HAND_OF_GREED.title": [
+   "Hand of Greed",
+   "Рука Жадібності"
+  ],
+  "HAND_TRICK.title": [
+   "Hand Trick",
+   "Фокус Рук"
+  ],
+  "HANG.title": [
+   "Hang",
+   "Зашморг"
+  ],
+  "HAUNT.title": [
+   "Haunt",
+   "Переслідування"
+  ],
+  "HAVOC.title": [
+   "Havoc",
+   "Розгардіяш"
+  ],
+  "HAZE.title": [
+   "Haze",
+   "Туман"
+  ],
+  "HEADBUTT.title": [
+   "Headbutt",
+   "Бодання"
+  ],
+  "HEAVENLY_DRILL.title": [
+   "Heavenly Drill",
+   "Небесний Дриль"
+  ],
+  "HEGEMONY.title": [
+   "Hegemony",
+   "Гегемонія"
+  ],
+  "HEIRLOOM_HAMMER.title": [
+   "Heirloom Hammer",
+   "Спадковий Молот"
+  ],
+  "HELIX_DRILL.title": [
+   "Helix Drill",
+   "Спіральний Дриль"
+  ],
+  "HELLO_WORLD.title": [
+   "Hello World",
+   "Привіт, Світ"
+  ],
+  "HELLRAISER.title": [
+   "Hellraiser",
+   "Підбурювач Пекла"
+  ],
+  "HEMOKINESIS.title": [
+   "Hemokinesis",
+   "Гемокінез"
+  ],
+  "HIBERNATE.title": [
+   "Hibernate",
+   ""
+  ],
+  "HIDDEN_CACHE.title": [
+   "Hidden Cache",
+   "Прихований Тайник"
+  ],
+  "HIDDEN_DAGGERS.title": [
+   "Hidden Daggers",
+   "Сховані Кинджали"
+  ],
+  "HIDDEN_GEM.title": [
+   "Hidden Gem",
+   "Прихований Самоцвіт"
+  ],
+  "HIGH_FIVE.title": [
+   "High Five",
+   "Дай Пʼять"
+  ],
+  "HOLOGRAM.title": [
+   "Hologram",
+   "Голограма"
+  ],
+  "HOTFIX.title": [
+   "Hotfix",
+   "Швидке Виправлення"
+  ],
+  "HOWL_FROM_BEYOND.title": [
+   "Howl from Beyond",
+   "Виття з-за Межі"
+  ],
+  "HUDDLE_UP.title": [
+   "Huddle Up",
+   "Зберіться Разом"
+  ],
+  "HYPERBEAM.title": [
+   "Hyperbeam",
+   "Гіперпроменемет"
+  ],
+  "ICE_LANCE.title": [
+   "Ice Lance",
+   "Крижане Копʼя"
+  ],
+  "IGNITION.title": [
+   "Ignition",
+   "Запалення"
+  ],
+  "IMITATION_LEARNING.title": [
+   "Imitation Learning",
+   ""
+  ],
+  "IMMORTALITY.title": [
+   "Immortality",
+   "Безсмертя"
+  ],
+  "IMPALE.title": [
+   "Impale",
+   "Протикання"
+  ],
+  "IMPATIENCE.title": [
+   "Impatience",
+   "Нетерпіння"
+  ],
+  "IMPERVIOUS.title": [
+   "Impervious",
+   "Непроникність"
+  ],
+  "INFECTION.title": [
+   "Infection",
+   "Інфекція"
+  ],
+  "INFERNAL_BLADE.title": [
+   "Infernal Blade",
+   "Інфернальний Клинок"
+  ],
+  "INFERNO.title": [
+   "Inferno",
+   "Пекло"
+  ],
+  "INFINITE_BLADES.title": [
+   "Infinite Blades",
+   "Безмежні Клинки"
+  ],
+  "INFLAME.title": [
+   "Inflame",
+   "Запалювання"
+  ],
+  "INJURY.title": [
+   "Injury",
+   "Травма"
+  ],
+  "INTERCEPT.title": [
+   "Intercept",
+   "Перехоплення"
+  ],
+  "INVOKE.title": [
+   "Invoke",
+   "Заклик"
+  ],
+  "IRON_WAVE.title": [
+   "Iron Wave",
+   "Залізна Хвиля"
+  ],
+  "ITERATION.title": [
+   "Iteration",
+   "Ітерація"
+  ],
+  "I_AM_INVINCIBLE.title": [
+   "I Am Invincible",
+   "Я Незборимий"
+  ],
+  "JACKPOT.title": [
+   "Jackpot",
+   "Джекпот"
+  ],
+  "JACK_OF_ALL_TRADES.title": [
+   "Jack of All Trades",
+   "Майстер на Всі Руки"
+  ],
+  "JUGGERNAUT.title": [
+   "Juggernaut",
+   "Джаггернаут"
+  ],
+  "JUGGLING.title": [
+   "Juggling",
+   "Жонглювання"
+  ],
+  "KINGLY_KICK.title": [
+   "Kingly Kick",
+   "Королівський Копняк"
+  ],
+  "KINGLY_PUNCH.title": [
+   "Kingly Punch",
+   "Королівський Кулак"
+  ],
+  "KNIFE_TRAP.title": [
+   "Knife Trap",
+   "Пастка з Ножем"
+  ],
+  "KNOCKDOWN.title": [
+   "Knockdown",
+   "Збивання з Ніг"
+  ],
+  "KNOCKOUT_BLOW.title": [
+   "Knockout Blow",
+   "Нокаут"
+  ],
+  "KNOW_THY_PLACE.title": [
+   "Know Thy Place",
+   "Знай Своє Місце"
+  ],
+  "LANTERN_KEY.title": [
+   "Lantern Key",
+   "Ключ-Фонар"
+  ],
+  "LARGESSE.title": [
+   "Largesse",
+   "Щедрість"
+  ],
+  "LEADING_STRIKE.title": [
+   "Leading Strike",
+   "Провідний Удар"
+  ],
+  "LEAP.title": [
+   "Leap",
+   "Стрибок"
+  ],
+  "LEGION_OF_BONE.title": [
+   "Legion of Bone",
+   "Легіон Кісток"
+  ],
+  "LEG_SWEEP.title": [
+   "Leg Sweep",
+   "Підсічка"
+  ],
+  "LETHALITY.title": [
+   "Lethality",
+   "Летальність"
+  ],
+  "LIFT.title": [
+   "Lift",
+   "Підняття"
+  ],
+  "LIGHTNING_ROD.title": [
+   "Lightning Rod",
+   "Громовідвід"
+  ],
+  "LOOP.title": [
+   "Loop",
+   "Цикл"
+  ],
+  "LUMINESCE.title": [
+   "Luminesce",
+   "Світіння"
+  ],
+  "LUNAR_BLAST.title": [
+   "Lunar Blast",
+   "Місячний Спалах"
+  ],
+  "MACHINE_LEARNING.title": [
+   "Machine Learning",
+   "Машинне Навчання"
+  ],
+  "MAD_SCIENCE.title": [
+   "Mad Science",
+   "Шалена Наука"
+  ],
+  "MAKE_IT_SO.title": [
+   "Make It So",
+   "Хай Буде Так"
+  ],
+  "MALAISE.title": [
+   "Malaise",
+   "Нездужання"
+  ],
+  "MANGLE.title": [
+   "Mangle",
+   "Калічення"
+  ],
+  "MANIFEST_AUTHORITY.title": [
+   "Manifest Authority",
+   "Виявлена Влада"
+  ],
+  "MASTER_OF_STRATEGY.title": [
+   "Master of Strategy",
+   "Майстер Стратегії"
+  ],
+  "MASTER_PLANNER.title": [
+   "Master Planner",
+   "Майстер Планування"
+  ],
+  "MAUL.title": [
+   "Maul",
+   "Довбня"
+  ],
+  "MAYHEM.title": [
+   "Mayhem",
+   "Безлад"
+  ],
+  "MELANCHOLY.title": [
+   "Melancholy",
+   "Меланхолія"
+  ],
+  "MEMENTO_MORI.title": [
+   "Memento Mori",
+   "Мементо Морі"
+  ],
+  "METAMORPHOSIS.title": [
+   "Metamorphosis",
+   "Метаморфоза"
+  ],
+  "METEOR_SHOWER.title": [
+   "Meteor Shower",
+   "Метеоритний Дощ"
+  ],
+  "METEOR_STRIKE.title": [
+   "Meteor Strike",
+   "Удар Метеорита"
+  ],
+  "MIDNIGHT.title": [
+   "Midnight",
+   ""
+  ],
+  "MIMIC.title": [
+   "Mimic",
+   "Імітація"
+  ],
+  "MIND_BLAST.title": [
+   "Mind Blast",
+   "Ментальний Вибух"
+  ],
+  "MIND_ROT.title": [
+   "Mind Rot",
+   "Гниття Розуму"
+  ],
+  "MINION_DIVE_BOMB.title": [
+   "Minion Dive Bomb",
+   "Бомбардувальник Прислужника"
+  ],
+  "MINION_SACRIFICE.title": [
+   "Minion Sacrifice",
+   "Жертва Прислужника"
+  ],
+  "MINION_STRIKE.title": [
+   "Minion Strike",
+   "Удар Прислужника"
+  ],
+  "MIRAGE.title": [
+   "Mirage",
+   "Міраж"
+  ],
+  "MISERY.title": [
+   "Misery",
+   "Горе"
+  ],
+  "MOCK_ATTACK_CARD.title": [
+   "Mock Attack Card",
+   "Тест: картка Атаки"
+  ],
+  "MOCK_CURSE_CARD.title": [
+   "Mock Curse Card",
+   "Тест: картка Прокляття"
+  ],
+  "MOCK_POWER_CARD.title": [
+   "Mock Power Card",
+   "Тест: картка Таланту"
+  ],
+  "MOCK_QUEST_CARD.title": [
+   "Mock Quest Card",
+   "Тест: картка Завдання"
+  ],
+  "MOCK_SKILL_CARD.title": [
+   "Mock Skill Card",
+   "Тест: картка Навички"
+  ],
+  "MOCK_STATUS_CARD.title": [
+   "Mock Status Card",
+   "Тест: картка Статусу"
+  ],
+  "MODDED.title": [
+   "Modded",
+   "Модифікований"
+  ],
+  "MOLTEN_FIST.title": [
+   "Molten Fist",
+   "Розпечений Кулак"
+  ],
+  "MOMENTUM_STRIKE.title": [
+   "Momentum Strike",
+   "Удар Інерції"
+  ],
+  "MONARCHS_GAZE.title": [
+   "Monarch's Gaze",
+   "Погляд Монарха"
+  ],
+  "MONOLOGUE.title": [
+   "Monologue",
+   "Монолог"
+  ],
+  "MULTI_CAST.title": [
+   "Multi-Cast",
+   "Мульти-Заклинання"
+  ],
+  "MURDER.title": [
+   "Murder",
+   "Вбивство"
+  ],
+  "NECRO_MASTERY.title": [
+   "Necro Mastery",
+   "Майстерність Некромантії"
+  ],
+  "NEGATIVE_PULSE.title": [
+   "Negative Pulse",
+   "Негативний Імпульс"
+  ],
+  "NEOWS_FURY.title": [
+   "Neow's Fury",
+   "Гнів Нео"
+  ],
+  "NEUROSURGE.title": [
+   "Neurosurge",
+   "Нейросплеск"
+  ],
+  "NEUTRALIZE.title": [
+   "Neutralize",
+   "Нейтралізація"
+  ],
+  "NEUTRON_AEGIS.title": [
+   "Neutron Aegis",
+   "Нейтронна Егіда"
+  ],
+  "NIGHTMARE.title": [
+   "Nightmare",
+   "Кошмар"
+  ],
+  "NORMALITY.title": [
+   "Normality",
+   "Нормальність"
+  ],
+  "NOSTALGIA.title": [
+   "Nostalgia",
+   "Ностальгія"
+  ],
+  "NOT_YET.title": [
+   "Not Yet",
+   "Ще Не Час"
+  ],
+  "NOXIOUS_FUMES.title": [
+   "Noxious Fumes",
+   "Шкідливі Випари"
+  ],
+  "NO_ESCAPE.title": [
+   "No Escape",
+   "Без Виходу"
+  ],
+  "NULL.title": [
+   "Null",
+   "Нуль"
+  ],
+  "OBLIVION.title": [
+   "Oblivion",
+   "Забуття"
+  ],
+  "OFFERING.title": [
+   "Offering",
+   "Жертвоприношення"
+  ],
+  "OFF_BY_ONE.title": [
+   "Off by One",
+   "Помилка на Одиницю"
+  ],
+  "OMNISLICE.title": [
+   "Omnislice",
+   "Всеосяжний Розтин"
+  ],
+  "ONE_FOR_ALL.title": [
+   "One for All",
+   ""
+  ],
+  "ONE_TWO_PUNCH.title": [
+   "One-Two Punch",
+   "Раз-Два"
+  ],
+  "ORBIT.title": [
+   "Orbit",
+   "Орбіта"
+  ],
+  "OUTBREAK.title": [
+   "Outbreak",
+   "Спалах Епідемії"
+  ],
+  "OUTMANEUVER.title": [
+   "Outmaneuver",
+   "Маневрування"
+  ],
+  "OUTRAGE.title": [
+   "Outrage",
+   ""
+  ],
+  "OVERCLOCK.title": [
+   "Overclock",
+   "Розгін"
+  ],
+  "PACTS_END.title": [
+   "Pact's End",
+   "Кінець Угоди"
+  ],
+  "PAELS_STRIKE.title": [
+   "Pael's Strike",
+   "Удар Паель"
+  ],
+  "PAGESTORM.title": [
+   "Pagestorm",
+   "Буря Сторінок"
+  ],
+  "PALE_BLUE_DOT.title": [
+   "Pale Blue Dot",
+   "Бліда Блакитна Крапка"
+  ],
+  "PANACHE.title": [
+   "Panache",
+   "Панаш"
+  ],
+  "PANIC_BUTTON.title": [
+   "Panic Button",
+   "Кнопка Паніки"
+  ],
+  "PARRY.title": [
+   "Parry",
+   "Парирування"
+  ],
+  "PARSE.title": [
+   "Parse",
+   "Розбір"
+  ],
+  "PARTICLE_WALL.title": [
+   "Particle Wall",
+   "Стіна з Частинок"
+  ],
+  "PATTER.title": [
+   "Patter",
+   "Балаканина"
+  ],
+  "PECK.title": [
+   "Peck",
+   "Дзьобання"
+  ],
+  "PERFECTED_STRIKE.title": [
+   "Perfected Strike",
+   "Досконалий Удар"
+  ],
+  "PHANTOM_BLADES.title": [
+   "Phantom Blades",
+   "Призрачні Клинки"
+  ],
+  "PHOTON_CUT.title": [
+   "Photon Cut",
+   "Фотонний Розріз"
+  ],
+  "PIERCING_WAIL.title": [
+   "Piercing Wail",
+   "Пронизливий Крик"
+  ],
+  "PILLAGE.title": [
+   "Pillage",
+   "Грабунок"
+  ],
+  "PILLAR_OF_CREATION.title": [
+   "Pillar of Creation",
+   "Стовп Творіння"
+  ],
+  "PINPOINT.title": [
+   "Pinpoint",
+   "Точна Мітка"
+  ],
+  "PITY.title": [
+   "Pity",
+   "Жаль"
+  ],
+  "PLOT.title": [
+   "Plot",
+   ""
+  ],
+  "POISONED_STAB.title": [
+   "Poisoned Stab",
+   "Отруєний Укол"
+  ],
+  "POKE.title": [
+   "Poke",
+   "Штурхання"
+  ],
+  "POMMEL_STRIKE.title": [
+   "Pommel Strike",
+   "Удар Рукояттю"
+  ],
+  "POOR_SLEEP.title": [
+   "Poor Sleep",
+   "Поганий Сон"
+  ],
+  "POUNCE.title": [
+   "Pounce",
+   "Стрибок Хижака"
+  ],
+  "PRECISE_CUT.title": [
+   "Precise Cut",
+   "Точний Розріз"
+  ],
+  "PREDATOR.title": [
+   "Predator",
+   "Хижак"
+  ],
+  "PREPARED.title": [
+   "Prepared",
+   "Підготовлений"
+  ],
+  "PREP_TIME.title": [
+   "Prep Time",
+   "Час Підготовки"
+  ],
+  "PRIMAL_FORCE.title": [
+   "Primal Force",
+   "Первісна Сила"
+  ],
+  "PRODUCTION.title": [
+   "Production",
+   "Виробництво"
+  ],
+  "PROLONG.title": [
+   "Prolong",
+   "Продовження"
+  ],
+  "PROPHESIZE.title": [
+   "Prophesize",
+   "Пророкування"
+  ],
+  "PROTECTOR.title": [
+   "Protector",
+   "Захисник"
+  ],
+  "PROWESS.title": [
+   "Prowess",
+   "Майстерність Бою"
+  ],
+  "PULL_AGGRO.title": [
+   "Pull Aggro",
+   "Привернути Увагу"
+  ],
+  "PULL_FROM_BELOW.title": [
+   "Pull from Below",
+   "Витягнути Знизу"
+  ],
+  "PURITY.title": [
+   "Purity",
+   "Чистота"
+  ],
+  "PUTREFY.title": [
+   "Putrefy",
+   "Гниття"
+  ],
+  "PYRE.title": [
+   "Pyre",
+   "Вогнище"
+  ],
+  "QUADCAST.title": [
+   "Quadcast",
+   "Квадро-Заклинання"
+  ],
+  "QUASAR.title": [
+   "Quasar",
+   "Квазар"
+  ],
+  "QUICK_SLASH.title": [
+   "Quick Slash",
+   "Швидкий Розтин"
+  ],
+  "RADIATE.title": [
+   "Radiate",
+   "Випромінювання"
+  ],
+  "RAGE.title": [
+   "Rage",
+   "Лють"
+  ],
+  "RAINBOW.title": [
+   "Rainbow",
+   "Радуга"
+  ],
+  "RALLY.title": [
+   "Rally",
+   "Збір"
+  ],
+  "RAMPAGE.title": [
+   "Rampage",
+   "Безчинство"
+  ],
+  "RATTLE.title": [
+   "Rattle",
+   "Деренчання"
+  ],
+  "REANIMATE.title": [
+   "Reanimate",
+   "Реанімація"
+  ],
+  "REAP.title": [
+   "Reap",
+   "Жнива"
+  ],
+  "REAPER_FORM.title": [
+   "Reaper Form",
+   "Форма Жнеця"
+  ],
+  "REAVE.title": [
+   "Reave",
+   "Розривання"
+  ],
+  "REBOOT.title": [
+   "Reboot",
+   "Перезавантаження"
+  ],
+  "REBOUND.title": [
+   "Rebound",
+   "Відскік"
+  ],
+  "REFINE_BLADE.title": [
+   "Refine Blade",
+   "Шліфування Клинка"
+  ],
+  "REFLECT.title": [
+   "Reflect",
+   "Відбиття"
+  ],
+  "REFLEX.title": [
+   "Reflex",
+   "Рефлекс"
+  ],
+  "REFRACT.title": [
+   "Refract",
+   "Рефракція"
+  ],
+  "REGRET.title": [
+   "Regret",
+   "Жаль"
+  ],
+  "RELAX.title": [
+   "Relax",
+   "Розслаблення"
+  ],
+  "REND.title": [
+   "Rend",
+   "Роздирання"
+  ],
+  "RESERVES.title": [
+   "Reserves",
+   "Резерви"
+  ],
+  "RESONANCE.title": [
+   "Resonance",
+   "Резонанс"
+  ],
+  "RESTLESSNESS.title": [
+   "Restlessness",
+   "Невгамовність"
+  ],
+  "RICOCHET.title": [
+   "Ricochet",
+   "Відбиття"
+  ],
+  "RIGHT_HAND_HAND.title": [
+   "Right Hand Hand",
+   "Права Рука-Помічниця"
+  ],
+  "RIP_AND_TEAR.title": [
+   "Rip and Tear",
+   "Рвати й Терзати"
+  ],
+  "ROCKET_PUNCH.title": [
+   "Rocket Punch",
+   "Реактивний Кулак"
+  ],
+  "ROLLING_BOULDER.title": [
+   "Rolling Boulder",
+   "Котячийся Валун"
+  ],
+  "ROYALTIES.title": [
+   "Royalties",
+   "Роялті"
+  ],
+  "ROYAL_GAMBLE.title": [
+   "Royal Gamble",
+   "Королівська Гра"
+  ],
+  "RUPTURE.title": [
+   "Rupture",
+   "Розрив"
+  ],
+  "SACRIFICE.title": [
+   "Sacrifice",
+   "Жертвоприношення"
+  ],
+  "SALVO.title": [
+   "Salvo",
+   "Залп"
+  ],
+  "SCAVENGE.title": [
+   "Scavenge",
+   "Збирання"
+  ],
+  "SCOURGE.title": [
+   "Scourge",
+   "Бич"
+  ],
+  "SCRAPE.title": [
+   "Scrape",
+   "Зачищення"
+  ],
+  "SCRAWL.title": [
+   "Scrawl",
+   "Писанина"
+  ],
+  "SCULPTING_STRIKE.title": [
+   "Sculpting Strike",
+   "Скульптурний Удар"
+  ],
+  "SEANCE.title": [
+   "Seance",
+   "Сеанс"
+  ],
+  "SECOND_WIND.title": [
+   "Second Wind",
+   "Другий Подих"
+  ],
+  "SECRET_TECHNIQUE.title": [
+   "Secret Technique",
+   "Секретна Техніка"
+  ],
+  "SECRET_WEAPON.title": [
+   "Secret Weapon",
+   "Секретна Зброя"
+  ],
+  "SEEKER_STRIKE.title": [
+   "Seeker Strike",
+   "Удар Шукача"
+  ],
+  "SEEKING_EDGE.title": [
+   "Seeking Edge",
+   "Шукаюче Лезо"
+  ],
+  "SENTRY_MODE.title": [
+   "Sentry Mode",
+   "Режим Вартового"
+  ],
+  "SERPENT_FORM.title": [
+   "Serpent Form",
+   "Форма Змії"
+  ],
+  "SETUP_STRIKE.title": [
+   "Setup Strike",
+   "Підготовчий Удар"
+  ],
+  "SEVEN_STARS.title": [
+   "Seven Stars",
+   "Сім Зірок"
+  ],
+  "SEVERANCE.title": [
+   "Severance",
+   "Розрив"
+  ],
+  "SHADOWMELD.title": [
+   "Shadowmeld",
+   "Тінезлиття"
+  ],
+  "SHADOW_SHIELD.title": [
+   "Shadow Shield",
+   "Тіньовий Щит"
+  ],
+  "SHADOW_STEP.title": [
+   "Shadow Step",
+   "Тіньовий Крок"
+  ],
+  "SHAME.title": [
+   "Shame",
+   "Сором"
+  ],
+  "SHARED_FATE.title": [
+   "Shared Fate",
+   "Спільна Доля"
+  ],
+  "SHARP_EDGE.title": [
+   "Sharp Edge",
+   "Гостре Лезо"
+  ],
+  "SHATTER.title": [
+   "Shatter",
+   "Розбиття"
+  ],
+  "SHINING_STRIKE.title": [
+   "Shining Strike",
+   "Осяйний Удар"
+  ],
+  "SHIV.title": [
+   "Shiv",
+   "Стилет"
+  ],
+  "SHOCKWAVE.title": [
+   "Shockwave",
+   "Ударна Хвиля"
+  ],
+  "SHROUD.title": [
+   "Shroud",
+   "Покрив"
+  ],
+  "SHRUG_IT_OFF.title": [
+   "Shrug It Off",
+   "Не Зважати"
+  ],
+  "SIC_EM.title": [
+   "Sic 'Em",
+   "Фас!"
+  ],
+  "SIDESTEP.title": [
+   "Sidestep",
+   ""
+  ],
+  "SIGNAL_BOOST.title": [
+   "Signal Boost",
+   "Підсилення Сигналу"
+  ],
+  "SKEWER.title": [
+   "Skewer",
+   "Шампур"
+  ],
+  "SKIM.title": [
+   "Skim",
+   "Побіжний Погляд"
+  ],
+  "SLEIGHT_OF_FLESH.title": [
+   "Sleight of Flesh",
+   "Фокус Плоті"
+  ],
+  "SLICE.title": [
+   "Slice",
+   "Розтин"
+  ],
+  "SLIMED.title": [
+   "Slimed",
+   "Заслизнення"
+  ],
+  "SLOTH.title": [
+   "Sloth",
+   "Лінь"
+  ],
+  "SMOKESTACK.title": [
+   "Smokestack",
+   "Димова Труба"
+  ],
+  "SNAKEBITE.title": [
+   "Snakebite",
+   "Укус Змії"
+  ],
+  "SNAP.title": [
+   "Snap",
+   "Хапок"
+  ],
+  "SNEAKY.title": [
+   "Sneaky",
+   "Хитрун"
+  ],
+  "SOLAR_STRIKE.title": [
+   "Solar Strike",
+   "Сонячний Удар"
+  ],
+  "SOOT.title": [
+   "Soot",
+   "Сажа"
+  ],
+  "SOUL.title": [
+   "Soul",
+   "Душа"
+  ],
+  "SOULBOUND.title": [
+   "Soulbound",
+   ""
+  ],
+  "SOUL_STORM.title": [
+   "Soul Storm",
+   "Буря Душ"
+  ],
+  "SOVEREIGN_BLADE.title": [
+   "Sovereign Blade",
+   "Суверенний Клинок"
+  ],
+  "SOW.title": [
+   "Sow",
+   "Посів"
+  ],
+  "SPECTRUM_SHIFT.title": [
+   "Spectrum Shift",
+   "Зсув Спектра"
+  ],
+  "SPEEDSTER.title": [
+   "Speedster",
+   "Спідстер"
+  ],
+  "SPIKED.title": [
+   "Spiked",
+   "Шипований"
+  ],
+  "SPINNER.title": [
+   "Spinner",
+   "Веретено"
+  ],
+  "SPIRIT_OF_ASH.title": [
+   "Spirit of Ash",
+   "Дух Праху"
+  ],
+  "SPITE.title": [
+   "Spite",
+   "Злість"
+  ],
+  "SPLASH.title": [
+   "Splash",
+   "Сплеск"
+  ],
+  "SPOILS_MAP.title": [
+   "Spoils Map",
+   "Карта Скарбів"
+  ],
+  "SPOILS_OF_BATTLE.title": [
+   "Spoils of Battle",
+   "Трофеї Бою"
+  ],
+  "SPORE_MIND.title": [
+   "Spore Mind",
+   "Розум Спор"
+  ],
+  "SPUR.title": [
+   "Spur",
+   "Шпора"
+  ],
+  "SQUASH.title": [
+   "Squash",
+   "Розчавлення"
+  ],
+  "SQUEEZE.title": [
+   "Squeeze",
+   "Стискання"
+  ],
+  "STACK.title": [
+   "Stack",
+   "Стос"
+  ],
+  "STAMPEDE.title": [
+   "Stampede",
+   "Стампід"
+  ],
+  "STARDUST.title": [
+   "Stardust",
+   "Зорянийпил"
+  ],
+  "STAR_BLAST.title": [
+   "Star Blast",
+   "Зоряний Спалах"
+  ],
+  "STAR_SHIELD.title": [
+   "Star Shield",
+   "Зоряний Щит"
+  ],
+  "STOKE.title": [
+   "Stoke",
+   "Розпалювання"
+  ],
+  "STOMP.title": [
+   "Stomp",
+   "Тупіт"
+  ],
+  "STONE_ARMOR.title": [
+   "Stone Armor",
+   "Кам'яна Броня"
+  ],
+  "STORM.title": [
+   "Storm",
+   "Шторм"
+  ],
+  "STORM_OF_STEEL.title": [
+   "Storm of Steel",
+   "Сталевий Шторм"
+  ],
+  "STRANGLE.title": [
+   "Strangle",
+   "Удушення"
+  ],
+  "STRATAGEM.title": [
+   "Stratagem",
+   "Стратегема"
+  ],
+  "STRIKE_DEFECT.title": [
+   "Strike",
+   "Удар"
+  ],
+  "STRIKE_IRONCLAD.title": [
+   "Strike",
+   "Удар"
+  ],
+  "STRIKE_NECROBINDER.title": [
+   "Strike",
+   "Удар"
+  ],
+  "STRIKE_REGENT.title": [
+   "Strike",
+   "Удар"
+  ],
+  "STRIKE_SILENT.title": [
+   "Strike",
+   "Удар"
+  ],
+  "SUBROUTINE.title": [
+   "Subroutine",
+   "Підпрограма"
+  ],
+  "SUCKER_PUNCH.title": [
+   "Sucker Punch",
+   "Підступний Стусан"
+  ],
+  "SUMMON_FORTH.title": [
+   "Summon Forth",
+   "Прикликання"
+  ],
+  "SUNDER.title": [
+   "Sunder",
+   "Розкол"
+  ],
+  "SUPERCRITICAL.title": [
+   "Supercritical",
+   "Суперкритичність"
+  ],
+  "SUPERMASSIVE.title": [
+   "Supermassive",
+   "Супермасивний"
+  ],
+  "SUPPRESS.title": [
+   "Suppress",
+   "Придушення"
+  ],
+  "SURVIVOR.title": [
+   "Survivor",
+   "Вцілілий"
+  ],
+  "SWEEPING_BEAM.title": [
+   "Sweeping Beam",
+   "Промінь, що Косить"
+  ],
+  "SWEEPING_GAZE.title": [
+   "Sweeping Gaze",
+   "Пронизливий Погляд"
+  ],
+  "SWIFT_STRIKE.title": [
+   "Swift Strike",
+   "Швидкий Удар"
+  ],
+  "SWORD_BOOMERANG.title": [
+   "Sword Boomerang",
+   "Бумеранг-Меч"
+  ],
+  "SWORD_SAGE.title": [
+   "Sword Sage",
+   "Мудрець Клинка"
+  ],
+  "SYNCHRONIZE.title": [
+   "Synchronize",
+   "Синхронізація"
+  ],
+  "SYNTHESIS.title": [
+   "Synthesis",
+   "Синтез"
+  ],
+  "TACTICIAN.title": [
+   "Tactician",
+   "Тактик"
+  ],
+  "TAG_TEAM.title": [
+   "Tag Team",
+   "Дует"
+  ],
+  "TANK.title": [
+   "Tank",
+   "Танк"
+  ],
+  "TAUNT.title": [
+   "Taunt",
+   "Кепкування"
+  ],
+  "TEAR_ASUNDER.title": [
+   "Tear Asunder",
+   "Розірвати на Шмаття"
+  ],
+  "TEMPEST.title": [
+   "Tempest",
+   "Буря"
+  ],
+  "TERRAFORMING.title": [
+   "Terraforming",
+   "Тераформування"
+  ],
+  "TESLA_COIL.title": [
+   "Tesla Coil",
+   "Котушка Тесли"
+  ],
+  "TEZCATARAS_MIGHT.title": [
+   "Tezcatara's Might",
+   "Могутність Тецкатари"
+  ],
+  "THE_BALL.title": [
+   "The Ball",
+   ""
+  ],
+  "THE_BOMB.title": [
+   "The Bomb",
+   "Бомба"
+  ],
+  "THE_GAMBIT.title": [
+   "The Gambit",
+   "Гамбіт"
+  ],
+  "THE_HUNT.title": [
+   "The Hunt",
+   "Полювання"
+  ],
+  "THE_SCYTHE.title": [
+   "The Scythe",
+   "Коса"
+  ],
+  "THE_SEALED_THRONE.title": [
+   "The Sealed Throne",
+   "Запечатаний Трон"
+  ],
+  "THE_SMITH.title": [
+   "The Smith",
+   "Кузнець"
+  ],
+  "THINKING_AHEAD.title": [
+   "Thinking Ahead",
+   "Думати Наперед"
+  ],
+  "THRASH.title": [
+   "Thrash",
+   "Молотити"
+  ],
+  "THRUMMING_HATCHET.title": [
+   "Thrumming Hatchet",
+   "Гудючий Топірець"
+  ],
+  "THUNDER.title": [
+   "Thunder",
+   "Грім"
+  ],
+  "THUNDERCLAP.title": [
+   "Thunderclap",
+   "Гуркіт Грому"
+  ],
+  "TIMES_UP.title": [
+   "Time's Up",
+   "Час Вийшов"
+  ],
+  "TOOLS_OF_THE_TRADE.title": [
+   "Tools of the Trade",
+   "Інструменти Ремесла"
+  ],
+  "TORIC_TOUGHNESS.title": [
+   "Toric Toughness",
+   "Торична Витривалість"
+  ],
+  "TOXIC.title": [
+   "Toxic",
+   "Токсичність"
+  ],
+  "TRACKING.title": [
+   "Tracking",
+   "Стеження"
+  ],
+  "TRAINING_STRIKE.title": [
+   "Training Strike",
+   "Тренувальний Удар"
+  ],
+  "TRANSFIGURE.title": [
+   "Transfigure",
+   "Перетворення"
+  ],
+  "TRASH_TO_TREASURE.title": [
+   "Trash to Treasure",
+   "Скарб зі Сміття"
+  ],
+  "TREMBLE.title": [
+   "Tremble",
+   "Тремтіння"
+  ],
+  "TRUE_GRIT.title": [
+   "True Grit",
+   "Справжня Мужність"
+  ],
+  "TURBO.title": [
+   "TURBO",
+   "ТУРБО"
+  ],
+  "TUTOR.title": [
+   "Tutor",
+   ""
+  ],
+  "TWIN_STRIKE.title": [
+   "Twin Strike",
+   "Подвійний Удар"
+  ],
+  "TYRANNY.title": [
+   "Tyranny",
+   "Тиранія"
+  ],
+  "ULTIMATE_DEFEND.title": [
+   "Ultimate Defend",
+   "Найвищий Захист"
+  ],
+  "ULTIMATE_STRIKE.title": [
+   "Ultimate Strike",
+   "Найвищий Удар"
+  ],
+  "UNDEATH.title": [
+   "Undeath",
+   "Не-Смерть"
+  ],
+  "UNDERWORLD.title": [
+   "Underworld",
+   ""
+  ],
+  "UNLEASH.title": [
+   "Unleash",
+   "Звільнення"
+  ],
+  "UNMOVABLE.title": [
+   "Unmovable",
+   "Незрушний"
+  ],
+  "UNRELENTING.title": [
+   "Unrelenting",
+   "Невпинний"
+  ],
+  "UNTOUCHABLE.title": [
+   "Untouchable",
+   "Недоторканний"
+  ],
+  "UPPERCUT.title": [
+   "Uppercut",
+   "Аперкот"
+  ],
+  "UPROAR.title": [
+   "Uproar",
+   "Заворушення"
+  ],
+  "UP_MY_SLEEVE.title": [
+   "Up My Sleeve",
+   "Туз у Рукаві"
+  ],
+  "VEILPIERCER.title": [
+   "Veilpiercer",
+   "Пронизувач Завіси"
+  ],
+  "VENERATE.title": [
+   "Venerate",
+   "Шанування"
+  ],
+  "VETERAN.title": [
+   "Veteran",
+   "Ветеран"
+  ],
+  "VICIOUS.title": [
+   "Vicious",
+   "Лютий"
+  ],
+  "VISIONS_OF_GRANDEUR.title": [
+   "Visions of Grandeur",
+   "Видіння Величі"
+  ],
+  "VOID.title": [
+   "Void",
+   "Порожнеча"
+  ],
+  "VOID_FORM.title": [
+   "Void Form",
+   "Форма Порожнечі"
+  ],
+  "VOLLEY.title": [
+   "Volley",
+   "Залп"
+  ],
+  "VOLTAIC.title": [
+   "Voltaic",
+   "Вольтаїк"
+  ],
+  "WARP_SPACE.title": [
+   "Warp Space",
+   "Викривлення Простору"
+  ],
+  "WASTE_AWAY.title": [
+   "Waste Away",
+   "Виснаження"
+  ],
+  "WELL_LAID_PLANS.title": [
+   "Well-Laid Plans",
+   "Добре Сплановано"
+  ],
+  "WHIRLWIND.title": [
+   "Whirlwind",
+   "Вихор"
+  ],
+  "WHISTLE.title": [
+   "Whistle",
+   "Свист"
+  ],
+  "WHITE_NOISE.title": [
+   "White Noise",
+   "Білий Шум"
+  ],
+  "WISH.title": [
+   "Wish",
+   "Бажання"
+  ],
+  "WISP.title": [
+   "Wisp",
+   "Вогник"
+  ],
+  "WITHER.title": [
+   "Wither",
+   "Висихання"
+  ],
+  "WOUND.title": [
+   "Wound",
+   "Рана"
+  ],
+  "WRAITH_FORM.title": [
+   "Wraith Form",
+   "Форма Привида"
+  ],
+  "WRITHE.title": [
+   "Writhe",
+   "Звивання"
+  ],
+  "WROUGHT_IN_WAR.title": [
+   "Wrought in War",
+   "Викуваний у Війні"
+  ],
+  "ZAP.title": [
+   "Zap",
+   "Зап"
+  ]
+ },
+ "characters": {
+  "DEFECT.title": [
+   "The Defect",
+   "Дефект"
+  ],
+  "DEPRECATED_CHARACTER.title": [
+   "Deprecated Character",
+   "Застарілий персонаж"
+  ],
+  "DEPRIVED.title": [
+   "Deprived",
+   "Позбавлений"
+  ],
+  "IRONCLAD.title": [
+   "The Ironclad",
+   "Латник"
+  ],
+  "LOCKED.title": [
+   "???",
+   "???"
+  ],
+  "NECROBINDER.title": [
+   "The Necrobinder",
+   "Некров'яз"
+  ],
+  "RANDOM_CHARACTER.title": [
+   "Random",
+   "Випадковий"
+  ],
+  "REGENT.title": [
+   "The Regent",
+   "Регент"
+  ],
+  "SILENT.title": [
+   "The Silent",
+   "Тиша"
+  ]
+ },
+ "enchantments": {
+  "ADROIT.title": [
+   "Adroit",
+   "Вправна"
+  ],
+  "CLONE.title": [
+   "Clone",
+   "Клон"
+  ],
+  "CORRUPTED.title": [
+   "Corrupted",
+   "Зіпсована"
+  ],
+  "DEPRECATED_ENCHANTMENT.title": [
+   "Deprecated",
+   "Застаріле"
+  ],
+  "GLAM.title": [
+   "Glam",
+   "Гламурна"
+  ],
+  "GOOPY.title": [
+   "Goopy",
+   "Слизька"
+  ],
+  "IMBUED.title": [
+   "Imbued",
+   "Наснажена"
+  ],
+  "INKY.title": [
+   "Inky",
+   "Чорнильна"
+  ],
+  "INSTINCT.title": [
+   "Instinct",
+   "Інстинкт"
+  ],
+  "MOCK_FREE_ENCHANTMENT.title": [
+   "Mock Free Enchantment",
+   "Тест: безкоштовне чарування"
+  ],
+  "MOMENTUM.title": [
+   "Momentum",
+   "Імпульс"
+  ],
+  "NIMBLE.title": [
+   "Nimble",
+   "Спритна"
+  ],
+  "PERFECT_FIT.title": [
+   "Perfect Fit",
+   "Ідеальний Підбір"
+  ],
+  "ROYALLY_APPROVED.title": [
+   "Royally Approved",
+   "Королівське Схвалення"
+  ],
+  "SHARP.title": [
+   "Sharp",
+   "Гостра"
+  ],
+  "SLITHER.title": [
+   "Slither",
+   "Змійка"
+  ],
+  "SLUMBERING_ESSENCE.title": [
+   "Slumbering Essence",
+   "Сонна Есенція"
+  ],
+  "SOULS_POWER.title": [
+   "Soul's Power",
+   "Сила Душі"
+  ],
+  "SOWN.title": [
+   "Sown",
+   "Посіяна"
+  ],
+  "SPIRAL.title": [
+   "Spiral",
+   "Спіраль"
+  ],
+  "STEADY.title": [
+   "Steady",
+   "Стійка"
+  ],
+  "SWIFT.title": [
+   "Swift",
+   "Швидка"
+  ],
+  "TEZCATARAS_EMBER.title": [
+   "Tezcatara's Ember",
+   "Жар Тецкатари"
+  ],
+  "VIGOROUS.title": [
+   "Vigorous",
+   "Енергійна"
+  ]
+ },
+ "encounters": {
+  "AEONGLASS_BOSS.title": [
+   "Aeonglass",
+   "Еонскло"
+  ],
+  "AXEBOTS_NORMAL.title": [
+   "Axebot",
+   "Сокироробот"
+  ],
+  "BATTLEWORN_DUMMY_EVENT_V1_ENCOUNTER.title": [
+   "Battleworn Dummy",
+   ""
+  ],
+  "BATTLEWORN_DUMMY_EVENT_V2_ENCOUNTER.title": [
+   "Battleworn Dummy",
+   ""
+  ],
+  "BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER.title": [
+   "Battleworn Dummy",
+   ""
+  ],
+  "BOWLBUGS_NORMAL.title": [
+   "Bowlbug Swarm",
+   "Рій Чашкожуків"
+  ],
+  "BOWLBUGS_WEAK.title": [
+   "Bowlbugs",
+   "Чашкожуки"
+  ],
+  "BYGONE_EFFIGY_ELITE.title": [
+   "Bygone Effigy",
+   "Прадавній Ідол"
+  ],
+  "BYRDONIS_ELITE.title": [
+   "Byrdonis",
+   "Бірдоніс"
+  ],
+  "CEREMONIAL_BEAST_BOSS.title": [
+   "Ceremonial Beast",
+   "Церемоніальний Звір"
+  ],
+  "CHOMPERS_NORMAL.title": [
+   "An Automaton Pair",
+   "Пара Автоматонів"
+  ],
+  "CONSTRUCT_MENAGERIE_NORMAL.title": [
+   "Construct Menagerie",
+   "Зверинець Конструктів"
+  ],
+  "CORPSE_SLUGS_NORMAL.title": [
+   "Many Corpse Slugs",
+   "Численні Трупні Слимаки"
+  ],
+  "CORPSE_SLUGS_WEAK.title": [
+   "Corpse Slugs",
+   "Трупні Слимаки"
+  ],
+  "CUBEX_CONSTRUCT_NORMAL.title": [
+   "Cubex Construct",
+   "Конструкт Кьюбекс"
+  ],
+  "CULTISTS_NORMAL.title": [
+   "Cultists",
+   "Культисти"
+  ],
+  "DECIMILLIPEDE_ELITE.title": [
+   "The Decimillipede",
+   "Децимілліпед"
+  ],
+  "DENSE_VEGETATION_EVENT_ENCOUNTER.title": [
+   "Wrigglers",
+   "Звивайки"
+  ],
+  "DEPRECATED_ENCOUNTER.title": [
+   "Deprecated Encounter",
+   "Застаріла Зустріч"
+  ],
+  "DEVOTED_SCULPTOR_WEAK.title": [
+   "Devoted Sculptor",
+   "Відданий Скульптор"
+  ],
+  "ENTOMANCER_ELITE.title": [
+   "Entomancer",
+   "Ентомант"
+  ],
+  "EXOSKELETONS_NORMAL.title": [
+   "Many Exoskeletons",
+   "Численні Екзоскелети"
+  ],
+  "EXOSKELETONS_WEAK.title": [
+   "Exoskeletons",
+   "Екзоскелети"
+  ],
+  "FABRICATOR_NORMAL.title": [
+   "Fabricator",
+   "Фабрикатор"
+  ],
+  "FAKE_MERCHANT_EVENT_ENCOUNTER.title": [
+   "The Merchant???",
+   "Торговець???"
+  ],
+  "FLYCONID_NORMAL.title": [
+   "Shroom and Slime",
+   "Гриб і Слиз"
+  ],
+  "FLYCONID_WEAK.title": [
+   "Flyconid",
+   "Флайконід"
+  ],
+  "FOGMOG_NORMAL.title": [
+   "Fogmog",
+   "Фогмог"
+  ],
+  "FOSSIL_STALKER_NORMAL.title": [
+   "Fossil Stalker",
+   "Кам'яний Переслідувач"
+  ],
+  "FROG_KNIGHT_NORMAL.title": [
+   "Frog Knight",
+   "Жаб'ячий Лицар"
+  ],
+  "FUZZY_WURM_CRAWLER_WEAK.title": [
+   "Fuzzy Wurm Crawler",
+   "Пухнастий Повзучий Черв'як"
+  ],
+  "GLOBE_HEAD_NORMAL.title": [
+   "A Lone Globe Head",
+   "Одинока Глобоголова"
+  ],
+  "GREMLIN_MERC_NORMAL.title": [
+   "Two Gremlins in a Trenchcoat",
+   "Двоє Гремлінів у Плащі"
+  ],
+  "HAUNTED_SHIP_NORMAL.title": [
+   "Haunted Ship",
+   "Корабель-Привид"
+  ],
+  "HUNTER_KILLER_NORMAL.title": [
+   "Hunter Killer",
+   "Мисливець-Вбивця"
+  ],
+  "INFESTED_PRISMS_ELITE.title": [
+   "Infested Prism",
+   "Заражена Призма"
+  ],
+  "INKLETS_NORMAL.title": [
+   "Inklets",
+   "Чорнильнята"
+  ],
+  "KAISER_CRAB_BOSS.title": [
+   "Kaiser Crab",
+   "Кайзер-Краб"
+  ],
+  "KNIGHTS_ELITE.title": [
+   "Knight Gang",
+   "Банда Лицарів"
+  ],
+  "KNOWLEDGE_DEMON_BOSS.title": [
+   "Knowledge Demon",
+   "Демон Знання"
+  ],
+  "LAGAVULIN_MATRIARCH_BOSS.title": [
+   "Lagavulin Matriarch",
+   "Матріарх Лагавулін"
+  ],
+  "LIVING_FOG_NORMAL.title": [
+   "Living Fog",
+   "Живий Туман"
+  ],
+  "LOUSE_PROGENITOR_NORMAL.title": [
+   "Louse Progenitor",
+   "Прародителька Вошей"
+  ],
+  "MAWLER_NORMAL.title": [
+   "Mawler",
+   "Жерун"
+  ],
+  "MECHA_KNIGHT_ELITE.title": [
+   "Mecha Knight",
+   "Мехалицар"
+  ],
+  "MYSTERIOUS_KNIGHT_EVENT_ENCOUNTER.title": [
+   "Mysterious Knight",
+   "Таємничий Лицар"
+  ],
+  "MYTES_NORMAL.title": [
+   "Mass of Mytes",
+   "Юрба Майтів"
+  ],
+  "NIBBITS_NORMAL.title": [
+   "A Pair of Nibbits",
+   "Пара Ніббітів"
+  ],
+  "NIBBITS_WEAK.title": [
+   "A Lone Nibbit",
+   "Одинокий Ніббіт"
+  ],
+  "OVERGROWTH_CRAWLERS.title": [
+   "Overgrowth Crawlers",
+   "Повзуни Заростей"
+  ],
+  "OVERGROWTH_WILDLIFE.title": [
+   "Overgrowth Wildlife",
+   "Дикі Тварини Заростей"
+  ],
+  "OVICOPTER_NORMAL.title": [
+   "Ovicopter",
+   "Овікоптер"
+  ],
+  "OWL_MAGISTRATE_NORMAL.title": [
+   "Owl Magistrate",
+   "Сова-Магістрат"
+  ],
+  "PHANTASMAL_GARDENERS_ELITE.title": [
+   "Phantasmal Gardeners",
+   "Фантомні Садівники"
+  ],
+  "PHROG_PARASITE_ELITE.title": [
+   "Phrog Parasite",
+   "Фрог-Паразит"
+  ],
+  "PUNCH_CONSTRUCT_NORMAL.title": [
+   "Punch Construct",
+   "Бойовий Конструкт"
+  ],
+  "PUNCH_OFF_EVENT_ENCOUNTER.title": [
+   "Punch Constructs",
+   "Бойові Конструкти"
+  ],
+  "QUEEN_BOSS.title": [
+   "Queen",
+   "Королева"
+  ],
+  "RUBY_RAIDERS_NORMAL.title": [
+   "Ruby Raiders",
+   "Рубінові Рейдери"
+  ],
+  "SCROLLS_OF_BITING_NORMAL.title": [
+   "Many Scrolls of Biting",
+   "Численні Свитки Укусу"
+  ],
+  "SCROLLS_OF_BITING_WEAK.title": [
+   "Scrolls of Biting",
+   "Свитки Укусу"
+  ],
+  "SEAPUNK_NORMAL.title": [
+   "Underdocks Wildlife",
+   "Дика Природа Нижніх Доків"
+  ],
+  "SEAPUNK_WEAK.title": [
+   "Seapunk",
+   "Сіпанк"
+  ],
+  "SEWER_CLAM_NORMAL.title": [
+   "Sewer Clam",
+   "Каналізаційна Мушля"
+  ],
+  "SHRINKER_BEETLE_WEAK.title": [
+   "Shrinker Beetle",
+   "Жук-Зменшувач"
+  ],
+  "SKULKING_COLONY_ELITE.title": [
+   "Skulking Colony",
+   "Підступна Колонія"
+  ],
+  "SLIMED_BERSERKER_NORMAL.title": [
+   "Slimed Berserker",
+   "Ослизлий Берсерк"
+  ],
+  "SLIMES_NORMAL.title": [
+   "Swarm of Slimes",
+   "Рій Слизів"
+  ],
+  "SLIMES_WEAK.title": [
+   "Group of Slimes",
+   "Група Слизів"
+  ],
+  "SLITHERING_STRANGLER_NORMAL.title": [
+   "Strangler and Friend",
+   "Душитель і Друг"
+  ],
+  "SLUDGE_SPINNER_WEAK.title": [
+   "Sludge Spinner",
+   "Слизовий Тенетник"
+  ],
+  "SLUMBERING_BEETLE_NORMAL.title": [
+   "Slumber Party",
+   "Вечірка Сонних"
+  ],
+  "SNAPPING_JAXFRUIT_NORMAL.title": [
+   "Overgrowth Flora",
+   "Флора Заростей"
+  ],
+  "SOUL_FYSH_BOSS.title": [
+   "Soul Fysh",
+   "Душериба"
+  ],
+  "SOUL_NEXUS_ELITE.title": [
+   "Soul Nexus",
+   "Вузол Душ"
+  ],
+  "SPINY_TOAD_NORMAL.title": [
+   "Spiny Toad",
+   "Колюча Ропуха"
+  ],
+  "TERROR_EEL_ELITE.title": [
+   "Terror Eel",
+   "Вугор Жаху"
+  ],
+  "TEST_SUBJECT_BOSS.title": [
+   "Test Subject",
+   "Піддослідний"
+  ],
+  "THE_ARCHITECT_EVENT_ENCOUNTER.title": [
+   "The Architect",
+   "Архітектор"
+  ],
+  "THE_INSATIABLE_BOSS.title": [
+   "The Insatiable",
+   "Невгамовний"
+  ],
+  "THE_KIN_BOSS.title": [
+   "The Kin",
+   "Рід"
+  ],
+  "THE_LOST_AND_FORGOTTEN_NORMAL.title": [
+   "Lost and Forgotten",
+   "Втрачені й Забуті"
+  ],
+  "THE_OBSCURA_NORMAL.title": [
+   "The Obscura",
+   "Обскура"
+  ],
+  "THIEVING_HOPPER_WEAK.title": [
+   "Thieving Hopper",
+   "Злодійський Стрибунець"
+  ],
+  "TOADPOLES_WEAK.title": [
+   "Toadpoles",
+   "Жабенята"
+  ],
+  "TUNNELER_NORMAL.title": [
+   "Tunneling Twosome",
+   "Землекопна Двійка"
+  ],
+  "TUNNELER_WEAK.title": [
+   "Tunneler",
+   "Землекоп"
+  ],
+  "TURRET_OPERATOR_WEAK.title": [
+   "Turret Operator",
+   "Оператор Турелі"
+  ],
+  "TWO_TAILED_RATS_NORMAL.title": [
+   "Two-Tailed Rats",
+   "Двохвості Пацюки"
+  ],
+  "VANTOM_BOSS.title": [
+   "Vantom",
+   "Вантом"
+  ],
+  "VINE_SHAMBLER_NORMAL.title": [
+   "Vine Shambler",
+   "Лозовий Шаркун"
+  ],
+  "WATERFALL_GIANT_BOSS.title": [
+   "Waterfall Giant",
+   "Велетень Водоспаду"
+  ]
+ },
+ "modifiers": {
+  "ALL_STAR.title": [
+   "All Star",
+   "Усі Зірки"
+  ],
+  "BIG_GAME_HUNTER.title": [
+   "Big Game Hunter",
+   "Мисливець на Велику Дичину"
+  ],
+  "BINARY.title": [
+   "Binary",
+   "Бінарний"
+  ],
+  "CURSED_RUN.title": [
+   "Cursed Run",
+   "Проклятий Забіг"
+  ],
+  "DEADLY_EVENTS.title": [
+   "Deadly Events",
+   "Смертоносні Події"
+  ],
+  "DRAFT.title": [
+   "Draft",
+   "Драфт"
+  ],
+  "FLIGHT.title": [
+   "Flight",
+   "Політ"
+  ],
+  "HOARDER.title": [
+   "Hoarder",
+   "Накопичувач"
+  ],
+  "INSANITY.title": [
+   "Insanity",
+   "Безум"
+  ],
+  "MIDAS.title": [
+   "Midas",
+   "Мідас"
+  ],
+  "MURDEROUS.title": [
+   "Murderous",
+   "Смертоносний"
+  ],
+  "NIGHT_TERRORS.title": [
+   "Night Terrors",
+   "Нічні Жахи"
+  ],
+  "SEALED_DECK.title": [
+   "Sealed Deck",
+   "Запечатана Колода"
+  ],
+  "SPECIALIZED.title": [
+   "Specialized",
+   "Спеціалізований"
+  ],
+  "TERMINAL.title": [
+   "Terminal",
+   "Термінальний"
+  ],
+  "VINTAGE.title": [
+   "Vintage",
+   "Вінтажний"
+  ]
+ },
+ "monsters": {
+  "AEONGLASS.name": [
+   "Aeonglass",
+   "Еонскло"
+  ],
+  "ARCHITECT.name": [
+   "The Architect",
+   "Архітектор"
+  ],
+  "ASSASSIN_RUBY_RAIDER.name": [
+   "Assassin Raider",
+   "Вбивця-Рейдер"
+  ],
+  "ATTACK_MOVE_MONSTER.name": [
+   "Attack Move Monster",
+   "Монстр з Атакою"
+  ],
+  "AXEBOT.name": [
+   "Axebot",
+   "Сокироробот"
+  ],
+  "AXE_RUBY_RAIDER.name": [
+   "Axe Raider",
+   "Рейдер з Секирою"
+  ],
+  "BATTLE_FRIEND_V1.name": [
+   "Battle Friend V1.0",
+   "Бойовий Друг V1.0"
+  ],
+  "BATTLE_FRIEND_V2.name": [
+   "Battle Friend V2.0",
+   "Бойовий Друг V2.0"
+  ],
+  "BATTLE_FRIEND_V3.name": [
+   "Battle Friend V3.0",
+   "Бойовий Друг V3.0"
+  ],
+  "BIG_DUMMY.name": [
+   "Big Dummy",
+   "Великий Манекен"
+  ],
+  "BOWLBUG_EGG.name": [
+   "Bowlbug (Egg)",
+   "Чашкожук (Яйце)"
+  ],
+  "BOWLBUG_NECTAR.name": [
+   "Bowlbug (Nectar)",
+   "Чашкожук (Нектар)"
+  ],
+  "BOWLBUG_ROCK.name": [
+   "Bowlbug (Rock)",
+   "Чашкожук (Камінь)"
+  ],
+  "BOWLBUG_SILK.name": [
+   "Bowlbug (Silk)",
+   "Чашкожук (Шовк)"
+  ],
+  "BRUTE_RUBY_RAIDER.name": [
+   "Brute Raider",
+   "Рейдер-Громило"
+  ],
+  "BYGONE_EFFIGY.name": [
+   "Bygone Effigy",
+   "Прадавній Ідол"
+  ],
+  "BYRDONIS.name": [
+   "Byrdonis",
+   "Бірдоніс"
+  ],
+  "BYRDONIS_NEST.name": [
+   "Nest",
+   "Гніздо"
+  ],
+  "BYRDPIP.name": [
+   "Byrdpip",
+   "Бірдпіп"
+  ],
+  "CALCIFIED_CULTIST.name": [
+   "Calcified Cultist",
+   "Скам'янілий Культист"
+  ],
+  "CEREMONIAL_BEAST.name": [
+   "Ceremonial Beast",
+   "Церемоніальний Звір"
+  ],
+  "CHOMPER.name": [
+   "Chomper",
+   "Хрумкало"
+  ],
+  "COCOON.name": [
+   "Cocoon",
+   "Кокон"
+  ],
+  "CORPSE_SLUG.name": [
+   "Corpse Slug",
+   "Трупний Слимак"
+  ],
+  "CROSSBOW_RUBY_RAIDER.name": [
+   "Crossbow Raider",
+   "Рейдер з Арбалетом"
+  ],
+  "CRUSHER.name": [
+   "Crusher",
+   "Дробильник"
+  ],
+  "CUBEX_CONSTRUCT.name": [
+   "Cubex Construct",
+   "Конструкт Кьюбекс"
+  ],
+  "DAMP_CULTIST.name": [
+   "Damp Cultist",
+   "Мокрий Культист"
+  ],
+  "DECIMILLIPEDE_SEGMENT.name": [
+   "Decimillipede",
+   "Децимілліпед"
+  ],
+  "DEPRECATED_MONSTER.name": [
+   "Deprecated Monster",
+   "Застарілий Монстр"
+  ],
+  "DEVOTED_SCULPTOR.name": [
+   "Devoted Sculptor",
+   "Відданий Скульптор"
+  ],
+  "ENTOMANCER.name": [
+   "Entomancer",
+   "Ентомант"
+  ],
+  "EXOSKELETON.name": [
+   "Exoskeleton",
+   "Екзоскелет"
+  ],
+  "EYE_WITH_TEETH.name": [
+   "Eye with Teeth",
+   "Око із Зубами"
+  ],
+  "FABRICATOR.name": [
+   "Fabricator",
+   "Фабрикатор"
+  ],
+  "FAKE_MERCHANT_MONSTER.name": [
+   "The Merchant???",
+   "Торговець???"
+  ],
+  "FAT_GREMLIN.name": [
+   "Fat Gremlin",
+   "Гладкий Гремлін"
+  ],
+  "FLAIL_KNIGHT.name": [
+   "Flail Knight",
+   "Лицар з Кистенем"
+  ],
+  "FLYCONID.name": [
+   "Flyconid",
+   "Флайконід"
+  ],
+  "FOGMOG.name": [
+   "Fogmog",
+   "Фогмог"
+  ],
+  "FOSSIL_STALKER.name": [
+   "Fossil Stalker",
+   "Кам'яний Переслідувач"
+  ],
+  "FROG_KNIGHT.name": [
+   "Frog Knight",
+   "Жаб'ячий Лицар"
+  ],
+  "FUZZY_WURM_CRAWLER.name": [
+   "Fuzzy Wurm Crawler",
+   "Пухнастий Повзучий Черв'як"
+  ],
+  "GAS_BOMB.name": [
+   "Gas Bomb",
+   "Газова Бомба"
+  ],
+  "GAZING_MOTH.name": [
+   "Gazing Moth",
+   "Витрішкуватий Мотиль"
+  ],
+  "GEM_EATER.name": [
+   "Gem Eater",
+   "Поглинач Самоцвітів"
+  ],
+  "GLOBE_HEAD.name": [
+   "Globe Head",
+   "Глобоголова"
+  ],
+  "GREMLIN_MERC.name": [
+   "Gremlin Merc",
+   "Гремлін-Найманець"
+  ],
+  "GUARDBOT.name": [
+   "Guardbot",
+   "Охоронець-Бот"
+  ],
+  "HATCHLING.name": [
+   "Hatchling",
+   "Малюк"
+  ],
+  "HAUNTED_SHIP.name": [
+   "Haunted Ship",
+   "Корабель-Привид"
+  ],
+  "HUNTER_KILLER.name": [
+   "Hunter Killer",
+   "Мисливець-Вбивця"
+  ],
+  "INFESTED_PRISM.name": [
+   "Infested Prism",
+   "Заражена Призма"
+  ],
+  "INKLET.name": [
+   "Inklet",
+   "Чорнильнятко"
+  ],
+  "KIN_FOLLOWER.name": [
+   "Kin Follower",
+   "Прислужник Роду"
+  ],
+  "KIN_PRIEST.name": [
+   "Kin Priest",
+   "Священник Роду"
+  ],
+  "KNOWLEDGE_DEMON.name": [
+   "Knowledge Demon",
+   "Демон Знання"
+  ],
+  "LAGAVULIN_MATRIARCH.name": [
+   "Lagavulin Matriarch",
+   "Матріарх Лагавулін"
+  ],
+  "LEAF_SLIME_M.name": [
+   "Leaf Slime (M)",
+   "Листяний Слиз (С)"
+  ],
+  "LEAF_SLIME_S.name": [
+   "Leaf Slime (S)",
+   "Листяний Слиз (М)"
+  ],
+  "LIVING_FOG.name": [
+   "Living Fog",
+   "Живий Туман"
+  ],
+  "LIVING_SHIELD.name": [
+   "Living Shield",
+   "Живий Щит"
+  ],
+  "LOUSE_PROGENITOR.name": [
+   "Louse Progenitor",
+   "Прародителька Вошей"
+  ],
+  "MAGI_KNIGHT.name": [
+   "Magi Knight",
+   "Магілицар"
+  ],
+  "MAWLER.name": [
+   "Mawler",
+   "Жерун"
+  ],
+  "MECHA_KNIGHT.name": [
+   "Mecha Knight",
+   "Мехалицар"
+  ],
+  "MOCK_ATTACK_AND_SUMMON_MINION_MONSTER.name": [
+   "Attack and Summon Minion Monster",
+   "Монстр з Атакою і Прикликанням"
+  ],
+  "MOCK_ATTACK_MONSTER.name": [
+   "Attack Monster",
+   "Монстр з Атакою"
+  ],
+  "MYSTERIOUS_KNIGHT.name": [
+   "Mysterious Knight",
+   "Таємничий Лицар"
+  ],
+  "MYTE.name": [
+   "Myte",
+   "Майт"
+  ],
+  "NIBBIT.name": [
+   "Nibbit",
+   "Ніббіт"
+  ],
+  "NOISEBOT.name": [
+   "Noisebot",
+   "Шумобот"
+  ],
+  "OSTY.name": [
+   "Osty",
+   "Ості"
+  ],
+  "OVICOPTER.name": [
+   "Ovicopter",
+   "Овікоптер"
+  ],
+  "OWL_MAGISTRATE.name": [
+   "Owl Magistrate",
+   "Сова-Магістрат"
+  ],
+  "PAELS_LEGION.name": [
+   "Pael's Legion",
+   "Легіон Паеля"
+  ],
+  "PARAFRIGHT.name": [
+   "Parafright",
+   "Парафрайт"
+  ],
+  "PHANTASMAL_GARDENER.name": [
+   "Phantasmal Gardener",
+   "Фантомний Садівник"
+  ],
+  "PHROG_PARASITE.name": [
+   "Phrog Parasite",
+   "Фрог-Паразит"
+  ],
+  "PUNCH_CONSTRUCT.name": [
+   "Punch Construct",
+   "Бойовий Конструкт"
+  ],
+  "QUEEN.name": [
+   "Queen",
+   "Королева"
+  ],
+  "ROCKET.name": [
+   "Rocket",
+   "Ракета"
+  ],
+  "SCROLL_OF_BITING.name": [
+   "Scroll of Biting",
+   "Свиток Укусу"
+  ],
+  "SEAPUNK.name": [
+   "Seapunk",
+   "Сіпанк"
+  ],
+  "SEWER_CLAM.name": [
+   "Sewer Clam",
+   "Каналізаційна Мушля"
+  ],
+  "SHRINKER_BEETLE.name": [
+   "Shrinker Beetle",
+   "Жук-Зменшувач"
+  ],
+  "SKULKING_COLONY.name": [
+   "Skulking Colony",
+   "Підступна Колонія"
+  ],
+  "SLIMED_BERSERKER.name": [
+   "Slimed Berserker",
+   "Ослизлий Берсерк"
+  ],
+  "SLITHERING_STRANGLER.name": [
+   "Slithering Strangler",
+   "Повзучий Душитель"
+  ],
+  "SLUDGE_SPINNER.name": [
+   "Sludge Spinner",
+   "Слизовий Тенетник"
+  ],
+  "SLUMBERING_BEETLE.name": [
+   "Slumbering Beetle",
+   "Сонний Жук"
+  ],
+  "SNAPPING_JAXFRUIT.name": [
+   "Snapping Jaxfruit",
+   "Кусючий Джекфрукт"
+  ],
+  "SNEAKY_GREMLIN.name": [
+   "Sneaky Gremlin",
+   "Хитрий Гремлін"
+  ],
+  "SOUL_FYSH.name": [
+   "Soul Fysh",
+   "Душериба"
+  ],
+  "SOUL_NEXUS.name": [
+   "Soul Nexus",
+   "Вузол Душ"
+  ],
+  "SPECTRAL_KNIGHT.name": [
+   "Spectral Knight",
+   "Спектральний Лицар"
+  ],
+  "SPINY_TOAD.name": [
+   "Spiny Toad",
+   "Колюча Ропуха"
+  ],
+  "STABBOT.name": [
+   "Stabbot",
+   "Колобот"
+  ],
+  "TERROR_EEL.name": [
+   "Terror Eel",
+   "Вугор Жаху"
+  ],
+  "TEST_SUBJECT.name": [
+   "Test Subject #C{Count}",
+   "Піддослідний(а) #C{Count}"
+  ],
+  "THE_ADVERSARY_MK_ONE.name": [
+   "The Adversary Mk 1",
+   "Супротивник Мк 1"
+  ],
+  "THE_ADVERSARY_MK_THREE.name": [
+   "The Adversary Mk 3",
+   "Супротивник Мк 3"
+  ],
+  "THE_ADVERSARY_MK_TWO.name": [
+   "The Adversary Mk 2",
+   "Супротивник Мк 2"
+  ],
+  "THE_ARM.name": [
+   "The Arm",
+   "Рука"
+  ],
+  "THE_BELL.name": [
+   "The Bell",
+   "Дзвін"
+  ],
+  "THE_DREAMER.name": [
+   "The Dreamer",
+   "Сновида"
+  ],
+  "THE_FORGOTTEN.name": [
+   "The Forgotten",
+   "Забутий"
+  ],
+  "THE_INSATIABLE.name": [
+   "The Insatiable",
+   "Невгамовний"
+  ],
+  "THE_LOST.name": [
+   "The Lost",
+   "Загублений"
+  ],
+  "THE_OBSCURA.name": [
+   "The Obscura",
+   "Обскура"
+  ],
+  "THIEVING_HOPPER.name": [
+   "Thieving Hopper",
+   "Злодійський Стрибунець"
+  ],
+  "TOADPOLE.name": [
+   "Toadpole",
+   "Жабеня"
+  ],
+  "TORCH_HEAD_AMALGAM.name": [
+   "Torch Head Amalgam",
+   "Амальгама Вогнеголова"
+  ],
+  "TOUGH_EGG.name": [
+   "Tough Egg",
+   "Міцне Яйце"
+  ],
+  "TRACKER_RUBY_RAIDER.name": [
+   "Tracker Raider",
+   "Рейдер-Слідопит"
+  ],
+  "TUNNELER.name": [
+   "Tunneler",
+   "Землекоп"
+  ],
+  "TURRET_OPERATOR.name": [
+   "Turret Operator",
+   "Оператор Турелі"
+  ],
+  "TWIG_SLIME_M.name": [
+   "Twig Slime (M)",
+   "Гілковий Слиз (С)"
+  ],
+  "TWIG_SLIME_S.name": [
+   "Twig Slime (S)",
+   "Гілковий Слиз (М)"
+  ],
+  "TWO_TAILED_RAT.name": [
+   "Two-Tailed Rat",
+   "Двохвостий Пацюк"
+  ],
+  "VANTOM.name": [
+   "Vantom",
+   "Вантом"
+  ],
+  "VINE_SHAMBLER.name": [
+   "Vine Shambler",
+   "Лозовий Шаркун"
+  ],
+  "WATERFALL_GIANT.name": [
+   "Waterfall Giant",
+   "Велетень Водоспаду"
+  ],
+  "WRIGGLER.name": [
+   "Wriggler",
+   "Звивайка"
+  ],
+  "ZAPBOT.name": [
+   "Zapbot",
+   "Електробот"
+  ]
+ },
+ "orbs": {
+  "DARK_ORB.title": [
+   "Dark",
+   "Морок"
+  ],
+  "EMPTY_SLOT.title": [
+   "Orb Slot",
+   "Слот Сфери"
+  ],
+  "FROST_ORB.title": [
+   "Frost",
+   "Мороз"
+  ],
+  "GLASS_ORB.title": [
+   "Glass",
+   "Скло"
+  ],
+  "LIGHTNING_ORB.title": [
+   "Lightning",
+   "Блискавка"
+  ],
+  "MOCK_COMBAT_CLEANUP_ORB.title": [
+   "Mock Combat Cleanup",
+   "Тест: Очищення Бою"
+  ],
+  "PLASMA_ORB.title": [
+   "Plasma",
+   "Плазма"
+  ]
+ },
+ "potions": {
+  "AMBERGRIS.title": [
+   "Ambergris",
+   ""
+  ],
+  "ASHWATER.title": [
+   "Ashwater",
+   "Попільна Вода"
+  ],
+  "ATTACK_POTION.title": [
+   "Attack Potion",
+   "Зілля Атаки"
+  ],
+  "BEETLE_JUICE.title": [
+   "Beetle Juice",
+   "Жучиний Сік"
+  ],
+  "BLESSING_OF_THE_FORGE.title": [
+   "Blessing of the Forge",
+   "Благословення Кузні"
+  ],
+  "BLOCK_POTION.title": [
+   "Block Potion",
+   "Зілля Блоку"
+  ],
+  "BLOOD_POTION.title": [
+   "Blood Potion",
+   "Кров'яне Зілля"
+  ],
+  "BONE_BREW.title": [
+   "Bone Brew",
+   "Костяне Вариво"
+  ],
+  "BOTTLED_POTENTIAL.title": [
+   "Bottled Potential",
+   "Закорковений Потенціал"
+  ],
+  "CLARITY.title": [
+   "Clarity Extract",
+   "Екстракт Ясності"
+  ],
+  "COLORLESS_POTION.title": [
+   "Colorless Potion",
+   "Безбарвне Зілля"
+  ],
+  "COSMIC_CONCOCTION.title": [
+   "Cosmic Concoction",
+   "Космічна Мікстура"
+  ],
+  "CUNNING_POTION.title": [
+   "Cunning Potion",
+   "Хитре Зілля"
+  ],
+  "CURE_ALL.title": [
+   "Cure All",
+   "Зілля від Усього"
+  ],
+  "DEPRECATED_POTION.title": [
+   "Deprecated Potion",
+   "Застаріле Зілля"
+  ],
+  "DEXTERITY_POTION.title": [
+   "Dexterity Potion",
+   "Зілля Ловкості"
+  ],
+  "DISTILLED_CHAOS.title": [
+   "Distilled Chaos",
+   "Дистильований Хаос"
+  ],
+  "DROPLET_OF_PRECOGNITION.title": [
+   "Droplet of Precognition",
+   "Краплина Передбачення"
+  ],
+  "DUPLICATOR.title": [
+   "Duplicator",
+   "Дублікатор"
+  ],
+  "ENERGY_POTION.title": [
+   "Energy Potion",
+   "Зілля Енергії"
+  ],
+  "ENTROPIC_BREW.title": [
+   "Entropic Brew",
+   "Ентропійне Вариво"
+  ],
+  "ESSENCE_OF_DARKNESS.title": [
+   "Essence of Darkness",
+   "Есенція Темряви"
+  ],
+  "EXPLOSIVE_AMPOULE.title": [
+   "Explosive Ampoule",
+   "Вибухова Ампула"
+  ],
+  "FAIRY_IN_A_BOTTLE.title": [
+   "Fairy in a Bottle",
+   "Феєчка в Бутельці"
+  ],
+  "FIRE_POTION.title": [
+   "Fire Potion",
+   "Вогняне Зілля"
+  ],
+  "FLEX_POTION.title": [
+   "Flex Potion",
+   "Зілля Напруження"
+  ],
+  "FOCUS_POTION.title": [
+   "Focus Potion",
+   "Зілля Фокусу"
+  ],
+  "FORTIFIER.title": [
+   "Fortifier",
+   "Зміцнювач"
+  ],
+  "FOUL_POTION.title": [
+   "Foul Potion",
+   "Смердюче Зілля"
+  ],
+  "FRUIT_JUICE.title": [
+   "Fruit Juice",
+   "Фруктовий Сік"
+  ],
+  "FYSH_OIL.title": [
+   "Fysh Oil",
+   "Риб'яча Олія"
+  ],
+  "GAMBLERS_BREW.title": [
+   "Gambler's Brew",
+   "Вариво Гравця"
+  ],
+  "GHOST_IN_A_JAR.title": [
+   "Ghost in a Jar",
+   "Привид у Банці"
+  ],
+  "GIGANTIFICATION_POTION.title": [
+   "Gigantification Potion",
+   "Зілля Гігантизації"
+  ],
+  "GLOWWATER_POTION.title": [
+   "Glowwater Potion",
+   "Зілля Сяючої Води"
+  ],
+  "HEART_OF_IRON.title": [
+   "Heart of Iron",
+   "Залізне Серце"
+  ],
+  "KINGS_COURAGE.title": [
+   "King's Courage",
+   "Мужність Короля"
+  ],
+  "LIQUID_BRONZE.title": [
+   "Liquid Bronze",
+   "Рідка Бронза"
+  ],
+  "LIQUID_MEMORIES.title": [
+   "Liquid Memories",
+   "Рідкі Згадки"
+  ],
+  "LUCKY_TONIC.title": [
+   "Lucky Tonic",
+   "Щасливий Тонік"
+  ],
+  "MAZALETHS_GIFT.title": [
+   "Mazaleth's Gift",
+   "Дар Мазалета"
+  ],
+  "MOCK_DISCARD_AND_ADD_SHIVS_POTION.title": [
+   "Mock Discard and Add Shivs Potion",
+   "Тест: Зілля Скидання і Додавання Стилетів"
+  ],
+  "OROBIC_ACID.title": [
+   "Orobic Acid",
+   "Оробічна Кислота"
+  ],
+  "POISON_POTION.title": [
+   "Poison Potion",
+   "Зілля Отрути"
+  ],
+  "POTION_OF_BINDING.title": [
+   "Potion of Binding",
+   "Зілля Зв'язування"
+  ],
+  "POTION_OF_CAPACITY.title": [
+   "Potion of Capacity",
+   "Зілля Місткості"
+  ],
+  "POTION_OF_DOOM.title": [
+   "Potion of Doom",
+   "Зілля Приреченості"
+  ],
+  "POTION_SHAPED_ROCK.title": [
+   "Potion-Shaped Rock",
+   "Камінь у Формі Зілля"
+  ],
+  "POT_OF_GHOULS.title": [
+   "Pot of Ghouls",
+   "Горщик Гулів"
+  ],
+  "POWDERED_DEMISE.title": [
+   "Powdered Demise",
+   "Порошок Загибелі"
+  ],
+  "POWER_POTION.title": [
+   "Power Potion",
+   "Зілля Таланту"
+  ],
+  "RADIANT_TINCTURE.title": [
+   "Radiant Tincture",
+   "Сяюча Настоянка"
+  ],
+  "REGEN_POTION.title": [
+   "Regen Potion",
+   "Зілля Регенерації"
+  ],
+  "SHACKLING_POTION.title": [
+   "Shackling Potion",
+   "Зілля Кайданів"
+  ],
+  "SHIP_IN_A_BOTTLE.title": [
+   "Ship in a Bottle",
+   "Корабель у Бутельці"
+  ],
+  "SKILL_POTION.title": [
+   "Skill Potion",
+   "Зілля Навички"
+  ],
+  "SNECKO_OIL.title": [
+   "Snecko Oil",
+   "Олія Снеко"
+  ],
+  "SOLDIERS_STEW.title": [
+   "Soldier's Stew",
+   "Солдатська Похльобка"
+  ],
+  "SPEED_POTION.title": [
+   "Speed Potion",
+   "Зілля Швидкості"
+  ],
+  "STABLE_SERUM.title": [
+   "Stable Serum",
+   "Стабільна Сироватка"
+  ],
+  "STAR_POTION.title": [
+   "Star Potion",
+   "Зоряне Зілля"
+  ],
+  "STRENGTH_POTION.title": [
+   "Strength Potion",
+   "Зілля Сили"
+  ],
+  "SWIFT_POTION.title": [
+   "Swift Potion",
+   "Швидке Зілля"
+  ],
+  "TOUCH_OF_INSANITY.title": [
+   "Touch of Insanity",
+   "Дотик Безуму"
+  ],
+  "VULNERABLE_POTION.title": [
+   "Vulnerable Potion",
+   "Зілля Вразливості"
+  ],
+  "WEAK_POTION.title": [
+   "Weak Potion",
+   "Зілля Слабкості"
+  ]
+ },
+ "powers": {
+  "ACCELERANT_POWER.title": [
+   "Accelerant",
+   "Прискорювач"
+  ],
+  "ACCURACY_POWER.title": [
+   "Accuracy",
+   "Точність"
+  ],
+  "ADAPTABLE_POWER.title": [
+   "Adaptable",
+   "Адаптивність"
+  ],
+  "ADAPTATION_POWER.title": [
+   "Adaptation",
+   "Адаптація"
+  ],
+  "AFTERIMAGE_POWER.title": [
+   "Afterimage",
+   "Післяобраз"
+  ],
+  "AGGRESSION_POWER.title": [
+   "Aggression",
+   "Агресія"
+  ],
+  "AMBERGRIS_POWER.title": [
+   "Ambergris",
+   ""
+  ],
+  "ARSENAL_POWER.title": [
+   "Arsenal",
+   "Арсенал"
+  ],
+  "ARTIFACT_POWER.title": [
+   "Artifact",
+   "Артефакт"
+  ],
+  "ASLEEP_POWER.title": [
+   "Asleep",
+   "Заснулий"
+  ],
+  "AUTOMATION_POWER.title": [
+   "Automation",
+   "Автоматизація"
+  ],
+  "A_THOUSAND_CUTS_POWER.title": [
+   "A Thousand Cuts",
+   "Тисяча Порізів"
+  ],
+  "BACK_ATTACK_LEFT_POWER.title": [
+   "Back Attack",
+   "Напад Ззаду"
+  ],
+  "BACK_ATTACK_RIGHT_POWER.title": [
+   "Back Attack",
+   "Напад Ззаду"
+  ],
+  "BARRICADE_POWER.title": [
+   "Barricade",
+   "Барикада"
+  ],
+  "BATTLEWORN_DUMMY_TIME_LIMIT_POWER.title": [
+   "Time Limit",
+   "Часове Обмеження"
+  ],
+  "BEACON_OF_HOPE_POWER.title": [
+   "Beacon of Hope",
+   "Маяк Надії"
+  ],
+  "BIASED_COGNITION_POWER.title": [
+   "Biased Cognition",
+   "Викривлене Пізнання"
+  ],
+  "BLACK_HOLE_POWER.title": [
+   "Black Hole",
+   "Чорна Діра"
+  ],
+  "BLOCK_NEXT_TURN_POWER.title": [
+   "Block Next Turn",
+   "Блок Наступного Ходу"
+  ],
+  "BLUR_POWER.title": [
+   "Blur",
+   "Розмиття"
+  ],
+  "BORROWED_TIME_POWER.title": [
+   "Borrowed Time",
+   "Позичений Час"
+  ],
+  "BUFFER_POWER.title": [
+   "Buffer",
+   "Буфер"
+  ],
+  "BURROWED_POWER.title": [
+   "Burrowed",
+   "Закопаний"
+  ],
+  "BURST_POWER.title": [
+   "Burst",
+   "Спалах"
+  ],
+  "CACOPHONY_POWER.title": [
+   "Cacophony",
+   ""
+  ],
+  "CALAMITY_POWER.title": [
+   "Calamity",
+   "Лихо"
+  ],
+  "CALCIFY_POWER.title": [
+   "Calcify",
+   "Закам'яніння"
+  ],
+  "CALL_OF_THE_VOID_POWER.title": [
+   "Call of the Void",
+   "Поклик Порожнечі"
+  ],
+  "CHAINS_OF_BINDING_POWER.title": [
+   "Chains of Binding",
+   "Ланцюги Зв'язування"
+  ],
+  "CHILD_OF_THE_STARS_POWER.title": [
+   "Child of the Stars",
+   "Дитя Зірок"
+  ],
+  "CLARITY_POWER.title": [
+   "Clarity",
+   "Ясність"
+  ],
+  "COLOSSUS_POWER.title": [
+   "Colossus",
+   "Колос"
+  ],
+  "CONCOCT_POWER.title": [
+   "Concoct",
+   ""
+  ],
+  "CONFUSED_POWER.title": [
+   "Confused",
+   "Збентежений"
+  ],
+  "CONQUEROR_POWER.title": [
+   "Conqueror",
+   "Завойовник"
+  ],
+  "CONSTRICT_POWER.title": [
+   "Constrict",
+   "Стискання"
+  ],
+  "CONSUMING_SHADOW_POWER.title": [
+   "Consuming Shadow",
+   "Поглинаюча Тінь"
+  ],
+  "CONTRACTILITY_POWER.title": [
+   "Contractility",
+   "Скоротливість"
+  ],
+  "COOLANT_POWER.title": [
+   "Coolant",
+   "Охолоджувач"
+  ],
+  "CORROSIVE_WAVE_POWER.title": [
+   "Corrosive Wave",
+   "Корозійна Хвиля"
+  ],
+  "CORRUPTION_POWER.title": [
+   "Corruption",
+   "Корупція"
+  ],
+  "COUNTDOWN_POWER.title": [
+   "Countdown",
+   "Зворотний Відлік"
+  ],
+  "COVERED_POWER.title": [
+   "Covered",
+   "Прикритий"
+  ],
+  "CRAB_RAGE_POWER.title": [
+   "Crab Rage",
+   "Крабова Лють"
+  ],
+  "CREATIVE_AI_POWER.title": [
+   "Creative AI",
+   "Креативний ШІ"
+  ],
+  "CRIMSON_MANTLE_POWER.title": [
+   "Crimson Mantle",
+   "Багряний Плащ"
+  ],
+  "CRUELTY_POWER.title": [
+   "Cruelty",
+   "Жорстокість"
+  ],
+  "CURIOUS_POWER.title": [
+   "Curious",
+   "Цікавість"
+  ],
+  "CURL_UP_POWER.title": [
+   "Curl Up",
+   "Скрутитися"
+  ],
+  "DAMPEN_POWER.title": [
+   "Dampen",
+   "Заглушення"
+  ],
+  "DANSE_MACABRE_POWER.title": [
+   "Danse Macabre",
+   "Танок Смерті"
+  ],
+  "DARK_EMBRACE_POWER.title": [
+   "Dark Embrace",
+   "Темні Обійми"
+  ],
+  "DEBILITATE_POWER.title": [
+   "Debilitate",
+   "Ослаблення"
+  ],
+  "DECREE_OF_ENTROPY_POWER.title": [
+   "Decree of Entropy",
+   "Декрет Ентропії"
+  ],
+  "DECREE_OF_UNMAKING_POWER.title": [
+   "Decree of Unmaking",
+   "Декрет Знищення"
+  ],
+  "DEMESNE_POWER.title": [
+   "Demesne",
+   "Володіння"
+  ],
+  "DEMISE_POWER.title": [
+   "Demise",
+   "Загибель"
+  ],
+  "DEMON_FORM_POWER.title": [
+   "Demon Form",
+   "Форма Демона"
+  ],
+  "DESPAIR_POWER.title": [
+   "Despair",
+   "Відчай"
+  ],
+  "DEVOUR_LIFE_POWER.title": [
+   "Devour Life",
+   "Поглинання Життя"
+  ],
+  "DEXTERITY_DOWN_POWER.title": [
+   "Dexterity Down",
+   "Зниження Ловкості"
+  ],
+  "DEXTERITY_POWER.title": [
+   "Dexterity",
+   "Ловкість"
+  ],
+  "DIE_FOR_YOU_POWER.title": [
+   "Die for You",
+   "Померти за Тебе"
+  ],
+  "DISINTEGRATION_POWER.title": [
+   "Disintegration",
+   "Розпад на Атоми"
+  ],
+  "DOOM_POWER.title": [
+   "Doom",
+   "Приреченість"
+  ],
+  "DOUBLE_DAMAGE_POWER.title": [
+   "Double Damage",
+   "Подвійна Шкода"
+  ],
+  "DRAW_CARDS_NEXT_TURN_POWER.title": [
+   "Draw Cards Next Turn",
+   "Витягнути Картки Наступного Ходу"
+  ],
+  "DUPLICATION_POWER.title": [
+   "Duplication",
+   "Дублювання"
+  ],
+  "ECHO_FORM_POWER.title": [
+   "Echo Form",
+   "Форма Відлуння"
+  ],
+  "ENERGY_NEXT_TURN_POWER.title": [
+   "Energy Next Turn",
+   "Енергія Наступного Ходу"
+  ],
+  "ENRAGE_POWER.title": [
+   "Enrage",
+   "Шал"
+  ],
+  "ENTROPY_POWER.title": [
+   "Entropy",
+   "Ентропія"
+  ],
+  "ENVENOM_POWER.title": [
+   "Envenom",
+   "Отруєння"
+  ],
+  "ESCAPE_ARTIST_POWER.title": [
+   "Escape Artist",
+   "Майстер Втечі"
+  ],
+  "FAN_OF_KNIVES_POWER.title": [
+   "Fan of Knives",
+   "Віяло Ножів"
+  ],
+  "FASTEN_POWER.title": [
+   "Fasten",
+   "Закріплення Ременя"
+  ],
+  "FEEL_NO_PAIN_POWER.title": [
+   "Feel No Pain",
+   "Не Відчуваю Болю"
+  ],
+  "FERAL_POWER.title": [
+   "Feral",
+   "Дикість"
+  ],
+  "FLAME_BARRIER_POWER.title": [
+   "Flame Barrier",
+   "Вогняний Бар'єр"
+  ],
+  "FLANKING_POWER.title": [
+   "Flanking",
+   "Флангування"
+  ],
+  "FLUTTER_POWER.title": [
+   "Flutter",
+   "Тріпотіння"
+  ],
+  "FOCUS_DOWN.title": [
+   "Focus Down",
+   "Зниження Фокусу"
+  ],
+  "FOCUS_POWER.title": [
+   "Focus",
+   "Фокус"
+  ],
+  "FORBIDDEN_GRIMOIRE_POWER.title": [
+   "Forbidden Grimoire",
+   "Заборонений Гримуар"
+  ],
+  "FOREGONE_CONCLUSION_POWER.title": [
+   "Foregone Conclusion",
+   "Наперед Визначений Висновок"
+  ],
+  "FRAIL_POWER.title": [
+   "Frail",
+   "Кволість"
+  ],
+  "FREE_ATTACK_POWER.title": [
+   "Free Attack",
+   "Безкоштовна Атака"
+  ],
+  "FREE_POWER_POWER.title": [
+   "Free Power",
+   "Безкоштовний Талант"
+  ],
+  "FREE_SKILL_POWER.title": [
+   "Free Skill",
+   "Безкоштовна Навичка"
+  ],
+  "FRIENDSHIP_POWER.title": [
+   "Friendship",
+   "Дружба"
+  ],
+  "FURNACE_POWER.title": [
+   "Furnace",
+   "Горно"
+  ],
+  "GALVANIC_POWER.title": [
+   "Galvanic",
+   "Гальванічний"
+  ],
+  "GENESIS_POWER.title": [
+   "Genesis",
+   "Генезис"
+  ],
+  "GIGANTIFICATION_POWER.title": [
+   "Gigantification",
+   "Гігантизація"
+  ],
+  "GRABBED.title": [
+   "Grabbed",
+   "Схоплений"
+  ],
+  "GRAVITY_POWER.title": [
+   "Gravity",
+   "Гравітація"
+  ],
+  "GUARDED_POWER.title": [
+   "Guarded",
+   "Захищений"
+  ],
+  "HAILSTORM_POWER.title": [
+   "Hailstorm",
+   "Град"
+  ],
+  "HAMMER_TIME_POWER.title": [
+   "Hammer Time",
+   "Час Молота"
+  ],
+  "HANG_POWER.title": [
+   "Hang",
+   "Зашморг"
+  ],
+  "HARDENED_SHELL_POWER.title": [
+   "Hardened Shell",
+   "Зміцнена Шкаралупа"
+  ],
+  "HARD_TO_KILL_POWER.title": [
+   "Hard to Kill",
+   "Важко Вбити"
+  ],
+  "HATCH_POWER.title": [
+   "Hatch",
+   "Вилуплення"
+  ],
+  "HAUNT_POWER.title": [
+   "Haunt",
+   "Переслідування"
+  ],
+  "HEATSINKS_POWER.title": [
+   "Heatsink",
+   "Тепловідвід"
+  ],
+  "HEIST_POWER.title": [
+   "Heist",
+   "Грабунок"
+  ],
+  "HELLO_WORLD_POWER.title": [
+   "Hello World",
+   "Привіт, Світ"
+  ],
+  "HELLRAISER_POWER.title": [
+   "Hellraiser",
+   "Підбурювач Пекла"
+  ],
+  "HEX_POWER.title": [
+   "Hex",
+   "Прокляття"
+  ],
+  "HIBERNATE_POWER.title": [
+   "Hibernate",
+   ""
+  ],
+  "HIGH_VOLTAGE_POWER.title": [
+   "High Voltage",
+   "Висока Напруга"
+  ],
+  "ILLUSION_POWER.title": [
+   "Illusion",
+   "Ілюзія"
+  ],
+  "IMBALANCED_POWER.title": [
+   "Imbalanced",
+   "Незбалансований"
+  ],
+  "IMITATION_LEARNING_POWER.title": [
+   "Imitation Learning",
+   ""
+  ],
+  "IMPROVEMENT_POWER.title": [
+   "Improvement",
+   "Поліпшення"
+  ],
+  "INFERNO_POWER.title": [
+   "Inferno",
+   "Пекло"
+  ],
+  "INFESTED_POWER.title": [
+   "Infested",
+   "Заражений"
+  ],
+  "INFINITE_BLADES_POWER.title": [
+   "Infinite Blades",
+   "Безмежні Клинки"
+  ],
+  "INKED.title": [
+   "Inked",
+   "Зачорнений"
+  ],
+  "INTANGIBLE_POWER.title": [
+   "Intangible",
+   "Невловимість"
+  ],
+  "INTERCEPT_POWER.title": [
+   "Intercept",
+   "Перехоплення"
+  ],
+  "ITERATION_POWER.title": [
+   "Iteration",
+   "Ітерація"
+  ],
+  "JUGGERNAUT_POWER.title": [
+   "Juggernaut",
+   "Джаггернаут"
+  ],
+  "JUGGLING_POWER.title": [
+   "Juggling",
+   "Жонглювання"
+  ],
+  "KNOCKDOWN_POWER.title": [
+   "Knockdown",
+   "Збивання з Ніг"
+  ],
+  "LEADERSHIP_POWER.title": [
+   "Leadership",
+   "Лідерство"
+  ],
+  "LETHALITY_POWER.title": [
+   "Lethality",
+   "Летальність"
+  ],
+  "LIGHTNING_ROD_POWER.title": [
+   "Lightning Rod",
+   "Громовідвід"
+  ],
+  "LOOP_POWER.title": [
+   "Loop",
+   "Цикл"
+  ],
+  "MACHINE_LEARNING_POWER.title": [
+   "Machine Learning",
+   "Машинне Навчання"
+  ],
+  "MAGIC_BOMB_POWER.title": [
+   "Magic Bomb",
+   "Магічна Бомба"
+  ],
+  "MASTER_PLANNER_POWER.title": [
+   "Master Planner",
+   "Майстер Планування"
+  ],
+  "MAYHEM_POWER.title": [
+   "Mayhem",
+   "Безлад"
+  ],
+  "MELANCHOLY_POWER.title": [
+   "Melancholy",
+   "Меланхолія"
+  ],
+  "MIND_ROT_POWER.title": [
+   "Mind Rot",
+   "Гниття Розуму"
+  ],
+  "MINION_POWER.title": [
+   "Minion",
+   "Прислужник"
+  ],
+  "MOCK_CLONE_CARDS_ON_PLAY_POWER.title": [
+   "Mock Clone Cards on Play",
+   "Тест: Клонувати Картки при Грі"
+  ],
+  "MOCK_DO_NOT_SCALE_IN_MULTIPLAYER_POWER.title": [
+   "Mock Do Not Scale in Multiplayer",
+   "Тест: Не Масштабувати в Мультиплеєрі"
+  ],
+  "MOCK_EXTRA_TURN_POWER.title": [
+   "Mock Extra Turn",
+   "Тест: Додатковий Хід"
+  ],
+  "MOCK_FREE_CARDS_POWER.title": [
+   "Mock Free Cards",
+   "Тест: Безкоштовні Картки"
+  ],
+  "MOCK_GAIN_BLOCK_ON_ATTACK_POWER.title": [
+   "Mock Gain Block on Attack",
+   "Тест: Отримати Блок при Атаці"
+  ],
+  "MOCK_INVINCIBLE_ON_DEATH_POWER.title": [
+   "Mock Invincible on Death",
+   "Тест: Невразливість при Смерті"
+  ],
+  "MOCK_MODIFY_ENERGY_COST_POWER.title": [
+   "Mock Modify Energy Cost",
+   "Тест: Змінити Вартість Енергії"
+  ],
+  "MOCK_MODIFY_STAR_COST_POWER.title": [
+   "Mock Modify Star Cost",
+   "Тест: Змінити Вартість Зірок"
+  ],
+  "MOCK_PHASE_OBSERVER_POWER.title": [
+   "Mock Phase Observer",
+   "Тест: Спостерігач Фази"
+  ],
+  "MOCK_PREVENT_DEATH_POWER.title": [
+   "Mock Prevent Death",
+   "Тест: Запобігти Смерті"
+  ],
+  "MOCK_REMOVE_DRAWN_CARDS_FROM_COMBAT_POWER.title": [
+   "Mock Remove Drawn Cards from Combat",
+   "Тест: Видалити Витягнуті Картки з Бою"
+  ],
+  "MOCK_RESET_COMBAT_ON_SHUFFLE_POWER.title": [
+   "Mock Reset Combat on Shuffle",
+   "Тест: Перезапустити Бій при Перемішуванні"
+  ],
+  "MOCK_REVIVE_POWER.title": [
+   "Mock Revive",
+   "Тест: Відродження"
+  ],
+  "MOCK_SCALE_IN_MULTIPLAYER_POWER.title": [
+   "Mock Scale in Multiplayer",
+   "Тест: Масштабувати в Мультиплеєрі"
+  ],
+  "MOCK_TEMPORARY_STRENGTH_LOSS.title": [
+   "Mock Temporary Strength Loss",
+   "Тест: Тимчасова Втрата Сили"
+  ],
+  "MOCK_UNHITTABLE_POWER.title": [
+   "Mock Unhittable",
+   "Тест: Невловимість для Атак"
+  ],
+  "MONARCHS_GAZE_POWER.title": [
+   "Monarch's Gaze",
+   "Погляд Монарха"
+  ],
+  "MONOLOGUE_POWER.title": [
+   "Monologue",
+   "Монолог"
+  ],
+  "NECRO_MASTERY_POWER.title": [
+   "Necro Mastery",
+   "Майстерність Некромантії"
+  ],
+  "NEMESIS_POWER.title": [
+   "Nemesis",
+   "Немезида"
+  ],
+  "NEUROSURGE_POWER.title": [
+   "Neurosurge",
+   "Нейросплеск"
+  ],
+  "NIGHTMARE_POWER.title": [
+   "Nightmare",
+   "Кошмар"
+  ],
+  "NOSTALGIA_POWER.title": [
+   "Nostalgia",
+   "Ностальгія"
+  ],
+  "NOXIOUS_FUMES_POWER.title": [
+   "Noxious Fumes",
+   "Шкідливі Випари"
+  ],
+  "NO_BLOCK_POWER.title": [
+   "No Block",
+   "Без Блоку"
+  ],
+  "NO_DRAW_POWER.title": [
+   "No Draw",
+   "Без Витягування"
+  ],
+  "NO_ENERGY_GAIN_POWER.title": [
+   "No Energy Gain",
+   "Без Отримання Енергії"
+  ],
+  "NO_ESCAPE_POWER.title": [
+   "No Escape",
+   "Без Виходу"
+  ],
+  "OBLIVION_POWER.title": [
+   "Oblivion",
+   "Забуття"
+  ],
+  "ONE_FOR_ALL_POWER.title": [
+   "One for All",
+   ""
+  ],
+  "ONE_TWO_PUNCH_POWER.title": [
+   "One-Two Punch",
+   "Раз-Два"
+  ],
+  "ORBIT_POWER.title": [
+   "Orbit",
+   "Орбіта"
+  ],
+  "ORB_GENERATOR.title": [
+   "Orb Generator",
+   "Генератор Сфер"
+  ],
+  "PAGESTORM_POWER.title": [
+   "Pagestorm",
+   "Буря Сторінок"
+  ],
+  "PAINFUL_STABS_POWER.title": [
+   "Painful Stabs",
+   "Болючі Уколи"
+  ],
+  "PALE_BLUE_DOT_POWER.title": [
+   "Pale Blue Dot",
+   "Бліда Блакитна Крапка"
+  ],
+  "PANACHE_POWER.title": [
+   "Panache",
+   "Панаш"
+  ],
+  "PAPER_CUTS_POWER.title": [
+   "Paper Cuts",
+   "Порізи Папером"
+  ],
+  "PARRY_POWER.title": [
+   "Parry",
+   "Парирування"
+  ],
+  "PERSONAL_HIVE_POWER.title": [
+   "Personal Hive",
+   "Особистий Вулик"
+  ],
+  "PHANTOM_BLADES_POWER.title": [
+   "Phantom Blades",
+   "Привидні Клинки"
+  ],
+  "PILLAR_OF_CREATION_POWER.title": [
+   "Pillar of Creation",
+   "Стовп Творіння"
+  ],
+  "PLATING_POWER.title": [
+   "Plating",
+   "Обшивка"
+  ],
+  "PLOW_POWER.title": [
+   "Plow",
+   "Натиск"
+  ],
+  "POISON_POWER.title": [
+   "Poison",
+   "Отрута"
+  ],
+  "POSSESS_SPEED_POWER.title": [
+   "Possess Speed",
+   "Заволодіння Ловкістю"
+  ],
+  "POSSESS_STRENGTH_POWER.title": [
+   "Possess Strength",
+   "Заволодіння Силою"
+  ],
+  "PREP_TIME_POWER.title": [
+   "Prep Time",
+   "Час Підготовки"
+  ],
+  "PYRE_POWER.title": [
+   "Pyre",
+   "Вогнище"
+  ],
+  "RADIANCE_POWER.title": [
+   "Radiance",
+   "Сяйво"
+  ],
+  "RAGE_POWER.title": [
+   "Rage",
+   "Лють"
+  ],
+  "RAMPART_POWER.title": [
+   "Rampart",
+   "Вал"
+  ],
+  "RAVENOUS_POWER.title": [
+   "Ravenous",
+   "Зажерливий"
+  ],
+  "READ_THE_BONES_POWER.title": [
+   "Read the Bones",
+   "Читання Кісток"
+  ],
+  "REAPER_FORM_POWER.title": [
+   "Reaper Form",
+   "Форма Жнеця"
+  ],
+  "REATTACH_POWER.title": [
+   "Reattach",
+   "Приєднання"
+  ],
+  "REBOUND_POWER.title": [
+   "Rebound",
+   "Відскік"
+  ],
+  "REFLECTIVE_FORTRESS_POWER.title": [
+   "Reflective Fortress",
+   "Відбивна Фортеця"
+  ],
+  "REFLECT_POWER.title": [
+   "Reflect",
+   "Відбиття"
+  ],
+  "REGEN_POWER.title": [
+   "Regen",
+   "Регенерація"
+  ],
+  "RESERVES_POWER.title": [
+   "Reserves",
+   "Резерви"
+  ],
+  "RESTORE_DEXTERITY.title": [
+   "Restore Dexterity",
+   "Відновлення Ловкості"
+  ],
+  "RESTORE_FOCUS.title": [
+   "Restore Focus",
+   "Відновлення Фокусу"
+  ],
+  "RETAIN_HAND_POWER.title": [
+   "Retain Hand",
+   "Утримання Руки"
+  ],
+  "RINGING_POWER.title": [
+   "Ringing",
+   "Дзвін"
+  ],
+  "RITUAL_POWER.title": [
+   "Ritual",
+   "Ритуал"
+  ],
+  "ROLLING_BOULDER_POWER.title": [
+   "Rolling Boulder",
+   "Котючий Валун"
+  ],
+  "ROYALTIES_POWER.title": [
+   "Royalties",
+   "Роялті"
+  ],
+  "RUPTURE_POWER.title": [
+   "Rupture",
+   "Розрив"
+  ],
+  "SANDPIT_POWER.title": [
+   "Sandpit",
+   "Піщана Яма"
+  ],
+  "SEEKING_EDGE_POWER.title": [
+   "Seeking Edge",
+   "Шукаюче Лезо"
+  ],
+  "SELF_FORMING_CLAY_POWER.title": [
+   "Self-Forming Clay",
+   "Самоформуюча Глина"
+  ],
+  "SENTRY_MODE_POWER.title": [
+   "Sentry Mode",
+   "Режим Вартового"
+  ],
+  "SERPENT_FORM_POWER.title": [
+   "Serpent Form",
+   "Форма Змії"
+  ],
+  "SHADOWMELD_POWER.title": [
+   "Shadowmeld",
+   "Тінезлиття"
+  ],
+  "SHADOW_STEP_POWER.title": [
+   "Shadow Step",
+   "Тіньовий Крок"
+  ],
+  "SHARP_EDGE_POWER.title": [
+   "Sharp Edge",
+   "Гостре Лезо"
+  ],
+  "SHRIEK_POWER.title": [
+   "Shriek",
+   "Вереск"
+  ],
+  "SHRINK_POWER.title": [
+   "Shrink",
+   "Зменшення"
+  ],
+  "SHROUD_POWER.title": [
+   "Shroud",
+   "Покрив"
+  ],
+  "SIC_EM_POWER.title": [
+   "Sic 'Em",
+   "Фас!"
+  ],
+  "SIGNAL_BOOST_POWER.title": [
+   "Signal Boost",
+   "Підсилення Сигналу"
+  ],
+  "SKITTISH_POWER.title": [
+   "Skittish",
+   "Лякливий"
+  ],
+  "SLEIGHT_OF_FLESH_POWER.title": [
+   "Sleight of Flesh",
+   "Фокус Плоті"
+  ],
+  "SLIPPERY_POWER.title": [
+   "Slippery",
+   "Слизький"
+  ],
+  "SLOTH_POWER.title": [
+   "Sloth",
+   "Лінь"
+  ],
+  "SLOW_POWER.title": [
+   "Slow",
+   "Сповільнення"
+  ],
+  "SLUMBER_POWER.title": [
+   "Slumber",
+   "Сон"
+  ],
+  "SMOGGY_POWER.title": [
+   "Smoggy",
+   "Туманний"
+  ],
+  "SMOKESTACK_POWER.title": [
+   "Smokestack",
+   "Димова Труба"
+  ],
+  "SNEAKY_POWER.title": [
+   "Sneaky",
+   "Хитрун"
+  ],
+  "SOAR_POWER.title": [
+   "Soar",
+   "Парріння"
+  ],
+  "SOULBOUND_POWER.title": [
+   "Soulbound",
+   ""
+  ],
+  "SOUL_WITHER.title": [
+   "Soul Wither",
+   "Висихання Душі"
+  ],
+  "SOW_POWER.title": [
+   "Sow",
+   "Посів"
+  ],
+  "SPECTRUM_SHIFT_POWER.title": [
+   "Spectrum Shift",
+   "Зсув Спектра"
+  ],
+  "SPEEDSTER_POWER.title": [
+   "Speedster",
+   "Спідстер"
+  ],
+  "SPINNER_POWER.title": [
+   "Spinner",
+   "Веретено"
+  ],
+  "SPIRIT_OF_ASH_POWER.title": [
+   "Spirit of Ash",
+   "Дух Праху"
+  ],
+  "STAMPEDE_POWER.title": [
+   "Stampede",
+   "Стампід"
+  ],
+  "STAR_NEXT_TURN_POWER.title": [
+   "Star Next Turn",
+   "Зірка Наступного Ходу"
+  ],
+  "STEAM_ERUPTION_POWER.title": [
+   "Steam Eruption",
+   "Парове Виверження"
+  ],
+  "STOCK_POWER.title": [
+   "Stock",
+   "Запас"
+  ],
+  "STORM_POWER.title": [
+   "Storm",
+   "Шторм"
+  ],
+  "STRANGLE_POWER.title": [
+   "Strangle",
+   "Удушення"
+  ],
+  "STRATAGEM_POWER.title": [
+   "Stratagem",
+   "Стратегема"
+  ],
+  "STRENGTH_POWER.title": [
+   "Strength",
+   "Сила"
+  ],
+  "SUBROUTINE_POWER.title": [
+   "Subroutine",
+   "Підпрограма"
+  ],
+  "SUCK_POWER.title": [
+   "Suck",
+   "Висмоктування"
+  ],
+  "SUMMON_NEXT_TURN_POWER.title": [
+   "Summon Next Turn",
+   "Прикликання Наступного Ходу"
+  ],
+  "SURPRISE_POWER.title": [
+   "Surprise",
+   "Несподіванка"
+  ],
+  "SURROUNDED_POWER.title": [
+   "Surrounded",
+   "Оточений"
+  ],
+  "SWIPE_POWER.title": [
+   "Swipe",
+   "Замах"
+  ],
+  "SWORD_SAGE_POWER.title": [
+   "Sword Sage",
+   "Мудрець Клинка"
+  ],
+  "TAG_TEAM_POWER.title": [
+   "Tag Team",
+   "Дует"
+  ],
+  "TAINTED_POWER.title": [
+   "Tainted",
+   "Заплямований"
+  ],
+  "TANGLED_POWER.title": [
+   "Tangled",
+   "Заплутаний"
+  ],
+  "TANK_POWER.title": [
+   "Tank",
+   "Танк"
+  ],
+  "TAUNT_POWER.title": [
+   "Taunt",
+   "Кепкування"
+  ],
+  "TENDER_POWER.title": [
+   "Tender",
+   "Тендітність"
+  ],
+  "TERRITORIAL_POWER.title": [
+   "Territorial",
+   "Територіальний"
+  ],
+  "TEZCATARAS_BLIGHT.title": [
+   "Tezcataras Blight",
+   "Зараза Тецкатари"
+  ],
+  "THE_BOMB_POWER.title": [
+   "The Bomb",
+   "Бомба"
+  ],
+  "THE_GAMBIT_POWER.title": [
+   "The Gambit",
+   "Гамбіт"
+  ],
+  "THE_HUNT_POWER.title": [
+   "The Hunt",
+   "Полювання"
+  ],
+  "THE_SEALED_THRONE_POWER.title": [
+   "The Sealed Throne",
+   "Запечатаний Трон"
+  ],
+  "THIEVERY_POWER.title": [
+   "Thievery",
+   "Крадіжка"
+  ],
+  "THORNS_POWER.title": [
+   "Thorns",
+   "Шипи"
+  ],
+  "THUNDER_POWER.title": [
+   "Thunder",
+   "Грім"
+  ],
+  "TOOLS_OF_THE_TRADE_POWER.title": [
+   "Tools of the Trade",
+   "Інструменти Ремесла"
+  ],
+  "TORIC_TOUGHNESS_POWER.title": [
+   "Toric Toughness",
+   "Торична Витривалість"
+  ],
+  "TORN.title": [
+   "Torn",
+   "Розірваний"
+  ],
+  "TRACKING_POWER.title": [
+   "Tracking",
+   "Стеження"
+  ],
+  "TRASH_TO_TREASURE_POWER.title": [
+   "Trash to Treasure",
+   "Скарб зі Сміття"
+  ],
+  "TYRANNY_POWER.title": [
+   "Tyranny",
+   "Тиранія"
+  ],
+  "UNDERWORLD_POWER.title": [
+   "Underworld",
+   ""
+  ],
+  "UNMOVABLE_POWER.title": [
+   "Unmovable",
+   "Незрушний"
+  ],
+  "UNSTABLE.title": [
+   "Unstable",
+   "Нестабільний"
+  ],
+  "UNSTEADY.title": [
+   "Unsteady",
+   "Хиткий"
+  ],
+  "VEILPIERCER_POWER.title": [
+   "Veilpiercer",
+   "Пронизувач Завіси"
+  ],
+  "VICIOUS_POWER.title": [
+   "Vicious",
+   "Лютий"
+  ],
+  "VIGOR_POWER.title": [
+   "Vigor",
+   "Запал"
+  ],
+  "VISUAL_ONLY.title": [
+   "Visual Only",
+   "Лише Візуально"
+  ],
+  "VITAL_SPARK_POWER.title": [
+   "Vital Spark",
+   "Життєва Іскра"
+  ],
+  "VOID_FORM_POWER.title": [
+   "Void Form",
+   "Форма Порожнечі"
+  ],
+  "VULNERABLE_POWER.title": [
+   "Vulnerable",
+   "Вразливість"
+  ],
+  "WASTE_AWAY_POWER.title": [
+   "Waste Away",
+   "Виснаження"
+  ],
+  "WEAK_POWER.title": [
+   "Weak",
+   "Слабкість"
+  ],
+  "WELL_LAID_PLANS_POWER.title": [
+   "Well-Laid Plans",
+   "Добре Сплановано"
+  ],
+  "WINGED_JUMP_POWER.title": [
+   "Winged Jump",
+   "Крилатий Стрибок"
+  ],
+  "WITHERING_PRESENCE_POWER.title": [
+   "Withering Presence",
+   "Висихаюча Присутність"
+  ],
+  "WRAITH_FORM_POWER.title": [
+   "Wraith Form",
+   "Форма Привида"
+  ]
+ },
+ "relics": {
+  "AKABEKO.title": [
+   "Akabeko",
+   "Акабеко"
+  ],
+  "ALCHEMICAL_COFFER.title": [
+   "Alchemical Coffer",
+   "Алхімічна Скринька"
+  ],
+  "AMETHYST_AUBERGINE.title": [
+   "Amethyst Aubergine",
+   "Аметистовий Баклажан"
+  ],
+  "ANCHOR.title": [
+   "Anchor",
+   "Якір"
+  ],
+  "ARCANE_SCROLL.title": [
+   "Arcane Scroll",
+   "Таємничий Звій"
+  ],
+  "ARCHAIC_TOOTH.title": [
+   "Archaic Tooth",
+   "Прадавній Зуб"
+  ],
+  "ART_OF_WAR.title": [
+   "Art of War",
+   "Мистецтво Війни"
+  ],
+  "ASTROLABE.title": [
+   "Astrolabe",
+   "Астролябія"
+  ],
+  "BAG_OF_MARBLES.title": [
+   "Bag of Marbles",
+   "Торбинка з Кульками"
+  ],
+  "BAG_OF_PREPARATION.title": [
+   "Bag of Preparation",
+   "Торбинка Підготовки"
+  ],
+  "BEATING_REMNANT.title": [
+   "Beating Remnant",
+   "Биттєвий Залишок"
+  ],
+  "BEAUTIFUL_BRACELET.title": [
+   "Beautiful Bracelet",
+   "Прекрасний Браслет"
+  ],
+  "BELLOWS.title": [
+   "Bellows",
+   "Міхи"
+  ],
+  "BELT_BUCKLE.title": [
+   "Belt Buckle",
+   "Пряжка Пояса"
+  ],
+  "BIG_HAT.title": [
+   "Big Hat",
+   "Великий Капелюх"
+  ],
+  "BIG_MUSHROOM.title": [
+   "Big Mushroom",
+   "Великий Гриб"
+  ],
+  "BIIIG_HUG.title": [
+   "Biiig Hug",
+   "Дуууже Міцні Обійми"
+  ],
+  "BING_BONG.title": [
+   "Bing Bong",
+   "Бінг Бонг"
+  ],
+  "BLACK_BLOOD.title": [
+   "Black Blood",
+   "Чорна Кров"
+  ],
+  "BLACK_STAR.title": [
+   "Black Star",
+   "Чорна Зірка"
+  ],
+  "BLESSED_ANTLER.title": [
+   "Blessed Antler",
+   "Благословенний Ріг"
+  ],
+  "BLOOD_SOAKED_ROSE.title": [
+   "Blood-Soaked Rose",
+   "Закривавлена Троянда"
+  ],
+  "BLOOD_VIAL.title": [
+   "Blood Vial",
+   "Флакон Крові"
+  ],
+  "BONE_FLUTE.title": [
+   "Bone Flute",
+   "Костяна Флейта"
+  ],
+  "BONE_TEA.title": [
+   "Bone Tea",
+   "Костяний Чай"
+  ],
+  "BOOKMARK.title": [
+   "Bookmark",
+   "Закладка"
+  ],
+  "BOOK_OF_FIVE_RINGS.title": [
+   "Book of Five Rings",
+   "Книга П'яти Кіл"
+  ],
+  "BOOK_REPAIR_KNIFE.title": [
+   "Book Repair Knife",
+   "Ніж Реставратора Книг"
+  ],
+  "BOOMING_CONCH.title": [
+   "Booming Conch",
+   "Гримуча Мушля"
+  ],
+  "BOUND_PHYLACTERY.title": [
+   "Bound Phylactery",
+   "Зв'язаний Філактерій"
+  ],
+  "BOWLER_HAT.title": [
+   "Bowler Hat",
+   "Котелок"
+  ],
+  "BREAD.title": [
+   "Bread",
+   "Хліб"
+  ],
+  "BRILLIANT_SCARF.title": [
+   "Brilliant Scarf",
+   "Блискучий Шарф"
+  ],
+  "BRIMSTONE.title": [
+   "Brimstone",
+   "Сірка"
+  ],
+  "BRONZE_SCALES.title": [
+   "Bronze Scales",
+   "Бронзова Луска"
+  ],
+  "BURNING_BLOOD.title": [
+   "Burning Blood",
+   "Палаюча Кров"
+  ],
+  "BURNING_STICKS.title": [
+   "Burning Sticks",
+   "Палаючі Палички"
+  ],
+  "BYRDPIP.title": [
+   "Byrdpip",
+   "Бірдпіп"
+  ],
+  "CALLING_BELL.title": [
+   "Calling Bell",
+   "Кличучий Дзвін"
+  ],
+  "CANDELABRA.title": [
+   "Candelabra",
+   "Канделябр"
+  ],
+  "CAPTAINS_WHEEL.title": [
+   "Captain's Wheel",
+   "Капітанське Колесо"
+  ],
+  "CAULDRON.title": [
+   "Cauldron",
+   "Котел"
+  ],
+  "CENTENNIAL_PUZZLE.title": [
+   "Centennial Puzzle",
+   "Столітня Загадка"
+  ],
+  "CHANDELIER.title": [
+   "Chandelier",
+   "Люстра"
+  ],
+  "CHARONS_ASHES.title": [
+   "Charon's Ashes",
+   "Прах Харона"
+  ],
+  "CHEMICAL_X.title": [
+   "Chemical X",
+   "Хімікат Х"
+  ],
+  "CHOICES_PARADOX.title": [
+   "Choices Paradox",
+   "Парадокс Вибору"
+  ],
+  "CHOSEN_CHEESE.title": [
+   "The Chosen Cheese",
+   "Обраний Сир"
+  ],
+  "CIRCLET.title": [
+   "Circlet",
+   "Обідок"
+  ],
+  "CLAWS.title": [
+   "Claws",
+   "Кігті"
+  ],
+  "CLOAK_CLASP.title": [
+   "Cloak Clasp",
+   "Застібка Плаща"
+  ],
+  "CRACKED_CORE.title": [
+   "Cracked Core",
+   "Тріснуте Ядро"
+  ],
+  "CROSSBOW.title": [
+   "Crossbow",
+   "Арбалет"
+  ],
+  "CURSED_KETTLE.title": [
+   "Cursed Kettle",
+   "Проклятий Чайник"
+  ],
+  "CURSED_PEARL.title": [
+   "Cursed Pearl",
+   "Прокляте Перло"
+  ],
+  "DARKSTONE_PERIAPT.title": [
+   "Darkstone Periapt",
+   "Темнокаменний Періапт"
+  ],
+  "DATA_DISK.title": [
+   "Data Disk",
+   "Диск Даних"
+  ],
+  "DAUGHTER_OF_THE_WIND.title": [
+   "Daughter of the Wind",
+   "Дочка Вітру"
+  ],
+  "DELICATE_FROND.title": [
+   "Delicate Frond",
+   "Делікатна Гілочка"
+  ],
+  "DEMON_TONGUE.title": [
+   "Demon Tongue",
+   "Язик Демона"
+  ],
+  "DEPRECATED_RELIC.title": [
+   "Deprecated Relic",
+   "Застаріла Реліквія"
+  ],
+  "DIAMOND_DIADEM.title": [
+   "Diamond Diadem",
+   "Діамантова Діадема"
+  ],
+  "DINGY_RUG.title": [
+   "Dingy Rug",
+   "Брудний Килимок"
+  ],
+  "DISTINGUISHED_CAPE.title": [
+   "Distinguished Cape",
+   "Вишуканий Плащ"
+  ],
+  "DIVINE_DESTINY.title": [
+   "Divine Destiny",
+   "Божественна Доля"
+  ],
+  "DIVINE_RIGHT.title": [
+   "Divine Right",
+   "Божественне Право"
+  ],
+  "DOLLYS_MIRROR.title": [
+   "Dolly's Mirror",
+   "Дзеркало Доллі"
+  ],
+  "DOWSING_ROD.title": [
+   "Dowsing Rod",
+   ""
+  ],
+  "DRAGON_FRUIT.title": [
+   "Dragon Fruit",
+   "Драконовий Фрукт"
+  ],
+  "DREAM_CATCHER.title": [
+   "Dream Catcher",
+   "Ловець Снів"
+  ],
+  "DRIFTWOOD.title": [
+   "Driftwood",
+   "Деревина-Плавник"
+  ],
+  "DUSTY_TOME.title": [
+   "Dusty Tome",
+   "Запилений Том"
+  ],
+  "ECTOPLASM.title": [
+   "Ectoplasm",
+   "Ектоплазма"
+  ],
+  "ELECTRIC_SHRYMP.title": [
+   "Electric Shrymp",
+   "Електрична Креветка"
+  ],
+  "EMBER_TEA.title": [
+   "Ember Tea",
+   "Чай Жарин"
+  ],
+  "EMOTION_CHIP.title": [
+   "Emotion Chip",
+   "Чип Емоцій"
+  ],
+  "EMPTY_CAGE.title": [
+   "Empty Cage",
+   "Порожня Клітка"
+  ],
+  "ENDLESS_APPETITE.title": [
+   "Endless Appetite",
+   "Безмежний Апетит"
+  ],
+  "ETERNAL_FEATHER.title": [
+   "Eternal Feather",
+   "Вічне Перо"
+  ],
+  "FAKE_ANCHOR.title": [
+   "Anchor???",
+   "Якір???"
+  ],
+  "FAKE_BLOOD_VIAL.title": [
+   "Blood Vial???",
+   "Флакон Крові???"
+  ],
+  "FAKE_HAPPY_FLOWER.title": [
+   "Happy Flower???",
+   "Щаслива Квітка???"
+  ],
+  "FAKE_LEES_WAFFLE.title": [
+   "Lee's Waffle???",
+   "Вафля Лі???"
+  ],
+  "FAKE_MANGO.title": [
+   "Mango???",
+   "Манго???"
+  ],
+  "FAKE_MERCHANTS_RUG.title": [
+   "The Merchant's Rug???",
+   "Килимок Торговця???"
+  ],
+  "FAKE_ORICHALCUM.title": [
+   "Orichalcum???",
+   "Орихалк???"
+  ],
+  "FAKE_SNECKO_EYE.title": [
+   "Snecko Eye???",
+   "Око Снеко???"
+  ],
+  "FAKE_STRIKE_DUMMY.title": [
+   "Strike Dummy???",
+   "Манекен для Ударів???"
+  ],
+  "FAKE_VENERABLE_TEA_SET.title": [
+   "Venerable Tea Set???",
+   "Шановний Чайний Набір???"
+  ],
+  "FENCING_MANUAL.title": [
+   "Fencing Manual",
+   "Підручник Фехтування"
+  ],
+  "FESTIVE_POPPER.title": [
+   "Festive Popper",
+   "Святкова Хлопавка"
+  ],
+  "FIDDLE.title": [
+   "Fiddle",
+   "Скрипка"
+  ],
+  "FISHING_ROD.title": [
+   "Fishing Rod",
+   "Вудка"
+  ],
+  "FORGOTTEN_SOUL.title": [
+   "Forgotten Soul",
+   "Забута Душа"
+  ],
+  "FRAGRANT_MUSHROOM.title": [
+   "Fragrant Mushroom",
+   "Пахучий Гриб"
+  ],
+  "FRESNEL_LENS.title": [
+   "Fresnel Lens",
+   "Лінза Френеля"
+  ],
+  "FROZEN_EGG.title": [
+   "Frozen Egg",
+   "Замерзле Яйце"
+  ],
+  "FUNERARY_MASK.title": [
+   "Funerary Mask",
+   "Поховальна Маска"
+  ],
+  "FUR_COAT.title": [
+   "Fur Coat",
+   "Хутряне Пальто"
+  ],
+  "GALACTIC_DUST.title": [
+   "Galactic Dust",
+   "Галактичний Пил"
+  ],
+  "GAMBLING_CHIP.title": [
+   "Gambling Chip",
+   "Гральна Фішка"
+  ],
+  "GAME_PIECE.title": [
+   "Game Piece",
+   "Ігрова Фігурка"
+  ],
+  "GHOST_SEED.title": [
+   "Ghost Seed",
+   "Призрачне Зерно"
+  ],
+  "GIRYA.title": [
+   "Girya",
+   "Гиря"
+  ],
+  "GLASS_EYE.title": [
+   "Glass Eye",
+   "Скляне Око"
+  ],
+  "GLITTER.title": [
+   "Glitter",
+   "Блискітки"
+  ],
+  "GLOWING_ORB.title": [
+   "Glowing Orb",
+   "Сяюча Сфера"
+  ],
+  "GNARLED_HAMMER.title": [
+   "Gnarled Hammer",
+   "Вузлуватий Молот"
+  ],
+  "GOLDEN_COMPASS.title": [
+   "Golden Compass",
+   "Золотий Компас"
+  ],
+  "GOLDEN_PEARL.title": [
+   "Golden Pearl",
+   "Золота Перлина"
+  ],
+  "GOLD_PLATED_CABLES.title": [
+   "Gold-Plated Cables",
+   "Позолочені Кабелі"
+  ],
+  "GORGET.title": [
+   "Gorget",
+   "Горжет"
+  ],
+  "GREMLIN_HORN.title": [
+   "Gremlin Horn",
+   "Ріг Гремліна"
+  ],
+  "HAND_DRILL.title": [
+   "Hand Drill",
+   "Ручний Дриль"
+  ],
+  "HAPPY_FLOWER.title": [
+   "Happy Flower",
+   "Щаслива Квітка"
+  ],
+  "HEFTY_TABLET.title": [
+   "Hefty Tablet",
+   "Важка Таблиця"
+  ],
+  "HELICAL_DART.title": [
+   "Helical Dart",
+   "Спіральний Дротик"
+  ],
+  "HISTORY_COURSE.title": [
+   "History Course",
+   "Курс Історії"
+  ],
+  "HORN_CLEAT.title": [
+   "Horn Cleat",
+   "Рогова Прижимка"
+  ],
+  "ICE_CREAM.title": [
+   "Ice Cream",
+   "Морозиво"
+  ],
+  "INFUSED_CORE.title": [
+   "Infused Core",
+   "Насичене Ядро"
+  ],
+  "INK_BOTTLE.title": [
+   "Ink Bottle",
+   "Чорнильниця"
+  ],
+  "INTIMIDATING_HELMET.title": [
+   "Intimidating Helmet",
+   "Залякуючий Шолом"
+  ],
+  "IRON_CLUB.title": [
+   "Iron Club",
+   "Залізна Дрючка"
+  ],
+  "IVORY_TILE.title": [
+   "Ivory Tile",
+   "Слонова Кахля"
+  ],
+  "JEWELED_MASK.title": [
+   "Jeweled Mask",
+   "Коштовна Маска"
+  ],
+  "JEWELRY_BOX.title": [
+   "Jewelry Box",
+   "Скринька з Прикрасами"
+  ],
+  "JOSS_PAPER.title": [
+   "Joss Paper",
+   "Жертовний Папір"
+  ],
+  "JUZU_BRACELET.title": [
+   "Juzu Bracelet",
+   "Браслет Дзюдзу"
+  ],
+  "KALEIDOSCOPE.title": [
+   "Kaleidoscope",
+   "Калейдоскоп"
+  ],
+  "KIFUDA.title": [
+   "Kifuda",
+   "Кіфуда"
+  ],
+  "KUNAI.title": [
+   "Kunai",
+   "Кунай"
+  ],
+  "KUSARIGAMA.title": [
+   "Kusarigama",
+   "Кусарігама"
+  ],
+  "LANTERN.title": [
+   "Lantern",
+   "Фонар"
+  ],
+  "LARGE_CAPSULE.title": [
+   "Large Capsule",
+   "Велика Капсула"
+  ],
+  "LASTING_CANDY.title": [
+   "Lasting Candy",
+   "Тривкі Цукерки"
+  ],
+  "LAVA_LAMP.title": [
+   "Lava Lamp",
+   "Лава-Лампа"
+  ],
+  "LAVA_ROCK.title": [
+   "Lava Rock",
+   "Лавовий Камінь"
+  ],
+  "LEAD_PAPERWEIGHT.title": [
+   "Lead Paperweight",
+   "Свинцеве Прес-Пап'є"
+  ],
+  "LEAFY_POULTICE.title": [
+   "Leafy Poultice",
+   "Листяний Припарок"
+  ],
+  "LEES_WAFFLE.title": [
+   "Lee's Waffle",
+   "Вафля Лі"
+  ],
+  "LETTER_OPENER.title": [
+   "Letter Opener",
+   "Ніж для Листів"
+  ],
+  "LIZARD_TAIL.title": [
+   "Lizard Tail",
+   "Хвіст Ящірки"
+  ],
+  "LOOMING_FRUIT.title": [
+   "Looming Fruit",
+   "Навислий Фрукт"
+  ],
+  "LORDS_PARASOL.title": [
+   "Lord's Parasol",
+   "Парасоля Лорда"
+  ],
+  "LOST_COFFER.title": [
+   "Lost Coffer",
+   "Загублена Скринька"
+  ],
+  "LOST_WISP.title": [
+   "Lost Wisp",
+   "Загублений Вогник"
+  ],
+  "LUCKY_FYSH.title": [
+   "Lucky Fysh",
+   "Щаслива Риба"
+  ],
+  "LUNAR_PASTRY.title": [
+   "Lunar Pastry",
+   "Місячна Випічка"
+  ],
+  "MANGO.title": [
+   "Mango",
+   "Манго"
+  ],
+  "MASSIVE_SCROLL.title": [
+   "Massive Scroll",
+   "Масивний Звій"
+  ],
+  "MAW_BANK.title": [
+   "Maw Bank",
+   "Паща-Банк"
+  ],
+  "MEAL_TICKET.title": [
+   "Meal Ticket",
+   "Талон на Їжу"
+  ],
+  "MEAT_CLEAVER.title": [
+   "Meat Cleaver",
+   "Топірець М'ясника"
+  ],
+  "MEAT_ON_THE_BONE.title": [
+   "Meat on the Bone",
+   "М'ясо на Кістці"
+  ],
+  "MEMBERSHIP_CARD.title": [
+   "Membership Card",
+   "Карта Учасника"
+  ],
+  "MERCURY_HOURGLASS.title": [
+   "Mercury Hourglass",
+   "Ртутні Пісочні Години"
+  ],
+  "METRONOME.title": [
+   "Metronome",
+   "Метроном"
+  ],
+  "MINIATURE_CANNON.title": [
+   "Miniature Cannon",
+   "Мініатюрна Гармата"
+  ],
+  "MINIATURE_TENT.title": [
+   "Miniature Tent",
+   "Мініатюрний Шатер"
+  ],
+  "MINI_REGENT.title": [
+   "Mini Regent",
+   "Міні-Регент"
+  ],
+  "MOLTEN_EGG.title": [
+   "Molten Egg",
+   "Розпечене Яйце"
+  ],
+  "MR_STRUGGLES.title": [
+   "Mr. Struggles",
+   "Містер Стракглз"
+  ],
+  "MUMMIFIED_HAND.title": [
+   "Mummified Hand",
+   "Мумійована Рука"
+  ],
+  "MUSIC_BOX.title": [
+   "Music Box",
+   "Музична Шкатулка"
+  ],
+  "MYSTERIOUS_COCOON.title": [
+   "Mysterious Cocoon",
+   "Таємничий Кокон"
+  ],
+  "MYSTIC_LIGHTER.title": [
+   "Mystic Lighter",
+   "Магічна Запальничка"
+  ],
+  "NEOWS_BONES.title": [
+   "Neow's Bones",
+   "Кістки Нео"
+  ],
+  "NEOWS_SACRIFICE.title": [
+   "Neow's Sacrifice",
+   ""
+  ],
+  "NEOWS_TALISMAN.title": [
+   "Neow's Talisman",
+   "Талісман Нео"
+  ],
+  "NEOWS_TORMENT.title": [
+   "Neow's Torment",
+   "Тортури Нео"
+  ],
+  "NEW_LEAF.title": [
+   "New Leaf",
+   "Новий Листок"
+  ],
+  "NINJA_SCROLL.title": [
+   "Ninja Scroll",
+   "Звій Ніндзя"
+  ],
+  "NUNCHAKU.title": [
+   "Nunchaku",
+   "Нунчаки"
+  ],
+  "NUTRITIOUS_OYSTER.title": [
+   "Nutritious Oyster",
+   "Живильна Устриця"
+  ],
+  "NUTRITIOUS_SOUP.title": [
+   "Nutritious Soup",
+   "Живильний Суп"
+  ],
+  "ODDLY_SMOOTH_STONE.title": [
+   "Oddly Smooth Stone",
+   "Дивно Гладкий Камінь"
+  ],
+  "OLD_COIN.title": [
+   "Old Coin",
+   "Стара Монета"
+  ],
+  "ORANGE_DOUGH.title": [
+   "Orange Dough",
+   "Оранжеве Тісто"
+  ],
+  "ORICHALCUM.title": [
+   "Orichalcum",
+   "Орихалк"
+  ],
+  "ORNAMENTAL_FAN.title": [
+   "Ornamental Fan",
+   "Декоративне Віяло"
+  ],
+  "ORRERY.title": [
+   "Orrery",
+   "Оррері"
+  ],
+  "PAELS_BLOOD.title": [
+   "Pael's Blood",
+   "Кров Паеля"
+  ],
+  "PAELS_CLAW.title": [
+   "Pael's Claw",
+   "Кіготь Паеля"
+  ],
+  "PAELS_EYE.title": [
+   "Pael's Eye",
+   "Око Паеля"
+  ],
+  "PAELS_FLESH.title": [
+   "Pael's Flesh",
+   "Плоть Паеля"
+  ],
+  "PAELS_GROWTH.title": [
+   "Pael's Growth",
+   "Зростання Паеля"
+  ],
+  "PAELS_HORN.title": [
+   "Pael's Horn",
+   "Ріг Паеля"
+  ],
+  "PAELS_LEGION.title": [
+   "Pael's Legion",
+   "Легіон Паеля"
+  ],
+  "PAELS_TEARS.title": [
+   "Pael's Tears",
+   "Слізи Паеля"
+  ],
+  "PAELS_TOOTH.title": [
+   "Pael's Tooth",
+   "Зуб Паеля"
+  ],
+  "PAELS_WING.title": [
+   "Pael's Wing",
+   "Крило Паеля"
+  ],
+  "PANDORAS_BOX.title": [
+   "Pandora's Box",
+   "Скринька Пандори"
+  ],
+  "PANTOGRAPH.title": [
+   "Pantograph",
+   "Пантограф"
+  ],
+  "PAPER_KRANE.title": [
+   "Paper Krane",
+   "Паперовий Журавлик"
+  ],
+  "PAPER_PHROG.title": [
+   "Paper Phrog",
+   "Паперова Жабка"
+  ],
+  "PARRYING_SHIELD.title": [
+   "Parrying Shield",
+   "Парирувальний Щит"
+  ],
+  "PEAR.title": [
+   "Pear",
+   "Груша"
+  ],
+  "PENDULUM.title": [
+   "Pendulum",
+   "Маятник"
+  ],
+  "PEN_NIB.title": [
+   "Pen Nib",
+   "Перо"
+  ],
+  "PERMAFROST.title": [
+   "Permafrost",
+   "Вічна Мерзлота"
+  ],
+  "PETRIFIED_TOAD.title": [
+   "Petrified Toad",
+   "Скам'яніла Ропуха"
+  ],
+  "PHIAL_HOLSTER.title": [
+   "Phial Holster",
+   "Кобура для Флаконів"
+  ],
+  "PHILOSOPHERS_STONE.title": [
+   "Philosopher's Stone",
+   "Філософський Камінь"
+  ],
+  "PHYLACTERY_UNBOUND.title": [
+   "Phylactery Unbound",
+   "Звільнений Філактерій"
+  ],
+  "PLANISPHERE.title": [
+   "Planisphere",
+   "Планісфера"
+  ],
+  "POCKETWATCH.title": [
+   "Pocketwatch",
+   "Кишеньковий Годинник"
+  ],
+  "POLLINOUS_CORE.title": [
+   "Pollinous Core",
+   "Пилкове Ядро"
+  ],
+  "POMANDER.title": [
+   "Pomander",
+   "Помандер"
+  ],
+  "POTION_BELT.title": [
+   "Potion Belt",
+   "Пояс для Зілль"
+  ],
+  "POWER_CELL.title": [
+   "Power Cell",
+   "Силовий Елемент"
+  ],
+  "PRAYER_WHEEL.title": [
+   "Prayer Wheel",
+   "Молитовне Колесо"
+  ],
+  "PRECARIOUS_SHEARS.title": [
+   "Precarious Shears",
+   "Небезпечні Ножиці"
+  ],
+  "PRECISE_SCISSORS.title": [
+   "Precise Scissors",
+   "Точні Ножиці"
+  ],
+  "PRESERVED_FOG.title": [
+   "Preserved Fog",
+   "Збережений Туман"
+  ],
+  "PRISMATIC_GEM.title": [
+   "Prismatic Gem",
+   "Призматичний Самоцвіт"
+  ],
+  "PUMPKIN_CANDLE.title": [
+   "Pumpkin Candle",
+   "Гарбузова Свічка"
+  ],
+  "PUNCH_DAGGER.title": [
+   "Punch Dagger",
+   "Кинджал-Кастет"
+  ],
+  "RADIANT_PEARL.title": [
+   "Radiant Pearl",
+   "Сяюча Перлина"
+  ],
+  "RAINBOW_RING.title": [
+   "Rainbow Ring",
+   "Веселковий Перстень"
+  ],
+  "RAZOR_TOOTH.title": [
+   "Razor Tooth",
+   "Зуб-Лезо"
+  ],
+  "RED_MASK.title": [
+   "Red Mask",
+   "Червона Маска"
+  ],
+  "RED_SKULL.title": [
+   "Red Skull",
+   "Червоний Череп"
+  ],
+  "RED_VINE_TEA.title": [
+   "Red Vine Tea",
+   "Чай з Червоної Лози"
+  ],
+  "REGALITE.title": [
+   "Regalite",
+   "Регаліт"
+  ],
+  "REGAL_PILLOW.title": [
+   "Regal Pillow",
+   "Королівська Подушка"
+  ],
+  "REPTILE_TRINKET.title": [
+   "Reptile Trinket",
+   "Рептилієва Дрібничка"
+  ],
+  "RINGING_TRIANGLE.title": [
+   "Ringing Triangle",
+   "Дзвінкий Трикутник"
+  ],
+  "RING_OF_THE_DRAKE.title": [
+   "Ring of the Drake",
+   "Перстень Дракона"
+  ],
+  "RING_OF_THE_SNAKE.title": [
+   "Ring of the Snake",
+   "Перстень Змії"
+  ],
+  "RIPPLE_BASIN.title": [
+   "Ripple Basin",
+   "Хвиляста Чаша"
+  ],
+  "ROYAL_POISON.title": [
+   "Royal Poison",
+   "Королівська Отрута"
+  ],
+  "ROYAL_STAMP.title": [
+   "Royal Stamp",
+   "Королівська Печатка"
+  ],
+  "RUINED_HELMET.title": [
+   "Ruined Helmet",
+   "Зруйнований Шолом"
+  ],
+  "RUNIC_CAPACITOR.title": [
+   "Runic Capacitor",
+   "Рунічний Конденсатор"
+  ],
+  "RUNIC_PYRAMID.title": [
+   "Runic Pyramid",
+   "Рунічна Піраміда"
+  ],
+  "SAI.title": [
+   "Sai",
+   "Сай"
+  ],
+  "SAND_CASTLE.title": [
+   "Sand Castle",
+   "Замок з Піску"
+  ],
+  "SCREAMING_FLAGON.title": [
+   "Screaming Flagon",
+   "Кричущий Кухоль"
+  ],
+  "SCROLL_BOXES.title": [
+   "Scroll Boxes",
+   "Скриньки зі Звоями"
+  ],
+  "SEAL_OF_GOLD.title": [
+   "Seal of Gold",
+   "Печатка Золота"
+  ],
+  "SEA_GLASS.DEFECT.title": [
+   "Gear Glass",
+   "Шестерняне Скло"
+  ],
+  "SEA_GLASS.IRONCLAD.title": [
+   "Demon Glass",
+   "Демонічне Скло"
+  ],
+  "SEA_GLASS.NECROBINDER.title": [
+   "Lich Glass",
+   "Лічеве Скло"
+  ],
+  "SEA_GLASS.REGENT.title": [
+   "Noble Glass",
+   "Шляхетне Скло"
+  ],
+  "SEA_GLASS.SILENT.title": [
+   "Venom Glass",
+   "Отруйне Скло"
+  ],
+  "SEA_GLASS.title": [
+   "Sea Glass",
+   "Морське Скло"
+  ],
+  "SELF_FORMING_CLAY.title": [
+   "Self-Forming Clay",
+   "Самоформуюча Глина"
+  ],
+  "SERE_TALON.title": [
+   "Sere Talon",
+   "Засохлий Кіготь"
+  ],
+  "SHOVEL.title": [
+   "Shovel",
+   "Лопата"
+  ],
+  "SHURIKEN.title": [
+   "Shuriken",
+   "Сюрикен"
+  ],
+  "SIGNET_RING.title": [
+   "Signet Ring",
+   "Перстень-Печатка"
+  ],
+  "SILKEN_TRESS.title": [
+   "Silken Tress",
+   "Шовкове Пасмо"
+  ],
+  "SILVER_CRUCIBLE.title": [
+   "Silver Crucible",
+   "Срібний Горщик"
+  ],
+  "SLING_OF_COURAGE.title": [
+   "Sling of Courage",
+   "Рогатка Мужності"
+  ],
+  "SMALL_CAPSULE.title": [
+   "Small Capsule",
+   "Мала Капсула"
+  ],
+  "SNECKO_EYE.title": [
+   "Snecko Eye",
+   "Око Снеко"
+  ],
+  "SNECKO_SKULL.title": [
+   "Snecko Skull",
+   "Череп Снеко"
+  ],
+  "SOZU.title": [
+   "Sozu",
+   "Содзу"
+  ],
+  "SPARKLING_ROUGE.title": [
+   "Sparkling Rouge",
+   "Блискучі Рум'яна"
+  ],
+  "SPIKED_GAUNTLETS.title": [
+   "Spiked Gauntlets",
+   "Шиповані Латні Рукавиці"
+  ],
+  "STONE_CALENDAR.title": [
+   "Stone Calendar",
+   "Кам'яний Календар"
+  ],
+  "STONE_CRACKER.title": [
+   "Stone Cracker",
+   "Камнеруб"
+  ],
+  "STONE_HUMIDIFIER.title": [
+   "Stone Humidifier",
+   "Кам'яний Зволожувач"
+  ],
+  "STORYBOOK.title": [
+   "Storybook",
+   "Книга Історій"
+  ],
+  "STRAWBERRY.title": [
+   "Strawberry",
+   "Клубниця"
+  ],
+  "STRIKE_DUMMY.title": [
+   "Strike Dummy",
+   "Манекен для Ударів"
+  ],
+  "STURDY_CLAMP.title": [
+   "Sturdy Clamp",
+   "Міцний Зажим"
+  ],
+  "SWORD_OF_JADE.title": [
+   "Sword of Jade",
+   "Меч Нефриту"
+  ],
+  "SWORD_OF_STONE.title": [
+   "Sword of Stone",
+   "Меч з Каменю"
+  ],
+  "SYMBIOTIC_VIRUS.title": [
+   "Symbiotic Virus",
+   "Симбіотичний Вірус"
+  ],
+  "TANXS_WHISTLE.title": [
+   "Tanx's Whistle",
+   "Свисток Танкса"
+  ],
+  "TEA_OF_DISCOURTESY.title": [
+   "Tea of Discourtesy",
+   "Чай Нечемності"
+  ],
+  "THE_ABACUS.title": [
+   "The Abacus",
+   "Абак"
+  ],
+  "THE_BOOT.title": [
+   "The Boot",
+   "Черевик"
+  ],
+  "THE_COURIER.title": [
+   "The Courier",
+   "Курʼєр"
+  ],
+  "THROWING_AXE.title": [
+   "Throwing Axe",
+   "Кидальна Секира"
+  ],
+  "TINGSHA.title": [
+   "Tingsha",
+   "Тінгша"
+  ],
+  "TINY_MAILBOX.title": [
+   "Tiny Mailbox",
+   "Малесенька Скринька"
+  ],
+  "TOASTY_MITTENS.title": [
+   "Toasty Mittens",
+   "Теплі Рукавиці"
+  ],
+  "TOOLBOX.title": [
+   "Toolbox",
+   "Скринька з Інструментами"
+  ],
+  "TOUCH_OF_OROBAS.title": [
+   "Touch of Orobas",
+   "Дотик Оробаса"
+  ],
+  "TOUGH_BANDAGES.title": [
+   "Tough Bandages",
+   "Міцні Бандажі"
+  ],
+  "TOXIC_EGG.title": [
+   "Toxic Egg",
+   "Токсичне Яйце"
+  ],
+  "TOY_BOX.title": [
+   "Toy Box",
+   "Скринька з Іграшками"
+  ],
+  "TRI_BOOMERANG.title": [
+   "Tri-Boomerang",
+   "Трибумеранг"
+  ],
+  "TUNGSTEN_ROD.title": [
+   "Tungsten Rod",
+   "Вольфрамовий Прут"
+  ],
+  "TUNING_FORK.title": [
+   "Tuning Fork",
+   "Камертон"
+  ],
+  "TWISTED_FUNNEL.title": [
+   "Twisted Funnel",
+   "Викривлена Лійка"
+  ],
+  "UNCEASING_TOP.title": [
+   "Unceasing Top",
+   "Невпинна Дзиґа"
+  ],
+  "UNDYING_SIGIL.title": [
+   "Undying Sigil",
+   "Невмируща Печатка"
+  ],
+  "UNSETTLING_LAMP.title": [
+   "Unsettling Lamp",
+   "Тривожна Лампа"
+  ],
+  "VAJRA.title": [
+   "Vajra",
+   "Ваджра"
+  ],
+  "VAMBRACE.title": [
+   "Vambrace",
+   "Наручник"
+  ],
+  "VELVET_CHOKER.title": [
+   "Velvet Choker",
+   "Бархатний Чокер"
+  ],
+  "VENERABLE_TEA_SET.title": [
+   "Venerable Tea Set",
+   "Шановний Чайний Набір"
+  ],
+  "VERY_HOT_COCOA.title": [
+   "Very Hot Cocoa",
+   "Дуже Гаряче Какао"
+  ],
+  "VEXING_PUZZLEBOX.title": [
+   "Vexing Puzzlebox",
+   "Дражлива Головоломка"
+  ],
+  "VINE_BRACELET.title": [
+   "Vine Bracelet",
+   "Лозовий Браслет"
+  ],
+  "VITRUVIAN_MINION.title": [
+   "Vitruvian Minion",
+   "Вітрувіанський Прислужник"
+  ],
+  "WAR_HAMMER.title": [
+   "War Hammer",
+   "Бойовий Молот"
+  ],
+  "WAR_PAINT.title": [
+   "War Paint",
+   "Бойовий Розпис"
+  ],
+  "WHETSTONE.title": [
+   "Whetstone",
+   "Брусок"
+  ],
+  "WHISPERING_EARRING.title": [
+   "Whispering Earring",
+   "Шепітна Сережка"
+  ],
+  "WHITE_BEAST_STATUE.title": [
+   "White Beast Statue",
+   "Статуя Білого Звіра"
+  ],
+  "WHITE_STAR.title": [
+   "White Star",
+   "Біла Зірка"
+  ],
+  "WINGED_BOOTS.title": [
+   "Winged Boots",
+   "Крилаті Чоботи"
+  ],
+  "WING_CHARM.title": [
+   "Wing Charm",
+   "Крилатий Талісман"
+  ],
+  "WONGOS_MYSTERY_TICKET.title": [
+   "Wongo's Mystery Ticket",
+   "Таємничий Квиток Вонго"
+  ],
+  "WONGO_CUSTOMER_APPRECIATION_BADGE.title": [
+   "Wongo Customer Appreciation Badge",
+   "Значок Вдячності Клієнту Вонго"
+  ],
+  "YUMMY_COOKIE.title": [
+   "Yummy Cookie",
+   "Смачне Печиво"
+  ]
+ },
+ "static_hover_tips": {
+  "BLOCK.title": [
+   "Block",
+   "Блок"
+  ],
+  "BOSS.title": [
+   "{BossName}",
+   "{BossName}"
+  ],
+  "CARD_REWARD.title": [
+   "Card Reward",
+   "Нагорода Карткою"
+  ],
+  "CHANNELING.title": [
+   "Channel",
+   "Накликати"
+  ],
+  "COMPENDIUM.title": [
+   "Compendium",
+   "Компендіум"
+  ],
+  "COOK.title": [
+   "Cook",
+   "Готувати"
+  ],
+  "DECK.title": [
+   "Deck {Hotkey:choose(None):| ({})}",
+   "Колода {Hotkey:choose(None):| ({})}"
+  ],
+  "DISCARD_PILE.title": [
+   "Discard Pile {Hotkey:choose(None):| ({})}",
+   "Відбій {Hotkey:choose(None):| ({})}"
+  ],
+  "DOUBLE_BOSS.title": [
+   "{BossName1} & {BossName2}",
+   "{BossName1} & {BossName2}"
+  ],
+  "DRAW_PILE.title": [
+   "Draw Pile {Hotkey:choose(None):| ({})}",
+   "Добір {Hotkey:choose(None):| ({})}"
+  ],
+  "END_TURN.title": [
+   "End Turn {Hotkey:choose(None):| ({})}",
+   "Завершити Хід {Hotkey:choose(None):| ({})}"
+  ],
+  "ENERGY.title": [
+   "Energy",
+   "Енергія"
+  ],
+  "ENERGY_COUNT.title": [
+   "Energy",
+   "Енергія"
+  ],
+  "EVOKE.title": [
+   "Evoke",
+   "Активувати"
+  ],
+  "EXHAUST_PILE.title": [
+   "Exhausted Cards {Hotkey:choose(None):| ({})}",
+   "Виснажені Картки {Hotkey:choose(None):| ({})}"
+  ],
+  "FATAL.title": [
+   "Fatal",
+   "Смертельний Удар"
+  ],
+  "FLOOR.title": [
+   "Floor",
+   "Поверх"
+  ],
+  "FORGE.title": [
+   "Forge",
+   "Кувати"
+  ],
+  "HIT_POINTS.title": [
+   "Hit Points (HP)",
+   "Очки Здоров'я (ОЗ)"
+  ],
+  "LINKED_REWARDS.title": [
+   "Linked Rewards",
+   "Пов'язані Нагороди"
+  ],
+  "MAP.title": [
+   "Map {Hotkey:choose(None):| ({})}",
+   "Карта {Hotkey:choose(None):| ({})}"
+  ],
+  "MONEY_POUCH.title": [
+   "Gold",
+   "Золото"
+  ],
+  "NETWORK_PROBLEM_CLIENT.title": [
+   "Poor Connection!",
+   "Погане З'єднання!"
+  ],
+  "NETWORK_PROBLEM_HOST.title": [
+   "Poor Connection!",
+   "Погане З'єднання!"
+  ],
+  "POTION_SLOT.title": [
+   "Potion Slot",
+   "Слот Зілля"
+  ],
+  "REPLAY_DYNAMIC.title": [
+   "Replay",
+   "Повтор"
+  ],
+  "REPLAY_STATIC.title": [
+   "Replay",
+   "Повтор"
+  ],
+  "ROOM_ANCIENT.title": [
+   "Ancient",
+   "Прадавній"
+  ],
+  "ROOM_BOSS.title": [
+   "Boss",
+   "Бос"
+  ],
+  "ROOM_ELITE.title": [
+   "Elite",
+   "Елітний"
+  ],
+  "ROOM_ENEMY.title": [
+   "Enemy",
+   "Ворог"
+  ],
+  "ROOM_EVENT.title": [
+   "Event",
+   "Подія"
+  ],
+  "ROOM_MAP.title": [
+   "Antechamber",
+   "Передпокій"
+  ],
+  "ROOM_MERCHANT.title": [
+   "Shop",
+   "Магазин"
+  ],
+  "ROOM_REST.title": [
+   "Rest Site",
+   "Місце Відпочинку"
+  ],
+  "ROOM_TREASURE.title": [
+   "Treasure Room",
+   "Скарбниця"
+  ],
+  "ROOM_UNKNOWN_ELITE.title": [
+   "Unknown - Elite",
+   "Невідомо - Елітний"
+  ],
+  "ROOM_UNKNOWN_ENEMY.title": [
+   "Unknown - Enemy",
+   "Невідомо - Ворог"
+  ],
+  "ROOM_UNKNOWN_EVENT.title": [
+   "Unknown - Event",
+   "Невідомо - Подія"
+  ],
+  "ROOM_UNKNOWN_MERCHANT.title": [
+   "Unknown - Merchant",
+   "Невідомо - Торговець"
+  ],
+  "ROOM_UNKNOWN_TREASURE.title": [
+   "Unknown - Treasure",
+   "Невідомо - Скарб"
+  ],
+  "SETTINGS.title": [
+   "Settings (ESC)",
+   "Налаштування (ESC)"
+  ],
+  "STAR_COUNT.title": [
+   "Stars",
+   "Зірки"
+  ],
+  "STUN.title": [
+   "Stun",
+   "Приголомшення"
+  ],
+  "SUMMON_DYNAMIC.title": [
+   "Summon {Summon}",
+   "Прикликати {Summon}"
+  ],
+  "SUMMON_STATIC.title": [
+   "Summon",
+   "Прикликати"
+  ],
+  "TRANSFORM.title": [
+   "Transform",
+   "Трансформувати"
+  ]
+ }
+}

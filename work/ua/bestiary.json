@@ -1,0 +1,19 @@
+{
+  "ACTIONS.header": "Дії",
+  "ACTION_NAME.attack": "Атака",
+  "ACTION_NAME.cast": "Каст",
+  "ACTION_NAME.die": "Смерть",
+  "ACTION_NAME.hurt": "Поранення",
+  "ACTION_NAME.revive": "Відродження",
+  "ACTION_NAME.stun": "Оглушення",
+  "DESCRIPTION.placeholder": "Інформацію про цього монстра ще не розкрито...",
+  "EVENTS.title": "Події",
+  "LOCKED.monsterName": "[lb]Заблоковано[rb]",
+  "LOCKED.monsterTitle": "Заблоковано",
+  "MODE.viewActions": "Перегляд дій",
+  "MODE.viewStats": "Перегляд статистики",
+  "QUOTE_PLACEHOLDER": "[red][i](Діалоги персонажа ще не написано)[/i][/red]",
+  "STATS.layout": "Зустрічі: [blue]{total}[/blue]\nВбивства: [green]{kills}[/green]\nСмерті: [red]{deaths}[/red]\nВідсоток перемог: [gold]{winrate}%[/gold]",
+  "UNDER_CONSTRUCTION": "В Розробці",
+  "UNSEEN.monsterName": "[lb]Невідомо[rb]"
+}

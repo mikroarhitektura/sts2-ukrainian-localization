@@ -1,0 +1,15 @@
+# game content (Mega Crit) and decompiled code: never publish
+work/game/
+work/decomp/
+work/sf/
+work/modpck/
+work/ua_pub/
+work/shards/
+work/reports/
+work/workshop_backup_*/
+UATranslate[[]OLD]/
+ModUploader-win-x64/
+# build output
+release/
+mod/src/bin/
+mod/src/obj/
