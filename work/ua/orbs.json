@@ -5,7 +5,7 @@
   "EMPTY_SLOT.description": "У ці слоти можна накликати Сфери.",
   "EMPTY_SLOT.title": "Слот Сфери",
   "FROST_ORB.description": "Сфера: отримує [gold]Блок[/gold].",
-  "FROST_ORB.smartDescription": "[gold]Пасивно:[/gold] У кінці ходу отримайте [blue]{Passive}[/blue] [gold]Блоку[/gold].\n[gold]Активація:[/gold] Отримайте [blue]{Evoke}[/blue] [gold]Блоку[/gold].",
+  "FROST_ORB.smartDescription": "[gold]Пасивно:[/gold] У кінці ходу отримайте [blue]{Passive}[/blue] [gold]{Passive:plural:Блок|Блоку|Блоку}[/gold].\n[gold]Активація:[/gold] Отримайте [blue]{Evoke}[/blue] [gold]{Evoke:plural:Блок|Блоку|Блоку}[/gold].",
   "FROST_ORB.title": "Мороз",
   "GLASS_ORB.description": "Сфера: завдає шкоди УСІМ ворогам. Зменшує шкоду щоходу.",
   "GLASS_ORB.smartDescription": "[gold]Пасивно:[/gold] У кінці ходу завдайте [blue]{Passive}[/blue] шкоди УСІМ ворогам і зменште значення цієї Сфери на [blue]1[/blue].\n[gold]Активація:[/gold] Завдайте [blue]{Evoke}[/blue] шкоди УСІМ ворогам.",
