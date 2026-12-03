@@ -8,7 +8,7 @@
   "GALVANIZED.description": "Отримайте [blue]{Amount}[/blue] шкоди, коли цю картку зіграно.",
   "GALVANIZED.extraCardText": "Отримайте {Amount} шкоди.",
   "GALVANIZED.title": "Гальванізована",
-  "HEXED.description": "Додає статус [gold]Ефемерна[/gold] цій картці.",
+  "HEXED.description": "Додає статус [gold]Примарна[/gold] цій картці.",
   "HEXED.title": "Зачаклована",
   "MOCK_NO_UNPLAYABLE_AFFLICTION.description": "",
   "MOCK_NO_UNPLAYABLE_AFFLICTION.title": "Тест: без статусу «неможливо зіграти»",

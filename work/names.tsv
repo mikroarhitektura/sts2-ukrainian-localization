@@ -470,7 +470,7 @@ cards	SECOND_WIND.title	Second Wind	Другий Подих
 cards	SECRET_TECHNIQUE.title	Secret Technique	Секретна Техніка
 cards	SECRET_WEAPON.title	Secret Weapon	Секретна Зброя
 cards	SEEKER_STRIKE.title	Seeker Strike	Удар Шукача
-cards	SEEKING_EDGE.title	Seeking Edge	Шукаюче Лезо
+cards	SEEKING_EDGE.title	Seeking Edge	Лезо-Шукач
 cards	SENTRY_MODE.title	Sentry Mode	Режим Вартового
 cards	SERPENT_FORM.title	Serpent Form	Форма Змії
 cards	SETUP_STRIKE.title	Setup Strike	Підготовчий Удар
@@ -506,7 +506,7 @@ cards	SOOT.title	Soot	Сажа
 cards	SOUL.title	Soul	Душа
 cards	SOULBOUND.title	Soulbound	Зв'язок Душ
 cards	SOUL_STORM.title	Soul Storm	Буря Душ
-cards	SOVEREIGN_BLADE.title	Sovereign Blade	Суверенний Клинок
+cards	SOVEREIGN_BLADE.title	Sovereign Blade	Клинок Володаря
 cards	SOW.title	Sow	Посів
 cards	SPECTRUM_SHIFT.title	Spectrum Shift	Зсув Спектра
 cards	SPEEDSTER.title	Speedster	Спідстер
@@ -1064,7 +1064,7 @@ powers	DEXTERITY_DOWN_POWER.title	Dexterity Down	Зниження Спритно
 powers	DEXTERITY_POWER.title	Dexterity	Спритність
 powers	DIE_FOR_YOU_POWER.title	Die for You	Померти за Тебе
 powers	DISINTEGRATION_POWER.title	Disintegration	Розпад на Атоми
-powers	DOOM_POWER.title	Doom	Приреченість
+powers	DOOM_POWER.title	Doom	Кара
 powers	DOUBLE_DAMAGE_POWER.title	Double Damage	Подвійна Шкода
 powers	DRAW_CARDS_NEXT_TURN_POWER.title	Draw Cards Next Turn	Витягнути Картки Наступного Ходу
 powers	DUPLICATION_POWER.title	Duplication	Дублювання
@@ -1206,7 +1206,7 @@ powers	ROLLING_BOULDER_POWER.title	Rolling Boulder	Валун, що Котить
 powers	ROYALTIES_POWER.title	Royalties	Роялті
 powers	RUPTURE_POWER.title	Rupture	Розрив
 powers	SANDPIT_POWER.title	Sandpit	Піщана Яма
-powers	SEEKING_EDGE_POWER.title	Seeking Edge	Шукаюче Лезо
+powers	SEEKING_EDGE_POWER.title	Seeking Edge	Лезо-Шукач
 powers	SELF_FORMING_CLAY_POWER.title	Self-Forming Clay	Самоформуюча Глина
 powers	SENTRY_MODE_POWER.title	Sentry Mode	Режим Вартового
 powers	SERPENT_FORM_POWER.title	Serpent Form	Форма Змії
@@ -1313,7 +1313,7 @@ enchantments	SWIFT.title	Swift	Швидка
 enchantments	TEZCATARAS_EMBER.title	Tezcatara's Ember	Жар Тецкатари
 enchantments	VIGOROUS.title	Vigorous	Енергійна
 card_keywords	ETERNAL.title	Eternal	Вічна
-card_keywords	ETHEREAL.title	Ethereal	Ефемерна
+card_keywords	ETHEREAL.title	Ethereal	Примарна
 card_keywords	EXHAUST.title	Exhaust	Виснаження
 card_keywords	INNATE.title	Innate	Початкова
 card_keywords	RETAIN.title	Retain	Утримання
