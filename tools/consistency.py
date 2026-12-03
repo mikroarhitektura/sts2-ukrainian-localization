@@ -3,8 +3,8 @@ import json, glob, os, re
 NARRATIVE = {'events.json', 'ancients.json', 'epochs.json'}
 RULES = [
     # (files or None = all non-narrative, regex, replacement)
-    (['cards.json'], r'\[gold\]Накликати\[/gold\]', '[gold]Накликайте[/gold]'),
-    (['cards.json'], r'\[gold\]Прикликати\[/gold\]', '[gold]Прикликайте[/gold]'),
+    (['cards.json'], r'\[gold\]Зарядити\[/gold\]', '[gold]Зарядіть[/gold]'),
+    (['cards.json'], r'\[gold\]Викликати\[/gold\]', '[gold]Викличте[/gold]'),
     (['cards.json'], r'\[gold\]Кувати\[/gold\]', '[gold]Куйте[/gold]'),
     (None, r'неблокован', 'незаблокован'),
     (None, r'Неблокован', 'Незаблокован'),
@@ -17,7 +17,7 @@ RULES = [
     (None, r'Місцях відпочинку', 'Місцях Відпочинку'),
     (None, r'Місці відпочинку', 'Місці Відпочинку'),
     (None, r'Місце відпочинку', 'Місце Відпочинку'),
-    (None, r'\[gold\]Активуйте\[/gold\] пасивн', 'Задійте пасивн'),
+    (None, r'\[gold\]Розрядіть\[/gold\] пасивн', 'Задійте пасивн'),
     (None, r'\bАктивуйте пасивн', 'Задійте пасивн'),
     (None, r'\bактивуйте пасивн', 'задійте пасивн'),
 ]

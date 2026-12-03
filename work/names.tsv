@@ -495,7 +495,7 @@ cards	SKEWER.title	Skewer	Шампур
 cards	SKIM.title	Skim	Побіжний Погляд
 cards	SLEIGHT_OF_FLESH.title	Sleight of Flesh	Фокус Плоті
 cards	SLICE.title	Slice	Розтин
-cards	SLIMED.title	Slimed	Заслизнення
+cards	SLIMED.title	Slimed	Слиз
 cards	SLOTH.title	Sloth	Лінь
 cards	SMOKESTACK.title	Smokestack	Димова Труба
 cards	SNAKEBITE.title	Snakebite	Укус Змії
@@ -540,7 +540,7 @@ cards	STRIKE_REGENT.title	Strike	Удар
 cards	STRIKE_SILENT.title	Strike	Удар
 cards	SUBROUTINE.title	Subroutine	Підпрограма
 cards	SUCKER_PUNCH.title	Sucker Punch	Підступний Стусан
-cards	SUMMON_FORTH.title	Summon Forth	Прикликання
+cards	SUMMON_FORTH.title	Summon Forth	Виклик
 cards	SUNDER.title	Sunder	Розкол
 cards	SUPERCRITICAL.title	Supercritical	Суперкритичність
 cards	SUPERMASSIVE.title	Supermassive	Супермасивний
@@ -580,7 +580,7 @@ cards	TORIC_TOUGHNESS.title	Toric Toughness	Торична Витриваліс�
 cards	TOXIC.title	Toxic	Токсичність
 cards	TRACKING.title	Tracking	Стеження
 cards	TRAINING_STRIKE.title	Training Strike	Тренувальний Удар
-cards	TRANSFIGURE.title	Transfigure	Перетворення
+cards	TRANSFIGURE.title	Transfigure	Переображення
 cards	TRASH_TO_TREASURE.title	Trash to Treasure	Скарб зі Сміття
 cards	TREMBLE.title	Tremble	Тремтіння
 cards	TRUE_GRIT.title	True Grit	Справжня Мужність
@@ -1245,7 +1245,7 @@ powers	STRATAGEM_POWER.title	Stratagem	Стратегема
 powers	STRENGTH_POWER.title	Strength	Сила
 powers	SUBROUTINE_POWER.title	Subroutine	Підпрограма
 powers	SUCK_POWER.title	Suck	Висмоктування
-powers	SUMMON_NEXT_TURN_POWER.title	Summon Next Turn	Прикликання Наступного Ходу
+powers	SUMMON_NEXT_TURN_POWER.title	Summon Next Turn	Виклик Наступного Ходу
 powers	SURPRISE_POWER.title	Surprise	Несподіванка
 powers	SURROUNDED_POWER.title	Surrounded	Оточений
 powers	SWIPE_POWER.title	Swipe	Замах
@@ -1315,7 +1315,7 @@ enchantments	VIGOROUS.title	Vigorous	Енергійна
 card_keywords	ETERNAL.title	Eternal	Вічна
 card_keywords	ETHEREAL.title	Ethereal	Ефемерна
 card_keywords	EXHAUST.title	Exhaust	Виснаження
-card_keywords	INNATE.title	Innate	Вроджена
+card_keywords	INNATE.title	Innate	Початкова
 card_keywords	RETAIN.title	Retain	Утримання
 card_keywords	SLY.title	Sly	Хитра
 card_keywords	UNPLAYABLE.title	Unplayable	Неігрова
@@ -1411,7 +1411,7 @@ monsters	LOUSE_PROGENITOR.name	Louse Progenitor	Прародителька Во�
 monsters	MAGI_KNIGHT.name	Magi Knight	Магілицар
 monsters	MAWLER.name	Mawler	Жерун
 monsters	MECHA_KNIGHT.name	Mecha Knight	Мехалицар
-monsters	MOCK_ATTACK_AND_SUMMON_MINION_MONSTER.name	Attack and Summon Minion Monster	Монстр з Атакою і Прикликанням
+monsters	MOCK_ATTACK_AND_SUMMON_MINION_MONSTER.name	Attack and Summon Minion Monster	Монстр з Атакою і Викликом
 monsters	MOCK_ATTACK_MONSTER.name	Attack Monster	Монстр з Атакою
 monsters	MYSTERIOUS_KNIGHT.name	Mysterious Knight	Таємничий Лицар
 monsters	MYTE.name	Myte	Майт
@@ -1565,7 +1565,7 @@ encounters	WATERFALL_GIANT_BOSS.title	Waterfall Giant	Велетень Водо�
 static_hover_tips	BLOCK.title	Block	Блок
 static_hover_tips	BOSS.title	{BossName}	{BossName}
 static_hover_tips	CARD_REWARD.title	Card Reward	Нагорода Карткою
-static_hover_tips	CHANNELING.title	Channel	Накликати
+static_hover_tips	CHANNELING.title	Channel	Зарядити
 static_hover_tips	COMPENDIUM.title	Compendium	Компендіум
 static_hover_tips	COOK.title	Cook	Готувати
 static_hover_tips	DECK.title	Deck {Hotkey:choose(None):| ({})}	Колода {Hotkey:choose(None):| ({})}
@@ -1606,9 +1606,9 @@ static_hover_tips	ROOM_UNKNOWN_TREASURE.title	Unknown - Treasure	Невідом�
 static_hover_tips	SETTINGS.title	Settings (ESC)	Налаштування (ESC)
 static_hover_tips	STAR_COUNT.title	Stars	Зірки
 static_hover_tips	STUN.title	Stun	Приголомшення
-static_hover_tips	SUMMON_DYNAMIC.title	Summon {Summon}	Прикликати {Summon}
-static_hover_tips	SUMMON_STATIC.title	Summon	Прикликати
-static_hover_tips	TRANSFORM.title	Transform	Трансформувати
+static_hover_tips	SUMMON_DYNAMIC.title	Summon {Summon}	Викликати {Summon}
+static_hover_tips	SUMMON_STATIC.title	Summon	Викликати
+static_hover_tips	TRANSFORM.title	Transform	Перетворити
 modifiers	ALL_STAR.title	All Star	Усі Зірки
 modifiers	BIG_GAME_HUNTER.title	Big Game Hunter	Мисливець на Велику Дичину
 modifiers	BINARY.title	Binary	Бінарний

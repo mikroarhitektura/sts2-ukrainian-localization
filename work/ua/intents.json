@@ -27,8 +27,8 @@
   "STATUS.title": "Стратегічний",
   "STUN.description": "Цей ворог не може діяти на своєму наступному ході.",
   "STUN.title": "Приголомшений",
-  "SUMMON.description": "Цей ворог має намір прикликати [gold]Монстрів[/gold].",
-  "SUMMON.title": "Прикликання",
+  "SUMMON.description": "Цей ворог має намір викликати [gold]Монстрів[/gold].",
+  "SUMMON.title": "Виклик",
   "UNKNOWN.description": "Наміри цього ворога [gold]Невідомі[/gold].",
   "UNKNOWN.title": "Невідомо"
 }

@@ -23,7 +23,7 @@
   "CHOOSE_A_PACK": "Оберіть Пакет",
   "CHOOSE_CARD_HEADER": "Оберіть Картку",
   "CHOOSE_CARD_SKIP_BUTTON": "Пропустити",
-  "CHOOSE_CARD_UPGRADE_HEADER": "Підтвердьте Картку для Покращення",
+  "CHOOSE_CARD_UPGRADE_HEADER": "Підтвердьте Картку для Поліпшення",
   "CHOOSE_RELIC_HEADER": "Оберіть Реліквію",
   "CHOOSE_SHARED_RELIC_HEADER": "Оберіть Реліквію, Яку ХОЧЕТЕ Ви!",
   "COMBAT_REWARD_ADD_CARD": "Додайте картку у свою колоду.",
@@ -46,7 +46,7 @@
   "DRAW_PILE_INFO": "Картки витягуються звідси на початку кожного ходу.\n[gold](Показані картки сортовані за рідкістю)[/gold]",
   "END_TURN_BUTTON": "Завершити Хід {turnNumber}",
   "ENEMY_TURN": "Хід Ворога",
-  "EXHAUST_PILE_INFO": "Ці картки було виснажено в цьому бою.",
+  "EXHAUST_PILE_INFO": "Ці картки було спалено в цьому бою.",
   "FORMAT_CARD_MOD_TITLE": "{modTitle}{displayCount:cond: {modAmount}|}",
   "GAME_SAVED": "[sine]Гру Збережено[/sine]",
   "HEALTH_BAR.DEAD": "Мертвий(а)",
@@ -88,7 +88,7 @@
   "RELIC_RARITY.STARTER": "Стартова Реліквія",
   "RELIC_RARITY.UNCOMMON": "Незвичайна Реліквія",
   "RELIC_USED_UP": "[red]Цю реліквію повністю використано.[/red]\n{description}",
-  "SHOW_UPGRADE": "Показати Покращення",
+  "SHOW_UPGRADE": "Показати Поліпшення",
   "SKIP_MERCHANT_BUTTON": "Пропустити Торговця",
   "SKIP_REWARDS_BUTTON": "Пропустити Нагороди",
   "SORT_ALPHABET": "А - Я",
@@ -102,5 +102,5 @@
   "TREASURE_FIGHT_TEXT": "Бій!!!",
   "TURN_COUNT": "Хід {turnNumber}",
   "UNDO_END_TURN_BUTTON": "Скасувати",
-  "VIEW_UPGRADES": "Перегляд Покращень"
+  "VIEW_UPGRADES": "Перегляд Поліпшень"
 }

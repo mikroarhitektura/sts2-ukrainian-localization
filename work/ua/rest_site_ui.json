@@ -16,8 +16,8 @@
   "OPTION_LIFT.name": "Тренуватися",
   "OPTION_MEND.description": "Відновіть 30% Максимального ОЗ {HasTarget:гравцю {Name}|комусь іншому}{HasTarget: ({Heal})|}.",
   "OPTION_MEND.name": "Підлікувати",
-  "OPTION_SMITH.description": "[gold]Покращіть[/gold] {Count:plural:картку|{} картки|{} карток} у Вашій [gold]Колоді[/gold].",
-  "OPTION_SMITH.descriptionDisabled": "[red]У Вас немає доступних карток для Покращення.[/red]",
+  "OPTION_SMITH.description": "[gold]Поліпшіть[/gold] {Count:plural:картку|{} картки|{} карток} у Вашій [gold]Колоді[/gold].",
+  "OPTION_SMITH.descriptionDisabled": "[red]У Вас немає доступних карток для Поліпшення.[/red]",
   "OPTION_SMITH.name": "Кувати",
   "PROMPT": "Що мені робити?"
 }

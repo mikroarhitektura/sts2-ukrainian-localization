@@ -28,7 +28,7 @@
   "LEGEND_MERCHANT.hoverTip.description": "Таємничий Торговець продає свої товари в цих кімнатах.\n\nВитрачайте своє заслужене [gold]Золото[/gold] тут!",
   "LEGEND_MERCHANT.hoverTip.title": "Магазини",
   "LEGEND_MERCHANT.title": "Торговець",
-  "LEGEND_REST.hoverTip.description": "Заходьте у ці кімнати, щоб [green]Зцілити[/green] частину ОЗ або [gold]Покращити[/gold] картку.",
+  "LEGEND_REST.hoverTip.description": "Заходьте у ці кімнати, щоб [green]Зцілити[/green] частину ОЗ або [gold]Поліпшити[/gold] картку.",
   "LEGEND_REST.hoverTip.title": "Місця Відпочинку",
   "LEGEND_REST.title": "Відпочинок",
   "LEGEND_TREASURE.hoverTip.description": "[gold]Реліквії[/gold] та [gold]Золото[/gold] можна знайти в цих бажаних кімнатах.",

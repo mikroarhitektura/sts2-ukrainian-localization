@@ -1,8 +1,8 @@
 {
-  "DARK_ORB.description": "Сфера: коли [gold]Активовано[/gold], завдає шкоди ворогу з найменшим ОЗ. Збільшує шкоду щоходу.",
+  "DARK_ORB.description": "Сфера: коли [gold]Розряджено[/gold], завдає шкоди ворогу з найменшим ОЗ. Збільшує шкоду щоходу.",
   "DARK_ORB.smartDescription": "[gold]Пасивно:[/gold] У кінці ходу збільшує шкоду цієї Сфери на [blue]{Passive}[/blue].\n[gold]Активація:[/gold] Завдайте [blue]{Evoke}[/blue] шкоди ворогу з найменшим ОЗ.",
   "DARK_ORB.title": "Морок",
-  "EMPTY_SLOT.description": "У ці слоти можна накликати Сфери.",
+  "EMPTY_SLOT.description": "У ці слоти можна зарядити Сфери.",
   "EMPTY_SLOT.title": "Слот Сфери",
   "FROST_ORB.description": "Сфера: отримує [gold]Блок[/gold].",
   "FROST_ORB.smartDescription": "[gold]Пасивно:[/gold] У кінці ходу отримайте [blue]{Passive}[/blue] [gold]{Passive:plural:Блок|Блоку|Блоку}[/gold].\n[gold]Активація:[/gold] Отримайте [blue]{Evoke}[/blue] [gold]{Evoke:plural:Блок|Блоку|Блоку}[/gold].",
