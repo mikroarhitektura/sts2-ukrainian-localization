@@ -29,7 +29,7 @@
   "EVOKE.title": "Розрядити",
   "EXHAUST_PILE.description": "Натисніть, щоб переглянути картки, Спалені в цьому бою.",
   "EXHAUST_PILE.title": "Спалені Картки {Hotkey:choose(None):| ({})}",
-  "FATAL.description": "Спрацьовує, коли ця картка вбиває ворога, що не є прислужником.",
+  "FATAL.description": "Спрацьовує, коли ця картка вбиває ворога, що не є слугою.",
   "FATAL.title": "Смертельний Удар",
   "FLOOR.description": "Як далеко Ви піднялися.",
   "FLOOR.title": "Поверх",

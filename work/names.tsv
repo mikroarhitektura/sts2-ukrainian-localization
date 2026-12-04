@@ -141,7 +141,7 @@ cards	DEATHS_DOOR.title	Death's Door	Двері Смерті
 cards	DEATH_MARCH.title	Death March	Марш Смерті
 cards	DEBILITATE.title	Debilitate	Ослаблення
 cards	DEBRIS.title	Debris	Уламки
-cards	DEBT.title	Debt	Боргова Яма
+cards	DEBT.title	Debt	Борг
 cards	DECAY.title	Decay	Розпад
 cards	DECISIONS_DECISIONS.title	Decisions, Decisions	Вирішення, Вирішення
 cards	DEFEND_DEFECT.title	Defend	Захист
@@ -343,9 +343,9 @@ cards	MIDNIGHT.title	Midnight	Північ
 cards	MIMIC.title	Mimic	Імітація
 cards	MIND_BLAST.title	Mind Blast	Ментальний Вибух
 cards	MIND_ROT.title	Mind Rot	Гниття Розуму
-cards	MINION_DIVE_BOMB.title	Minion Dive Bomb	Бомбардувальник Прислужника
-cards	MINION_SACRIFICE.title	Minion Sacrifice	Жертва Прислужника
-cards	MINION_STRIKE.title	Minion Strike	Удар Прислужника
+cards	MINION_DIVE_BOMB.title	Minion Dive Bomb	Посіпака-камікадзе
+cards	MINION_SACRIFICE.title	Minion Sacrifice	Жертва Посіпаки
+cards	MINION_STRIKE.title	Minion Strike	Удар Посіпаки
 cards	MIRAGE.title	Mirage	Міраж
 cards	MISERY.title	Misery	Горе
 cards	MOCK_ATTACK_CARD.title	Mock Attack Card	Тест: картка Атаки
@@ -921,7 +921,7 @@ relics	VENERABLE_TEA_SET.title	Venerable Tea Set	Шановний Чайний �
 relics	VERY_HOT_COCOA.title	Very Hot Cocoa	Дуже Гаряче Какао
 relics	VEXING_PUZZLEBOX.title	Vexing Puzzlebox	Дражлива Головоломка
 relics	VINE_BRACELET.title	Vine Bracelet	Лозовий Браслет
-relics	VITRUVIAN_MINION.title	Vitruvian Minion	Вітрувіанський Прислужник
+relics	VITRUVIAN_MINION.title	Vitruvian Minion	Вітрувіанський Посіпака
 relics	WAR_HAMMER.title	War Hammer	Бойовий Молот
 relics	WAR_PAINT.title	War Paint	Бойовий Розпис
 relics	WHETSTONE.title	Whetstone	Брусок
@@ -1135,7 +1135,7 @@ powers	MASTER_PLANNER_POWER.title	Master Planner	Майстер Плануван
 powers	MAYHEM_POWER.title	Mayhem	Безлад
 powers	MELANCHOLY_POWER.title	Melancholy	Меланхолія
 powers	MIND_ROT_POWER.title	Mind Rot	Гниття Розуму
-powers	MINION_POWER.title	Minion	Прислужник
+powers	MINION_POWER.title	Minion	Слуга
 powers	MOCK_CLONE_CARDS_ON_PLAY_POWER.title	Mock Clone Cards on Play	Тест: Клонувати Картки при Грі
 powers	MOCK_DO_NOT_SCALE_IN_MULTIPLAYER_POWER.title	Mock Do Not Scale in Multiplayer	Тест: Не Масштабувати в Мультиплеєрі
 powers	MOCK_EXTRA_TURN_POWER.title	Mock Extra Turn	Тест: Додатковий Хід
