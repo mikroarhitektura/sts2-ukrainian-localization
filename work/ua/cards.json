@@ -1208,7 +1208,7 @@
   "ULTIMATE_STRIKE.description": "Завдайте {Damage:diff()} шкоди.",
   "ULTIMATE_STRIKE.title": "Найвищий Удар",
   "UNDEATH.description": "Отримайте {Block:diff()} [gold]{Block:plural:Блок|Блоку|Блоку}[/gold].\nДодайте копію цієї картки у Ваш [gold]Відбій[/gold].",
-  "UNDEATH.title": "Не-Смерть",
+  "UNDEATH.title": "Немертвий",
   "UNDERWORLD.description": "Щоразу, коли інші гравці завдають шкоди атаками цього ходу, накладайте стільки ж [gold]Кари[/gold].",
   "UNDERWORLD.title": "Підземний Світ",
   "UNLEASH.description": "[gold]Ості[/gold] завдає {CalculatedDamage:diff()} шкоди.\nЗавдає додаткової шкоди, що дорівнює поточному ОЗ [gold]Ості[/gold].",
