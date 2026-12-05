@@ -1,0 +1,30 @@
+[h1]Ukrainian localization for Slay the Spire 2[/h1]
+Full Ukrainian text localization: cards, relics, potions, events, enemies, UI.
+The mod adds Ukrainian as a separate language to the game's language list. English stays unchanged.
+
+[b]Translation:[/b] mikroarhitektura
+[b]Game version:[/b] 0.111.1
+[b]GitHub[/b] (translation, code, license CC BY 4.0): [url=https://github.com/mikroarhitektura/sts2-ukrainian-localization]https://github.com/mikroarhitektura/sts2-ukrainian-localization[/url]
+
+AI-assisted translation, checked line by line against the current English text.
+If you make your own translation or mod based on this one, please credit mikroarhitektura and link to the GitHub repository.
+
+[h2]Installation[/h2]
+[olist]
+[*]Subscribe to this mod. No other mods (BaseLib etc.) are required.
+[*]Start the game. On the first launch with the mod, the game switches to Ukrainian by itself.
+[/olist]
+You can change the language at any time: Settings → Language → Українська. The mod switches the language only once; after that the game keeps your choice.
+
+[h2]Saves[/h2]
+The game keeps modded progress separate from vanilla progress. When you enable mods for the first time, the game copies your vanilla saves for modded play. Progress made with mods does not go back to your vanilla saves.
+
+If the copy did not appear, copy manually:
+[olist]
+[*]Open %APPDATA%\SlayTheSpire2\steam\<your SteamID>\
+[*]Copy the profile1, profile2, profile3 folders into the modded folder.
+[/olist]
+To merge progress both ways you can use a separate mod such as [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3747532120]Vanilla and Modded Saves Merger[/url]. It is not required for this localization, and I am not responsible for it.
+
+[h2]Bugs and suggestions[/h2]
+Post in the comments or in GitHub Issues: where exactly (full name of the card, relic, event…) and what is wrong.

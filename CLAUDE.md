@@ -6,8 +6,8 @@
 
 ## Як влаштовано
 - Гра: `D:\SteamLibrary\steamapps\common\Slay the Spire 2` (Godot 4.5, C#). Тексти — `res://localization/<lang>/*.json` у `SlayTheSpire2.pck`, формат `{"KEY": "текст"}` зі SmartFormat (`{Cards:plural:...}`, `{Damage:diff()}`, `{energyPrefix:energyIcons(1)}`) і BBCode (`[gold]`, `[blue]`, `[jitter]`…).
-- Мод **підміняє англійську** (`eng`): гра сама підвантажує `res://UkrainianLocalization/localization/eng/*.json` з pck мода поверх англійських таблиць. Відсутній ключ → англійський текст.
-- Через це гра форматує переклад з культурою `en`. DLL мода (`mod/src/MainFile.cs`) підміняє правило множини для `en`: плюрал із **3 формами** → українське правило (1 | 2–4 | 5+), із 2 формами → англійське (1 | решта).
+- Мод **додає окрему мову** `ukr` (з v1.3.0; раніше підміняв `eng`): гра бере англійські таблиці й накладає `res://UkrainianLocalization/localization/ukr/*.json` з pck мода. Відсутній ключ → англійський текст. Перший запуск з модом один раз перемикає гру на `ukr` (позначка `user://UkrainianLocalization.cfg`).
+- Гра форматує переклад з культурою `uk`. DLL мода (`mod/src/MainFile.cs`) задає правило множини для `uk`: плюрал із **3 формами** → українське правило (1 | 2–4 | 5+), із 2 формами → англійське (1 | решта).
 
 ## Інструменти (з кореня проєкту)
 - `python tools/pck.py list|extract <pck> ...` — читання pck.

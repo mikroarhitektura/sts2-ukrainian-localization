@@ -3,7 +3,7 @@
   "name": "Українізатор Slay the Spire 2",
   "author": "mikroarhitektura",
   "description": "Повна українська текстова локалізація для STS2. Переклад зроблений ШІ. Оновлено під версію гри 0.111.1.",
-  "version": "v1.2.4",
+  "version": "v1.3.0",
   "min_game_version": "0.111.0",
   "has_pck": true,
   "has_dll": true,

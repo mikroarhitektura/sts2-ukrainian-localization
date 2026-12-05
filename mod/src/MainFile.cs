@@ -3,40 +3,82 @@ using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using Godot;
+using HarmonyLib;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.Fonts;
 using MegaCrit.Sts2.Core.Modding;
+using MegaCrit.Sts2.Core.Saves;
 using SmartFormat.Utilities;
 
 namespace UkrainianLocalization;
 
 /// <summary>
-/// The Ukrainian texts replace the English tables, so the game formats them with the "en" culture.
-/// SmartFormat's English plural rule maps three forms to 0 | 1 | other, which gives "1 картки", "2 карток".
-/// Three-form plurals ({X:plural:картка|картки|карток}) get the Ukrainian rule (1 | 2-4 | 5+);
+/// Adds Ukrainian ("ukr", culture "uk") as its own language in the game's language list.
+/// The game has no res://localization/ukr, so it lists the English tables and merges this mod's
+/// res://UkrainianLocalization/localization/ukr/*.json over them; a missing key stays English.
+///
+/// The first launch with this version switches the game to Ukrainian once (a marker file in user://
+/// remembers it); after that the player's choice in Settings is kept.
+///
+/// Plurals: three-form plurals ({X:plural:картка|картки|карток}) use the Ukrainian rule (1 | 2-4 | 5+);
 /// two- and four-form plurals keep the English behaviour they were written for.
 ///
-/// The English fonts (Kreon etc.) have no Cyrillic, so Godot looked up a system fallback font and
-/// rasterized every glyph through it, which stutters on Steam Deck (Proton). We register Arvo 2.001
-/// (Anton Koovit, SIL OFL 1.1, unmodified files embedded in this DLL) as the game's locale font substitute
-/// for "eng", the same way the game substitutes Fira Sans for Russian and Polish.
+/// Fonts: the game's own fonts (Kreon etc.) have no Cyrillic, so Godot rasterized every glyph through a
+/// system fallback font, which stutters on Steam Deck (Proton). Arvo 2.001 (Anton Koovit, SIL OFL 1.1,
+/// unmodified files embedded in this DLL) is registered as the font substitute for "ukr", the same way
+/// the game substitutes Fira Sans for Russian and Polish.
 /// </summary>
 [ModInitializer("Initialize")]
 public static class MainFile
 {
     public const string ModId = "UkrainianLocalization";
-    private const string Lang = "eng";
+    private const string Lang = "ukr";
+    private const string Culture = "uk";
+    private const string SwitchedMarker = "user://UkrainianLocalization.cfg";
 
     public static void Initialize()
     {
-        PluralRules.IsoLangToDelegate["en"] = Rule;
-        try
-        {
-            RegisterFonts();
-        }
-        catch (Exception e)
-        {
-            GD.PrintErr($"[{ModId}] font substitution failed, keeping the game fonts: {e}");
-        }
+        PluralRules.IsoLangToDelegate[Culture] = Rule;
+        Try("language registration", RegisterLanguage);
+        Try("font substitution", RegisterFonts);
+        Try("first-launch language switch", SwitchOnce);
+    }
+
+    private static void Try(string what, Action action)
+    {
+        try { action(); }
+        catch (Exception e) { GD.PrintErr($"[{ModId}] {what} failed: {e}"); }
+    }
+
+    private static void RegisterLanguage()
+    {
+        if (!LocManager.Languages.Contains(Lang)) LocManager.Languages.Add(Lang);
+
+        var cultures = (Dictionary<string, string>)typeof(LocManager)
+            .GetField("_cultureCodeByLanguage", BindingFlags.NonPublic | BindingFlags.Static)!.GetValue(null)!;
+        cultures[Lang] = Culture;
+
+        // completion.json has no "ukr", so the language list would show a "not fully translated" warning.
+        new Harmony($"mikroarhitektura.{ModId}").Patch(
+            AccessTools.Method(typeof(LocManager), nameof(LocManager.GetLanguageCompletion)),
+            postfix: new HarmonyMethod(typeof(MainFile), nameof(CompletionPostfix)));
+    }
+
+    private static void CompletionPostfix(string language, ref float __result)
+    {
+        if (language == Lang) __result = 1f;
+    }
+
+    /// <summary>Runs before LocManager reads the saved language, so the game starts in Ukrainian.</summary>
+    private static void SwitchOnce()
+    {
+        if (Godot.FileAccess.FileExists(SwitchedMarker)) return;
+        var settings = SaveManager.Instance.SettingsSave;
+        if (settings == null) return;
+        settings.Language = Lang;
+        SaveManager.Instance.SaveSettings();
+        using var f = Godot.FileAccess.Open(SwitchedMarker, Godot.FileAccess.ModeFlags.Write);
+        f?.StoreString("switched_to_ukr=1\n");
     }
 
     private static void RegisterFonts()
@@ -47,7 +89,7 @@ public static class MainFile
         var cache = (Dictionary<string, Dictionary<FontType, Font>>)typeof(FontManager)
             .GetField("_localeFonts", flags)!.GetValue(null)!;
 
-        // Fonts go straight into FontManager's cache; the path set only marks "eng" as substituted.
+        // Fonts go straight into FontManager's cache; the path set only marks the language as substituted.
         cache[Lang] = new Dictionary<FontType, Font>
         {
             [FontType.Regular] = Load("Arvo-Regular.ttf"),

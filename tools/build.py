@@ -13,7 +13,7 @@ for p,o,s,ef in ents:
 for fp in sorted(glob.glob('work/ua/*.json')):
     d=json.load(open(fp,encoding='utf-8'))
     d={k:v for k,v in d.items() if v.strip()}   # empty -> English fallback
-    files.append((f'{ID}/localization/eng/{os.path.basename(fp)}',json.dumps(d,ensure_ascii=False,indent=2).encode('utf-8')))
+    files.append((f'{ID}/localization/ukr/{os.path.basename(fp)}',json.dumps(d,ensure_ascii=False,indent=2).encode('utf-8')))
 pad=lambda n:(-n)%ALIGN
 out=bytearray(struct.pack('<4s4IIQQ',b'GDPC',3,hdr[1],hdr[2],hdr[3],2,0,0)+b'\0'*64)
 out+=b'\0'*pad(len(out)); base=len(out)
