@@ -24,6 +24,10 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
+## Шрифт — SIL OFL 1.1
+
+Шрифт **Arvo** 2.001 (`mod/fonts/Arvo-*.ttf`, вбудований у DLL мода) — Copyright (c) 2010-2013 Anton Koovit, Reserved Font Name 'Arvo'. Поширюється без змін за ліцензією SIL Open Font License 1.1 (`mod/fonts/OFL.txt`).
+
 ## Гра
 
 Slay the Spire 2, її тексти, назви й графіка належать Mega Crit. Це неофіційний фанатський переклад, не пов'язаний з Mega Crit. Оригінальні англійські тексти гри в репозиторій не входять.

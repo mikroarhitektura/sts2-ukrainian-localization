@@ -11,6 +11,10 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="sts2"><HintPath>$(GameData)\sts2.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="GodotSharp"><HintPath>$(GameData)\GodotSharp.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="SmartFormat"><HintPath>$(GameData)\SmartFormat.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="../fonts/Arvo-Regular.ttf;../fonts/Arvo-Bold.ttf;../fonts/Arvo-Italic.ttf" LogicalName="UkrainianLocalization.fonts.%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>
