@@ -1,3 +1,9 @@
+# Українізатор Slay the Spire 2 — v1.3.1 (гра 0.111.1)
+
+Новий шрифт:
+- Український текст тепер показується шрифтом Balsamiq Sans замість Arvo — він легше читається.
+- Шрифт Balsamiq Sans — Michael Angeles, SIL Open Font License 1.1.
+
 # Українізатор Slay the Spire 2 — v1.3.0 (гра 0.111.1)
 
 Українська — окрема мова:

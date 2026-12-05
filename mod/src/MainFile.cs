@@ -24,9 +24,10 @@ namespace UkrainianLocalization;
 /// two- and four-form plurals keep the English behaviour they were written for.
 ///
 /// Fonts: the game's own fonts (Kreon etc.) have no Cyrillic, so Godot rasterized every glyph through a
-/// system fallback font, which stutters on Steam Deck (Proton). Arvo 2.001 (Anton Koovit, SIL OFL 1.1,
-/// unmodified files embedded in this DLL) is registered as the font substitute for "ukr", the same way
-/// the game substitutes Fira Sans for Russian and Polish.
+/// system fallback font, which stutters on Steam Deck (Proton). Balsamiq Sans 1.020 (Michael Angeles,
+/// The Balsamiq Sans Project Authors, SIL OFL 1.1; subset and decomposed by tools/make_fonts.py, embedded
+/// in this DLL) is registered as the font substitute for "ukr", the same way the game substitutes
+/// Fira Sans for Russian and Polish.
 /// </summary>
 [ModInitializer("Initialize")]
 public static class MainFile
@@ -92,9 +93,9 @@ public static class MainFile
         // Fonts go straight into FontManager's cache; the path set only marks the language as substituted.
         cache[Lang] = new Dictionary<FontType, Font>
         {
-            [FontType.Regular] = Load("Arvo-Regular.ttf"),
-            [FontType.Bold] = Load("Arvo-Bold.ttf"),
-            [FontType.Italic] = Load("Arvo-Italic.ttf"),
+            [FontType.Regular] = Load("Regular.ttf"),
+            [FontType.Bold] = Load("Bold.ttf"),
+            [FontType.Italic] = Load("Italic.ttf"),
         };
         sets[Lang] = new CachedOnlyPathSet();
     }

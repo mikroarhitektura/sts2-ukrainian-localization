@@ -26,7 +26,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Шрифт — SIL OFL 1.1
 
-Шрифт **Arvo** 2.001 (`mod/fonts/Arvo-*.ttf`, вбудований у DLL мода) — Copyright (c) 2010-2013 Anton Koovit, Reserved Font Name 'Arvo'. Поширюється без змін за ліцензією SIL Open Font License 1.1 (`mod/fonts/OFL.txt`).
+Шрифт **Balsamiq Sans** 1.020 (`mod/fonts/BalsamiqSans-*.ttf`, вбудований у DLL мода) — Copyright 2011 The Balsamiq Sans Project Authors (https://github.com/balsamiq/balsamiqsans), дизайнер Michael Angeles. Поширюється за ліцензією SIL Open Font License 1.1 (`mod/fonts/OFL.txt`). Файли змінено скриптом `tools/make_fonts.py`: залишено лише латиницю, кирилицю й знаки, складені гліфи розкладено, контури, що накладаються, об'єднано.
 
 ## Гра
 

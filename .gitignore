@@ -13,3 +13,5 @@ ModUploader-win-x64/
 release/
 mod/src/bin/
 mod/src/obj/
+# local font tests (tools/make_fonts.py outputs, other families)
+work/fonts_test/

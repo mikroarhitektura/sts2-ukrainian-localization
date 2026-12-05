@@ -7,6 +7,8 @@
     <Version>1.1.0</Version>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <FontFamily Condition="'$(FontFamily)' == ''">BalsamiqSans</FontFamily>
+    <FontExt Condition="'$(FontExt)' == ''">ttf</FontExt>
     <GameData>D:\SteamLibrary\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64</GameData>
   </PropertyGroup>
   <ItemGroup>
@@ -16,6 +18,9 @@
     <Reference Include="SmartFormat"><HintPath>$(GameData)\SmartFormat.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
   <ItemGroup>
-    <EmbeddedResource Include="../fonts/Arvo-Regular.ttf;../fonts/Arvo-Bold.ttf;../fonts/Arvo-Italic.ttf" LogicalName="UkrainianLocalization.fonts.%(Filename)%(Extension)" />
+    <!-- One family is embedded as fonts.Regular/Bold/Italic.ttf; try another with -p:FontFamily=Name (mod/fonts/Name-*.ttf). -->
+    <EmbeddedResource Include="../fonts/$(FontFamily)-Regular.$(FontExt)" LogicalName="UkrainianLocalization.fonts.Regular.ttf" />
+    <EmbeddedResource Include="../fonts/$(FontFamily)-Bold.$(FontExt)" LogicalName="UkrainianLocalization.fonts.Bold.ttf" />
+    <EmbeddedResource Include="../fonts/$(FontFamily)-Italic.$(FontExt)" LogicalName="UkrainianLocalization.fonts.Italic.ttf" />
   </ItemGroup>
 </Project>

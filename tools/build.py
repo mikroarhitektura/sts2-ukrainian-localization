@@ -1,5 +1,5 @@
 """Build release/: UkrainianLocalization.pck (old mod pck with localization replaced from work/ua),
-UkrainianLocalization.dll (mod/src), UkrainianLocalization.json (manifest), Arvo-OFL.txt (license of the font embedded in the DLL)."""
+UkrainianLocalization.dll (mod/src), UkrainianLocalization.json (manifest), BalsamiqSans-OFL.txt (license of the font embedded in the DLL)."""
 import json,glob,os,struct,hashlib,shutil,subprocess,sys
 sys.path.insert(0,os.path.dirname(__file__)); import pck
 SRC_PCK='work/base_mod.pck'   # copy of the published mod pck (non-localization files are taken from it)
@@ -31,7 +31,8 @@ open(f'{OUT}/{ID}.pck','wb').write(out)
 subprocess.run(['dotnet','build','mod/src','-c','Release','-nologo','-v','q'],check=True)
 shutil.copy(f'mod/src/bin/Release/net9.0/{ID}.dll',OUT)
 shutil.copy('mod/manifest.json',f'{OUT}/{ID}.json')
-shutil.copy('mod/fonts/OFL.txt',f'{OUT}/Arvo-OFL.txt')   # font embedded in the DLL: OFL must travel with it
+shutil.copy('mod/fonts/OFL.txt',f'{OUT}/BalsamiqSans-OFL.txt')   # font embedded in the DLL: OFL must travel with it
+if os.path.exists(f'{OUT}/Arvo-OFL.txt'): os.remove(f'{OUT}/Arvo-OFL.txt')   # font until v1.3.0
 for x in ('pdb',):
     if os.path.exists(f'{OUT}/{ID}.{x}'): os.remove(f'{OUT}/{ID}.{x}')
 # verify
