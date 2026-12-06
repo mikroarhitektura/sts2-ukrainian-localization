@@ -924,7 +924,7 @@
   "UNCEASING_TOP.description": "Щоразу, коли у Вас немає карток у [gold]Руці[/gold] протягом свого ходу, витягніть картку.",
   "UNCEASING_TOP.flavor": "[red]Деталі цієї реліквії будуть розкриті в майбутньому...[/red]",
   "UNCEASING_TOP.title": "Невпинна Дзиґа",
-  "UNDYING_SIGIL.description": "Вороги з [gold]Карою[/gold] не менше ОЗ завдають на [blue]50%[/blue] менше шкоди.",
+  "UNDYING_SIGIL.description": "Вороги, чия [gold]Кара[/gold] досягла їхніх ОЗ, завдають на [blue]50%[/blue] менше шкоди.",
   "UNDYING_SIGIL.flavor": "[red]Деталі цієї реліквії будуть розкриті в майбутньому...[/red]",
   "UNDYING_SIGIL.title": "Невмируща Печатка",
   "UNSETTLING_LAMP.description": "Кожного бою перший раз, коли граєте картку, що [gold]Дебафить[/gold] ворога, подвойте її ефект.",

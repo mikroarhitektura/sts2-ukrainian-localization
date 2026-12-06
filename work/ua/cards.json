@@ -369,7 +369,7 @@
   "ECHO_FORM.title": "Форма Відлуння",
   "EIDOLON.description": "Зіграйте УСІ [gold]Примарні[/gold] картки з Вашої [gold]Колоди спалених[/gold].",
   "EIDOLON.title": "Ейдолон",
-  "END_OF_DAYS.description": "Накладіть {DoomPower:diff()} [gold]{DoomPower:plural:Кару|Кари|Кари}[/gold] на УСІХ ворогів.\nВбийте ворогів, у яких [gold]Кари[/gold] не менше ОЗ.",
+  "END_OF_DAYS.description": "Накладіть {DoomPower:diff()} [gold]{DoomPower:plural:Кару|Кари|Кари}[/gold] на УСІХ ворогів.\nВбийте ворогів, чия [gold]Кара[/gold] досягла їхніх ОЗ.",
   "END_OF_DAYS.title": "Кінець Днів",
   "ENERGY_SURGE.description": "УСІ гравці отримують {Energy:energyIcons()}.",
   "ENERGY_SURGE.title": "Сплеск Енергії",

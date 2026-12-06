@@ -189,7 +189,7 @@
   "DISINTEGRATION_POWER.description": "У кінці Вашого ходу отримайте [blue]5[/blue] шкоди.",
   "DISINTEGRATION_POWER.smartDescription": "У кінці Вашого ходу отримайте [blue]{Amount}[/blue] шкоди.",
   "DISINTEGRATION_POWER.title": "Розпад на Атоми",
-  "DOOM_POWER.description": "У кінці ходу ворога, якщо в нього не менше Кари, ніж ОЗ, він помирає.",
+  "DOOM_POWER.description": "У кінці ходу ворога, якщо його Кара досягла його ОЗ, він помирає.",
   "DOOM_POWER.smartDescription": "У кінці ходу {OnPlayer:гравця|ворога}, якщо [gold]{OwnerName}[/gold] має [blue]{Amount}[/blue] або менше ОЗ, він помирає.",
   "DOOM_POWER.title": "Кара",
   "DOUBLE_DAMAGE_POWER.description": "Цього ходу Атаки завдають подвійної шкоди.",
